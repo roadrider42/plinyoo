@@ -978,10 +978,10 @@ ${b.platzhalter && !b.amazonUrl ? '' : `<section class="sek alt" aria-labelledby
     <p class="meta">${esc(b.verlag)} · ISBN ${esc(b.isbn)}</p>
     <p>
       ${b.verlagUrl ? `<a class="btn" data-kauf="verlag" href="${esc(b.verlagUrl)}" rel="noopener">Beim Verlag ansehen</a>` : ''}
-      <a class="btn" data-kauf="amazon" href="${esc(b.amazonUrl)}" rel="sponsored noopener" target="_blank">Bei Amazon bestellen<span class="anzeige">Anzeige</span></a>
+      ${b.amazonUrl ? `<a class="btn" data-kauf="amazon" href="${esc(b.amazonUrl)}" rel="sponsored noopener" target="_blank">Bei Amazon bestellen<span class="anzeige">Anzeige</span></a>` : ''}
     </p>
     ${b.leseprobeUrl ? `<p><a data-kauf="leseprobe" href="${esc(b.leseprobeUrl)}" rel="noopener">Leseprobe beim Verlag (PDF)</a></p>` : ''}
-    <p class="hinweis">Der Amazon-Link ist ein Partnerlink (Werbung). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
+    ${b.amazonUrl ? `<p class="hinweis">Der Amazon-Link ist ein Partnerlink (Werbung). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>` : ''}
   </div>
   ${ausblick(b, neu)}
 </div></section>`}
