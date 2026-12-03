@@ -1,0 +1,1831 @@
+{
+  "slug": "ismail-exponential-organizations",
+  "draft": false,
+  "nr": 23,
+  "kachelTitel": "Exponentielle Organisationen — SCALE und IDEAS",
+  "kachelText": "zu Zweck, Community, Algorithmen, OKR und selbstorganisierten Teams, mit Wissensgraph und interaktiven Fragen.",
+  "symbol": "📈",
+  "autor": "Salim Ismail, Michael S. Malone, Yuri van Geest",
+  "titel": "Exponentielle Organisationen",
+  "untertitel": "Das Konstruktionsprinzip für die Transformation von Unternehmen im Informationszeitalter",
+  "uebersetzer": "Mike Kauschke",
+  "verlag": "Vahlen",
+  "erschienen": "2017",
+  "isbn": "978-3-8006-5254-9",
+  "leitfrage": "Wie beschreiben Ismail, Malone und van Geest Organisationen, die auf Information wachsen?",
+  "einordnung": "",
+  "kartenIntro": "Alle 16 kannst du unten durchspielen.",
+  "karten": [
+    "Information verdoppelt sich",
+    "Geometrisch, arithmetisch",
+    "Wetter und Autowäsche",
+    "6Ds und Disruption",
+    "Kelly: acht Eigenschaften",
+    "MTP: Sinn und Beteiligung",
+    "Kultur und Zappos",
+    "Schnellstes Lernen gewinnt",
+    "SCALE und IDEAS",
+    "Zugang statt Eigentum",
+    "Community: Drohne 300 Dollar",
+    "Kaggle und Allstate",
+    "Algorithmen und Daten",
+    "OKR: Ziele von unten",
+    "Dashboards und Feedback",
+    "Autonome Teams"
+  ],
+  "kartenStatus": "Jede Karte nennt ihre Quelle und hat drei Fragen.",
+  "verlagUrl": "https://www.vahlen.de/exponentielle-organisationen-9783800652549/product/22655960",
+  "leseprobeUrl": "",
+  "amazonUrl": "",
+  "cover": "cover.jpg",
+  "coverCredit": "Cover der deutschen Ausgabe (Vahlen, Abbildung von exlibris.ch, nur verkleinert, Stand 2026-12-03)",
+  "naechsteWoche": "",
+  "probeTitel": "Probier es an den Karten aus",
+  "graphTitel": "Der Wissensgraph zu Exponentiellen Organisationen",
+  "knoten": [
+    {
+      "slug": "exo-information-verdoppelt",
+      "titel": "Information verdoppelt sich"
+    },
+    {
+      "slug": "exo-geometrisch-statt-arithmetisch",
+      "titel": "Geometrisch, arithmetisch"
+    },
+    {
+      "slug": "exo-autowaesche-wetter",
+      "titel": "Wetter und Autowäsche"
+    },
+    {
+      "slug": "exo-disruption-6d",
+      "titel": "6Ds und Disruption"
+    },
+    {
+      "slug": "exo-kelly-acht-hebel",
+      "titel": "Kelly: acht Eigenschaften"
+    },
+    {
+      "slug": "exo-mtp",
+      "titel": "MTP: Sinn und Beteiligung"
+    },
+    {
+      "slug": "exo-kultur-zappos",
+      "titel": "Kultur und Zappos"
+    },
+    {
+      "slug": "exo-experimentieren",
+      "titel": "Schnellstes Lernen gewinnt"
+    },
+    {
+      "slug": "exo-scale-ideas-ueberblick",
+      "titel": "SCALE und IDEAS"
+    },
+    {
+      "slug": "exo-zugang-statt-eigentum",
+      "titel": "Zugang statt Eigentum"
+    },
+    {
+      "slug": "exo-community-drohne",
+      "titel": "Community: Drohne 300 Dollar"
+    },
+    {
+      "slug": "exo-kaggle-allstate",
+      "titel": "Kaggle und Allstate"
+    },
+    {
+      "slug": "exo-algorithmen-daten",
+      "titel": "Algorithmen und Daten"
+    },
+    {
+      "slug": "exo-okr",
+      "titel": "OKR: Ziele von unten"
+    },
+    {
+      "slug": "exo-dashboards-feedback",
+      "titel": "Dashboards und Feedback"
+    },
+    {
+      "slug": "exo-autonomie-teams",
+      "titel": "Autonome Teams"
+    }
+  ],
+  "kanten": [
+    [
+      0,
+      1,
+      "verwandt"
+    ],
+    [
+      0,
+      2,
+      "verwandt"
+    ],
+    [
+      1,
+      3,
+      "verwandt"
+    ],
+    [
+      2,
+      3,
+      "verwandt"
+    ],
+    [
+      2,
+      12,
+      "verwandt"
+    ],
+    [
+      3,
+      4,
+      "verwandt"
+    ],
+    [
+      4,
+      9,
+      "verwandt"
+    ],
+    [
+      5,
+      10,
+      "verwandt"
+    ],
+    [
+      5,
+      6,
+      "verwandt"
+    ],
+    [
+      6,
+      13,
+      "verwandt"
+    ],
+    [
+      7,
+      14,
+      "verwandt"
+    ],
+    [
+      7,
+      15,
+      "verwandt"
+    ],
+    [
+      8,
+      10,
+      "verwandt"
+    ],
+    [
+      8,
+      12,
+      "verwandt"
+    ],
+    [
+      8,
+      9,
+      "verwandt"
+    ],
+    [
+      8,
+      13,
+      "verwandt"
+    ],
+    [
+      8,
+      15,
+      "verwandt"
+    ],
+    [
+      10,
+      11,
+      "verwandt"
+    ],
+    [
+      11,
+      12,
+      "verwandt"
+    ],
+    [
+      13,
+      14,
+      "verwandt"
+    ]
+  ],
+  "beitrag": {
+    "etikett": "",
+    "titel": "Was macht eine Organisation exponentiell? SCALE und IDEAS bei Ismail und Koautoren",
+    "anreisser": "Nach Salim Ismail und seinen Koautoren verdoppelt sich im informationsbasierten Umfeld die Preis-Leistung alle ein bis zwei Jahre. Die Karten legen Begriffe wie MTP, SCALE und IDEAS nebeneinander.",
+    "absaetze": [
+      "Salim Ismail ist Gründungsdirektor der Singularity University. Sein Buch „Exponentielle Organisationen“ (englisch „Exponential Organizations“) schrieb er mit Michael S. Malone, einem US-Autor und Kolumnisten, und Yuri van Geest. Die Karten dieser Seite stammen aus den Markierungen eines Lesers in der englischen Ausgabe.",
+      "Nach den Autoren springt die Entwicklung in einem informationsbasierten Umfeld auf einen exponentiellen Wachstumspfad: Das Preis-Leistungs-Verhältnis verdoppelt sich alle ein bis zwei Jahre. Eine Exponential Organization (ExO) erreicht nach ihnen geometrische Ergebnisse je Einsatz, selbst hochmoderne klassische Unternehmen nur arithmetische. Als Beispiel nennen sie Google, dessen Umsatz von 2002 bis 2012 auf das 125-Fache sprang. Ein anderes Beispiel: Santiago Bilinkis, ein argentinischer Unternehmer, fand nach drei Monaten Recherche heraus, dass genauere Wettervorhersagen die Umsätze der Waschbetriebe in Buenos Aires gedrückt hatten.",
+      "Den Begriff Massive Transformative Purpose (MTP) führen die Autoren ein. Sie fragen, was einer Organisation Sinn gibt und was Mitarbeiter, Kunden und sogar Außenstehende dazu bringt, sich für den Erfolg des Unternehmens einzusetzen. Beim Aufbau einer Community soll der MTP nach den Autoren frühe Mitglieder anziehen und einbinden. Als Beispiel für die Wirkung einer Community nennen sie: Ein Predator kostet 4 Millionen Dollar, die selbstgebaute Drohne 300 Dollar. Von einem Zweck, der in einem Plan an erster Stelle steht, handelt auch [[buch:isaacson-elon-musk|Walter Isaacsons „Elon Musk“]]: Nach Isaacson nennt Musks „Secret Master Plan“ als Zweck, den Wechsel zu einer Solar-Elektro-Wirtschaft zu beschleunigen.",
+      "Nach den Autoren lassen sich SCALE-Elemente nutzen, um zu Plattformen zu werden: Crowdsourcing, Community-Management, Gamification, Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen und Staff on Demand (Personal auf Abruf). Wichtige Geschäftsfunktionen lassen sich laut den Autoren zu Nutzern, Fans, Partnern oder der Öffentlichkeit verlagern. Beim Wettbewerb auf der Plattform Kaggle wurde der über sechs Jahrzehnte optimierte Algorithmus des Versicherers Allstate nach den Autoren binnen drei Tagen von 107 Teams übertroffen und am Ende um 271 Prozent verbessert. Die Welt läuft laut den Autoren weitgehend auf Algorithmen, und fast alle Geschäftseinsichten von morgen seien datengetrieben.",
+      "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten; in einer informationsbasierten Welt arbeite Zugriff oder Teilen besser. Waze nutzte die GPS-Messwerte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, Zugang werde über Eigentum siegen. Für den Fall, dass Information kostenlos ist, nennt Kelly, gemeint ist Kevin Kelly (Gründungsredakteur der Zeitschrift Wired), nach den Autoren acht Eigenschaften, darunter Interpretation und Findability.",
+      "Als IDEAS nennen die Autoren Interfaces, Dashboards, Experimentation, Autonomy und Social Technologies. Nach ihnen werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten, und Key Results sollten zu 60 bis 70 Prozent erreicht werden. Ergebnisse wurden früher meist jährlich, bestenfalls vierteljährlich erfasst; für Verhaltensänderung nennen die Autoren Spezifität und häufiges Feedback als wichtig. Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis, und viele ExOs organisieren sich in selbstorganisierten, interdisziplinären Teams mit radikal dezentraler Entscheidungsgewalt. Mit Organisationen ohne Boss befasst sich auch [[buch:harnish-scaling-up|Verne Harnishs „Scaling Up“]]: Nach Harnish experimentieren einige Firmen mit einer Boss-losen Organisation, in der im Prinzip jeder sein eigener Anführer ist, und er nennt sie agile Scaleups.",
+      "Zitiert wird die Wettbewerbsregel, dass gewinnt, wer am schnellsten lernt, und der Rat, ein Vorhaben erst zu skalieren, wenn man es sicher hinbekommen hat. Nach den Autoren sagt der Hotelier Chip Conley, Kultur sei das, was geschieht, wenn der Chef geht, und eine Unternehmenskultur beginne damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen. Als Leitsatz zitieren sie außerdem, man müsse sich selbst disruptieren, sonst täten es andere.",
+      "Unsere Einordnung: Die Karten stellen die Begriffe des Buchs in vier Gruppen nebeneinander: Information beschleunigt alles, Zweck, Kultur und Lernen, SCALE als Zugang von außen sowie IDEAS mit Steuern, Messen und Teams.",
+      "Wer die Karten durchspielt, kann erkunden, wie Zweck, Community, Algorithmen, Kennzahlen und selbstorganisierte Teams zusammenhängen."
+    ],
+    "autor": "Heiko Miertzsch",
+    "grundlage": "Aus den Markierungen eines Lesers in der englischen Ausgabe des Buchs „Exponential Organizations“ (Diversion Books, 2014); die deutschen Fassungen der Belege sind unsere Übersetzung."
+  },
+  "kartenvoll": [
+    {
+      "slug": "exo-information-verdoppelt",
+      "kurz": "Information verdoppelt sich",
+      "titel": "Information verdoppelt sich: Preis und Leistung im Umfeld aus Daten",
+      "karte": "Das Buch stammt von Salim Ismail (Gründungsdirektor der Singularity University) mit Michael S. Malone (US-Autor und Kolumnist) und Yuri van Geest. Nach den Autoren springt die Entwicklung in einem informationsbasierten Umfeld auf einen exponentiellen Wachstumspfad: Das Preis-Leistungs-Verhältnis verdoppelt sich alle ein bis zwei Jahre. Information gilt ihnen als größter Vermögenswert, weil sie sich verlässlich regelmäßig verdoppeln kann. Als Beispiel nennen sie Solarenergie, die von Informationstechnik angetrieben werde und ihr Preis-Leistungs-Verhältnis alle drei Jahre verdoppelt habe.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie oft verdoppelt sich laut den Autoren im Informationsumfeld das Preis-Leistungs-Verhältnis?",
+          "beleg": "when you shift to an information-based environment, the pace of development jumps onto an exponential growth path and price/performance doubles every year or two.",
+          "belegDe": "wenn man in ein informationsbasiertes Umfeld wechselt, springt das Entwicklungstempo auf einen exponentiellen Wachstumspfad, und die Preis-Leistung verdoppelt sich alle ein bis zwei Jahre.",
+          "optionen": [
+            {
+              "text": "Etwa einmal in fünf bis zehn Jahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich das Preis-Leistungs-Verhältnis im informationsbasierten Umfeld alle ein bis zwei Jahre."
+            },
+            {
+              "text": "Ungefähr einmal in zwanzig Jahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich das Preis-Leistungs-Verhältnis im informationsbasierten Umfeld alle ein bis zwei Jahre."
+            },
+            {
+              "text": "Alle ein bis zwei Jahre",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren verdoppelt sich das Preis-Leistungs-Verhältnis im informationsbasierten Umfeld alle ein bis zwei Jahre."
+            },
+            {
+              "text": "Etwa einmal in drei bis vier Monaten",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich das Preis-Leistungs-Verhältnis im informationsbasierten Umfeld alle ein bis zwei Jahre."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Warum gilt Information laut den Autoren als größter Vermögenswert?",
+          "beleg": "Information is your greatest asset. More reliably than any other asset, information has the potential to double regularly.",
+          "belegDe": "Information ist dein größter Vermögenswert. Verlässlicher als jeder andere Vermögenswert kann sich Information regelmäßig verdoppeln.",
+          "optionen": [
+            {
+              "text": "Sie verursacht geringere Kosten als Personal",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann sich Information verlässlicher als jeder andere Vermögenswert regelmäßig verdoppeln."
+            },
+            {
+              "text": "Sie lässt sich mit wenig Aufwand schützen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann sich Information verlässlicher als jeder andere Vermögenswert regelmäßig verdoppeln."
+            },
+            {
+              "text": "Sie veraltet langsamer als gegenständliche Vermögenswerte",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann sich Information verlässlicher als jeder andere Vermögenswert regelmäßig verdoppeln."
+            },
+            {
+              "text": "Sie kann sich regelmäßig verdoppeln",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren kann sich Information verlässlicher als jeder andere Vermögenswert regelmäßig verdoppeln."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie oft hat sich laut den Autoren das Preis-Leistungs-Verhältnis der Solarenergie verdoppelt?",
+          "beleg": "Consider that solar energy, which is powered by information technology, has been doubling in its price-performance every three years.",
+          "belegDe": "Man bedenke, dass sich bei der Solarenergie, die von Informationstechnik angetrieben wird, die Preis-Leistung alle drei Jahre verdoppelt hat.",
+          "optionen": [
+            {
+              "text": "Etwa einmal in zehn Jahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich die Preis-Leistung der Solarenergie alle drei Jahre."
+            },
+            {
+              "text": "Etwa einmal in fünf Jahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich die Preis-Leistung der Solarenergie alle drei Jahre."
+            },
+            {
+              "text": "Alle drei Jahre",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren verdoppelt sich die Preis-Leistung der Solarenergie alle drei Jahre."
+            },
+            {
+              "text": "Jedes Jahr einmal",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verdoppelt sich die Preis-Leistung der Solarenergie alle drei Jahre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-geometrisch-statt-arithmetisch",
+      "kurz": "Geometrisch, arithmetisch",
+      "titel": "Arithmetisch oder geometrisch: Ergebnisse je Einsatz",
+      "karte": "Nach den Autoren erreichen selbst hochmoderne klassische Unternehmen nur arithmetische Ergebnisse je Einsatz. Eine Exponential Organization (ExO) erreicht geometrische Ergebnisse je Einsatz, weil sie dem Verdopplungsmuster informationsbasierter Technik folgt. Die Organisationsstrukturen sind laut den Autoren noch sehr linear, besonders bei großen Firmen, und Matrixstrukturen funktionierten in einer informationsbasierten Welt nicht. Als Beispiel für raschen Aufstieg nennen sie Google: Der Umsatz sprang von 2002 bis 2012 auf das 125-Fache.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Art von Ergebnissen je Einsatz erreicht eine ExO laut den Autoren?",
+          "beleg": "an ExO achieves geometric outputs per input by riding the doubling-exponential pattern of information-based technologies.",
+          "belegDe": "eine ExO erreicht geometrische Ergebnisse je Einsatz, indem sie auf dem Verdopplungsmuster informationsbasierter Technologien reitet.",
+          "optionen": [
+            {
+              "text": "Geometrische Ergebnisse je Einsatz",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren erreicht eine ExO geometrische Ergebnisse je Einsatz."
+            },
+            {
+              "text": "Gleichbleibende Ergebnisse je Einsatz",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erreicht eine ExO geometrische Ergebnisse je Einsatz."
+            },
+            {
+              "text": "Arithmetische Ergebnisse je Einsatz",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erreicht eine ExO geometrische Ergebnisse je Einsatz."
+            },
+            {
+              "text": "Schwankende Ergebnisse je Einsatz",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erreicht eine ExO geometrische Ergebnisse je Einsatz."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie beschreiben die Autoren die Organisationsstrukturen, besonders großer Firmen?",
+          "beleg": "While the information-based world is now moving exponentially, our organizational structures are still very linear (especially large ones).",
+          "belegDe": "Während sich die informationsbasierte Welt nun exponentiell bewegt, sind unsere Organisationsstrukturen noch sehr linear (besonders die großen).",
+          "optionen": [
+            {
+              "text": "Noch sehr linear",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren sind die Organisationsstrukturen, besonders großer Firmen, noch sehr linear."
+            },
+            {
+              "text": "Überwiegend netzwerkartig organisiert",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind die Organisationsstrukturen, besonders großer Firmen, noch sehr linear."
+            },
+            {
+              "text": "Bereits weitgehend exponentiell aufgebaut",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind die Organisationsstrukturen, besonders großer Firmen, noch sehr linear."
+            },
+            {
+              "text": "Inzwischen stark dezentral geführt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind die Organisationsstrukturen, besonders großer Firmen, noch sehr linear."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie entwickelte sich Googles Umsatz von 2002 bis 2012 laut den Autoren?",
+          "beleg": "In 2002, Google’s revenues were less than a half-billion dollars. Ten years later, its revenues had jumped 125x and the company was generating a half-billion dollars every three days.",
+          "belegDe": "2002 lag Googles Umsatz unter einer halben Milliarde Dollar. Zehn Jahre später war er auf das 125-Fache gesprungen, und das Unternehmen erzielte alle drei Tage eine halbe Milliarde Dollar.",
+          "optionen": [
+            {
+              "text": "Er verdoppelte sich in den zehn Jahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sprang Googles Umsatz von 2002 bis 2012 auf das 125-Fache."
+            },
+            {
+              "text": "Er sprang auf das 125-Fache",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren sprang Googles Umsatz von 2002 bis 2012 auf das 125-Fache."
+            },
+            {
+              "text": "Er blieb unter einer halben Milliarde Dollar",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sprang Googles Umsatz von 2002 bis 2012 auf das 125-Fache."
+            },
+            {
+              "text": "Er stieg auf etwa das Zehnfache",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sprang Googles Umsatz von 2002 bis 2012 auf das 125-Fache."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-autowaesche-wetter",
+      "kurz": "Wetter und Autowäsche",
+      "titel": "Wettervorhersage und Autowäsche in Buenos Aires",
+      "karte": "Nach den Autoren bemerkte der argentinische Unternehmer Santiago Bilinkis im Januar 2013, dass die Umsätze der Autowaschbetriebe in Buenos Aires in einem Jahrzehnt um 50 Prozent gefallen waren, obwohl die Mittelschicht wuchs. Nach drei Monaten Recherche, in denen er prüfte, ob es mehr Waschbetriebe oder neue Wassersparregeln gab, fand er die Ursache: Dank mehr Rechenleistung und Daten waren Wettervorhersagen um 50 Prozent genauer geworden, und Fahrer, die Regen erwarten, waschen ihr Auto nicht. Die Autoren sehen darin eine Lehre: Ein informationsbasiertes Umfeld bietet grundlegend disruptive Chancen.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Um wie viel fielen die Umsätze der Waschbetriebe in Buenos Aires in einem Jahrzehnt?",
+          "beleg": "Buenos Aires car wash operators had seen their revenues drop 50 percent over the previous decade.",
+          "belegDe": "Die Autowaschbetriebe in Buenos Aires hatten in den vorangegangenen zehn Jahren einen Umsatzrückgang von 50 Prozent erlebt.",
+          "optionen": [
+            {
+              "text": "Um 50 Prozent",
+              "ok": true,
+              "fb": "Richtig: Die Umsätze der Waschbetriebe in Buenos Aires fielen nach den Autoren in einem Jahrzehnt um 50 Prozent."
+            },
+            {
+              "text": "Um etwa 75 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Umsätze der Waschbetriebe in Buenos Aires fielen nach den Autoren in einem Jahrzehnt um 50 Prozent."
+            },
+            {
+              "text": "Um etwa 25 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Umsätze der Waschbetriebe in Buenos Aires fielen nach den Autoren in einem Jahrzehnt um 50 Prozent."
+            },
+            {
+              "text": "Um etwa 10 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Umsätze der Waschbetriebe in Buenos Aires fielen nach den Autoren in einem Jahrzehnt um 50 Prozent."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was prüfte Bilinkis, bevor er die Ursache fand?",
+          "beleg": "checking whether there were more car washes on the market (there weren’t) or if new water conservation rules had been introduced (they hadn’t).",
+          "belegDe": "er prüfte, ob es mehr Autowaschbetriebe auf dem Markt gab (gab es nicht) oder ob neue Wassersparregeln eingeführt worden waren (waren sie nicht).",
+          "optionen": [
+            {
+              "text": "Ob es mehr Waschbetriebe gab und ob neue Wassersparregeln galten",
+              "ok": true,
+              "fb": "Richtig: Bilinkis prüfte nach den Autoren, ob es mehr Waschbetriebe gab und ob neue Wassersparregeln eingeführt worden waren."
+            },
+            {
+              "text": "Ob Kunden zu Billiganbietern wechselten und ob Steuern stiegen",
+              "ok": false,
+              "fb": "Falsch: Bilinkis prüfte nach den Autoren, ob es mehr Waschbetriebe gab und ob neue Wassersparregeln eingeführt worden waren."
+            },
+            {
+              "text": "Ob die Preise gefallen waren und ob neue Waschanlagen verbreitet waren",
+              "ok": false,
+              "fb": "Falsch: Bilinkis prüfte nach den Autoren, ob es mehr Waschbetriebe gab und ob neue Wassersparregeln eingeführt worden waren."
+            },
+            {
+              "text": "Ob es mehr Autos gab und ob neue Abgasregeln galten",
+              "ok": false,
+              "fb": "Falsch: Bilinkis prüfte nach den Autoren, ob es mehr Waschbetriebe gab und ob neue Wassersparregeln eingeführt worden waren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was hatte laut den Autoren die Besuche in den Waschbetrieben verringert?",
+          "beleg": "Thanks to increased computing power and data, weather forecasters had become 50 percent more accurate in their predictions during that period. When drivers know it’s going to rain, they skip the car wash, resulting in fewer visits.",
+          "belegDe": "Dank größerer Rechenleistung und mehr Daten waren Meteorologen in diesem Zeitraum um 50 Prozent genauer in ihren Vorhersagen geworden. Wenn Fahrer wissen, dass es regnet, lassen sie die Wäsche ausfallen, was zu weniger Besuchen führt.",
+          "optionen": [
+            {
+              "text": "Ein Rückgang der Luxuswagen, nach dem weniger Autos gewaschen werden mussten",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verringerten genauere Wettervorhersagen die Besuche: Wer Regen erwartet, lässt die Autowäsche ausfallen."
+            },
+            {
+              "text": "Mehr Waschbetriebe, nach denen die Kunden auf andere ausweichen konnten",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verringerten genauere Wettervorhersagen die Besuche: Wer Regen erwartet, lässt die Autowäsche ausfallen."
+            },
+            {
+              "text": "Genauere Wettervorhersagen, nach denen Fahrer bei Regen nicht wuschen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren verringerten genauere Wettervorhersagen die Besuche: Wer Regen erwartet, lässt die Autowäsche ausfallen."
+            },
+            {
+              "text": "Strengere Wassersparregeln, nach denen weniger Anlagen öffnen durften",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verringerten genauere Wettervorhersagen die Besuche: Wer Regen erwartet, lässt die Autowäsche ausfallen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-disruption-6d",
+      "kurz": "6Ds und Disruption",
+      "titel": "Die 6Ds und der Satz „disrupt yourself“",
+      "karte": "Die Autoren führen sechs Begriffe auf, die alle mit D beginnen (6Ds): Digitized, Deceptive, Disruptive, Dematerialize, Demonetize und Democratize. Nach den Autoren bietet ein informationsbasiertes Umfeld grundlegend disruptive Chancen. Sie zitieren den Leitsatz „Du musst dich selbst disruptieren, sonst tun es andere für dich“ und schreiben, er gelte für jeden Markt, jede Region und jede Branche. Disruption meint hier einen Umbruch, den ein Anbieter selbst oder ein anderer auslöst.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welcher Begriff gehört zu den 6Ds der Autoren?",
+          "beleg": "6Ds: Digitized, Deceptive, Disruptive, Dematerialize, Demonetize and Democratize.",
+          "belegDe": "6Ds: Digitized, Deceptive, Disruptive, Dematerialize, Demonetize und Democratize.",
+          "optionen": [
+            {
+              "text": "Demonetize",
+              "ok": true,
+              "fb": "Richtig: Demonetize gehört nach den Autoren zu den 6Ds."
+            },
+            {
+              "text": "Diversify",
+              "ok": false,
+              "fb": "Falsch: Demonetize gehört nach den Autoren zu den 6Ds."
+            },
+            {
+              "text": "Deregulate",
+              "ok": false,
+              "fb": "Falsch: Demonetize gehört nach den Autoren zu den 6Ds."
+            },
+            {
+              "text": "Decentralize",
+              "ok": false,
+              "fb": "Falsch: Demonetize gehört nach den Autoren zu den 6Ds."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was sollte man laut dem zitierten Leitsatz tun, bevor es andere tun?",
+          "beleg": "You have to disrupt yourself or others will do it for you.",
+          "belegDe": "Du musst dich selbst disruptieren, sonst tun es andere für dich.",
+          "optionen": [
+            {
+              "text": "Das Geschäftsmodell vor Neuem schützen",
+              "ok": false,
+              "fb": "Falsch: Der zitierte Leitsatz lautet: Man muss sich selbst disruptieren, sonst tun es andere."
+            },
+            {
+              "text": "Sich selbst disruptieren",
+              "ok": true,
+              "fb": "Richtig: Der zitierte Leitsatz lautet: Man muss sich selbst disruptieren, sonst tun es andere."
+            },
+            {
+              "text": "Konkurrenten rechtzeitig aufkaufen",
+              "ok": false,
+              "fb": "Falsch: Der zitierte Leitsatz lautet: Man muss sich selbst disruptieren, sonst tun es andere."
+            },
+            {
+              "text": "Eigene Märkte frühzeitig verlassen",
+              "ok": false,
+              "fb": "Falsch: Der zitierte Leitsatz lautet: Man muss sich selbst disruptieren, sonst tun es andere."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was bietet ein informationsbasiertes Umfeld nach den Autoren?",
+          "beleg": "an information-based environment delivers fundamentally disruptive opportunities.",
+          "belegDe": "ein informationsbasiertes Umfeld liefert grundlegend disruptive Chancen.",
+          "optionen": [
+            {
+              "text": "Dauerhaft sichere Einnahmen für Platzhirsche",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bietet ein informationsbasiertes Umfeld grundlegend disruptive Chancen."
+            },
+            {
+              "text": "Planbare Marktanteile für große Firmen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bietet ein informationsbasiertes Umfeld grundlegend disruptive Chancen."
+            },
+            {
+              "text": "Grundlegend disruptive Chancen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren bietet ein informationsbasiertes Umfeld grundlegend disruptive Chancen."
+            },
+            {
+              "text": "Geringere Ansprüche an die Rechenleistung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bietet ein informationsbasiertes Umfeld grundlegend disruptive Chancen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-kelly-acht-hebel",
+      "kurz": "Kelly: acht Eigenschaften",
+      "titel": "Wenn Information kostenlos ist: Kellys acht Eigenschaften",
+      "karte": "Nach den Autoren nennt Kelly, gemeint ist Kevin Kelly (Gründungsredakteur der Zeitschrift Wired), acht Eigenschaften für ein Geschäftsmodell, wenn die zugrunde liegende Information kostenlos ist: Immediacy (Unmittelbarkeit, Zeit verleiht Privileg), Personalization, Interpretation, Authenticity, Accessibility, Embodiment, Patronage und Findability. Zur Interpretation (Hilfe, die Lernkurve bei der Nutzung zu verkürzen) sagt Kelly scherzhaft: Software kostenlos, das Handbuch 10.000 Dollar. Findability entsteht nach den Autoren auf der Ebene von Aggregatoren, weil einzelne Kreative im Rauschen untergehen.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was schafft bei kostenlosen Produkten laut Kelly unter dem Stichwort Interpretation einen Mehrwert?",
+          "beleg": "Interpretation: Even if the product or service is free, there is still considerable added value to any service that can help shorten the learning curve to using it—or using it better.",
+          "belegDe": "Interpretation: Auch wenn das Produkt oder die Dienstleistung kostenlos ist, steckt erheblicher Mehrwert in jedem Service, der helfen kann, die Lernkurve bei der Nutzung zu verkürzen oder sie besser zu nutzen.",
+          "optionen": [
+            {
+              "text": "Hilfe, die Lernkurve bei der Nutzung zu verkürzen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren steckt bei der Interpretation der Mehrwert in Hilfe, die Lernkurve bei der Nutzung zu verkürzen."
+            },
+            {
+              "text": "Eine verlängerte Garantie auf das Produkt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren steckt bei der Interpretation der Mehrwert in Hilfe, die Lernkurve bei der Nutzung zu verkürzen."
+            },
+            {
+              "text": "Ein besonders niedriger Preis für das Zubehör",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren steckt bei der Interpretation der Mehrwert in Hilfe, die Lernkurve bei der Nutzung zu verkürzen."
+            },
+            {
+              "text": "Ein ansprechendes Design der Verpackung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren steckt bei der Interpretation der Mehrwert in Hilfe, die Lernkurve bei der Nutzung zu verkürzen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie fasst Kelly nach den Autoren scherzhaft Software und Handbuch zusammen?",
+          "beleg": "Software: free; the manual: $10,000.",
+          "belegDe": "Software: kostenlos; das Handbuch: 10.000 Dollar.",
+          "optionen": [
+            {
+              "text": "Software und Handbuch kosten je 10.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Kelly sagt nach den Autoren scherzhaft: Software kostenlos, das Handbuch 10.000 Dollar."
+            },
+            {
+              "text": "Software gegen Abo, das Handbuch gegen Spende",
+              "ok": false,
+              "fb": "Falsch: Kelly sagt nach den Autoren scherzhaft: Software kostenlos, das Handbuch 10.000 Dollar."
+            },
+            {
+              "text": "Software kostenlos, das Handbuch 10.000 Dollar",
+              "ok": true,
+              "fb": "Richtig: Kelly sagt nach den Autoren scherzhaft: Software kostenlos, das Handbuch 10.000 Dollar."
+            },
+            {
+              "text": "Software 10.000 Dollar, das Handbuch kostenlos",
+              "ok": false,
+              "fb": "Falsch: Kelly sagt nach den Autoren scherzhaft: Software kostenlos, das Handbuch 10.000 Dollar."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wann hat ein kreatives Werk laut Kellys Findability keinen Wert?",
+          "beleg": "Findability: A creative work has no value unless its potential audience can find it.",
+          "belegDe": "Findability: Ein kreatives Werk hat keinen Wert, wenn sein mögliches Publikum es nicht finden kann.",
+          "optionen": [
+            {
+              "text": "Wenn kein bekannter Kreativer es geschaffen hat",
+              "ok": false,
+              "fb": "Falsch: Nach Kelly hat ein kreatives Werk keinen Wert, wenn sein mögliches Publikum es nicht finden kann."
+            },
+            {
+              "text": "Wenn sein mögliches Publikum es nicht finden kann",
+              "ok": true,
+              "fb": "Richtig: Nach Kelly hat ein kreatives Werk keinen Wert, wenn sein mögliches Publikum es nicht finden kann."
+            },
+            {
+              "text": "Wenn es nicht in physischer Form vorliegt",
+              "ok": false,
+              "fb": "Falsch: Nach Kelly hat ein kreatives Werk keinen Wert, wenn sein mögliches Publikum es nicht finden kann."
+            },
+            {
+              "text": "Wenn es keinen Preis hat, den Fans zahlen würden",
+              "ok": false,
+              "fb": "Falsch: Nach Kelly hat ein kreatives Werk keinen Wert, wenn sein mögliches Publikum es nicht finden kann."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-mtp",
+      "kurz": "MTP: Sinn und Beteiligung",
+      "titel": "Massive Transformative Purpose (MTP): Sinn und Beteiligung",
+      "karte": "Der Begriff Massive Transformative Purpose (MTP) bleibt hier im englischen Wortlaut der Autoren. Die Autoren erinnern daran, dass sie ein Kapitel im Kern mit zwei Fragen begonnen haben: Was gibt einer Organisation Sinn? Was bringt Mitarbeiter, Kunden und sogar Außenstehende dazu, sich für den Erfolg dieses Unternehmens einzusetzen? Beim Aufbau einer Community nennen sie als einen Schritt, den MTP zu nutzen, um frühe Mitglieder anzuziehen und einzubinden.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür steht die Abkürzung MTP bei den Autoren?",
+          "beleg": "Massive Transformative Purpose (MTP)",
+          "belegDe": "Massive Transformative Purpose (MTP)",
+          "optionen": [
+            {
+              "text": "Measured Team Performance Plan",
+              "ok": false,
+              "fb": "Falsch: MTP steht bei den Autoren für Massive Transformative Purpose."
+            },
+            {
+              "text": "Modular Technology Platform Plan",
+              "ok": false,
+              "fb": "Falsch: MTP steht bei den Autoren für Massive Transformative Purpose."
+            },
+            {
+              "text": "Maximum Transformation Process",
+              "ok": false,
+              "fb": "Falsch: MTP steht bei den Autoren für Massive Transformative Purpose."
+            },
+            {
+              "text": "Massive Transformative Purpose",
+              "ok": true,
+              "fb": "Richtig: MTP steht bei den Autoren für Massive Transformative Purpose."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Frage stellen die Autoren zu Beginn eines ihrer Kapitel über Organisationen?",
+          "beleg": "What gives an organization meaning?",
+          "belegDe": "Was gibt einer Organisation Sinn?",
+          "optionen": [
+            {
+              "text": "Was gibt einer Organisation Sinn?",
+              "ok": true,
+              "fb": "Richtig: Die Autoren fragen im Kern, was einer Organisation Sinn gibt."
+            },
+            {
+              "text": "Wie wird eine Organisation besonders profitabel?",
+              "ok": false,
+              "fb": "Falsch: Die Autoren fragen im Kern, was einer Organisation Sinn gibt."
+            },
+            {
+              "text": "Wer leitet eine Organisation am besten?",
+              "ok": false,
+              "fb": "Falsch: Die Autoren fragen im Kern, was einer Organisation Sinn gibt."
+            },
+            {
+              "text": "Wie wächst eine Organisation am schnellsten?",
+              "ok": false,
+              "fb": "Falsch: Die Autoren fragen im Kern, was einer Organisation Sinn gibt."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wofür nutzt man laut den Autoren beim Aufbau einer Community den MTP?",
+          "beleg": "Use the MTP to attract and engage early members",
+          "belegDe": "Den MTP nutzen, um frühe Mitglieder anzuziehen und einzubinden",
+          "optionen": [
+            {
+              "text": "Um Geschäftsprozesse im Unternehmen zu verschlanken",
+              "ok": false,
+              "fb": "Falsch: Beim Aufbau einer Community soll der MTP nach den Autoren frühe Mitglieder anziehen und einbinden."
+            },
+            {
+              "text": "Um Investoren für die erste Runde zu gewinnen",
+              "ok": false,
+              "fb": "Falsch: Beim Aufbau einer Community soll der MTP nach den Autoren frühe Mitglieder anziehen und einbinden."
+            },
+            {
+              "text": "Um Konkurrenten in der Anfangszeit zu verdrängen",
+              "ok": false,
+              "fb": "Falsch: Beim Aufbau einer Community soll der MTP nach den Autoren frühe Mitglieder anziehen und einbinden."
+            },
+            {
+              "text": "Um frühe Mitglieder anzuziehen und einzubinden",
+              "ok": true,
+              "fb": "Richtig: Beim Aufbau einer Community soll der MTP nach den Autoren frühe Mitglieder anziehen und einbinden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-kultur-zappos",
+      "kurz": "Kultur und Zappos",
+      "titel": "Kultur: der Chef geht, die Kultur bleibt",
+      "karte": "Nach den Autoren sagt der Hotelier Chip Conley: Kultur ist das, was geschieht, wenn der Chef geht. David Vik, der „Company Coach“ von Zappos, nennt fünf Grundsätze, die Kultur im ganzen Unternehmen tragen: Vision (was man tut), Purpose (warum man es tut), Business Model (was einen dabei trägt), Wow- und Einzigartigkeitsfaktoren sowie Werte. Eine Unternehmenskultur beginnt laut den Autoren damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen, und das beginne mit dem OKR-System.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was ist Kultur laut dem zitierten Hotelier?",
+          "beleg": "Culture is what happens when the boss leaves.",
+          "belegDe": "Kultur ist das, was geschieht, wenn der Chef geht.",
+          "optionen": [
+            {
+              "text": "Das, was in den Leitlinien der Firma steht",
+              "ok": false,
+              "fb": "Falsch: Kultur ist nach dem zitierten Hotelier das, was geschieht, wenn der Chef geht."
+            },
+            {
+              "text": "Das, was geschieht, wenn der Chef geht",
+              "ok": true,
+              "fb": "Richtig: Kultur ist nach dem zitierten Hotelier das, was geschieht, wenn der Chef geht."
+            },
+            {
+              "text": "Das, was die Personalabteilung festlegt",
+              "ok": false,
+              "fb": "Falsch: Kultur ist nach dem zitierten Hotelier das, was geschieht, wenn der Chef geht."
+            },
+            {
+              "text": "Das, was Kunden in Bewertungen schreiben",
+              "ok": false,
+              "fb": "Falsch: Kultur ist nach dem zitierten Hotelier das, was geschieht, wenn der Chef geht."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wofür steht Purpose unter den fünf Grundsätzen bei Zappos?",
+          "beleg": "Vision: What you’re doing Purpose: Why you do it",
+          "belegDe": "Vision: Was du tust. Purpose: Warum du es tust.",
+          "optionen": [
+            {
+              "text": "Was einen von anderen unterscheidet",
+              "ok": false,
+              "fb": "Falsch: Purpose bedeutet bei Zappos nach David Vik: Warum man es tut."
+            },
+            {
+              "text": "Was einen dabei antreibt",
+              "ok": false,
+              "fb": "Falsch: Purpose bedeutet bei Zappos nach David Vik: Warum man es tut."
+            },
+            {
+              "text": "Warum man es tut",
+              "ok": true,
+              "fb": "Richtig: Purpose bedeutet bei Zappos nach David Vik: Warum man es tut."
+            },
+            {
+              "text": "Was man gerade tut",
+              "ok": false,
+              "fb": "Falsch: Purpose bedeutet bei Zappos nach David Vik: Warum man es tut."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Womit beginnt der Aufbau einer Unternehmenskultur laut den Autoren?",
+          "beleg": "Establishing a corporate culture starts with learning how to effectively track, manage and reward performance.",
+          "belegDe": "Eine Unternehmenskultur zu etablieren beginnt damit, zu lernen, wie man Leistung wirksam verfolgt, steuert und belohnt.",
+          "optionen": [
+            {
+              "text": "Mit dem Aufbau einer Abteilung für Kulturfragen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren beginnt eine Unternehmenskultur damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen."
+            },
+            {
+              "text": "Mit wirksamem Verfolgen, Steuern und Belohnen von Leistung",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren beginnt eine Unternehmenskultur damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen."
+            },
+            {
+              "text": "Mit der Auswahl eines Firmenslogans und fester Unternehmenswerte",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren beginnt eine Unternehmenskultur damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen."
+            },
+            {
+              "text": "Mit einem Leitbild, das die Geschäftsführung vorgibt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren beginnt eine Unternehmenskultur damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-experimentieren",
+      "kurz": "Schnellstes Lernen gewinnt",
+      "titel": "Wer am schnellsten lernt, gewinnt: Experimentieren und Skalieren",
+      "karte": "Nach den Autoren gehört zur Haltung der Lean-Startup-Philosophie, dass experimentiert und Scheitern eingeplant wird. Sie zitieren die Wettbewerbsregel der Gegenwart: Es gewinnt, wer am schnellsten lernt. Ein weiterer zitierter Satz: Erfolg ist ein schlechter Lehrer und verführt kluge Menschen zu der Annahme, sie könnten nicht verlieren. Aus dem Buch „The Innovator’s Method“ nennen sie den Rat, ein Vorhaben erst zu skalieren, wenn man es sicher hinbekommen hat.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wer gewinnt nach der zitierten Wettbewerbsregel der Gegenwart?",
+          "beleg": "The modern rule of competition is whoever learns fastest, wins.",
+          "belegDe": "Die moderne Wettbewerbsregel lautet: Wer am schnellsten lernt, gewinnt.",
+          "optionen": [
+            {
+              "text": "Wer die niedrigsten Preise bietet",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer die meisten Mittel einsetzt",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer am schnellsten lernt",
+              "ok": true,
+              "fb": "Richtig: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer die größte Marktmacht besitzt",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wozu verleitet Erfolg laut dem zitierten Satz kluge Menschen?",
+          "beleg": "Success is a lousy teacher. It seduces smart people into thinking they can’t lose.",
+          "belegDe": "Erfolg ist ein schlechter Lehrer. Er verführt kluge Menschen zu dem Glauben, sie könnten nicht verlieren.",
+          "optionen": [
+            {
+              "text": "Ihre Teams stärker zu kontrollieren als zuvor",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Neue Märkte zu meiden und bei Bewährtem zu bleiben",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Weitere Wetten mit höherem Risiko einzugehen",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Zu glauben, sie könnten nicht verlieren",
+              "ok": true,
+              "fb": "Richtig: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was rät der zitierte Satz aus „The Innovator’s Method“ vor dem Skalieren?",
+          "beleg": "Don’t try to scale it until you nail it.",
+          "belegDe": "Versuche nicht, es zu skalieren, bevor du es sicher hinbekommen hast.",
+          "optionen": [
+            {
+              "text": "Es erst sicher hinbekommen, dann skalieren",
+              "ok": true,
+              "fb": "Richtig: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst viele Kunden gewinnen, dann Fehler beheben",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst Geld einsammeln, dann den Betrieb vergrößern",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst Wettbewerber beobachten, dann eigene Pläne machen",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-scale-ideas-ueberblick",
+      "kurz": "SCALE und IDEAS",
+      "titel": "SCALE und IDEAS: Begriffe im Überblick",
+      "karte": "Nach den Autoren lassen sich SCALE-Elemente nutzen, um zu Plattformen zu werden: Crowdsourcing, Community-Management, Gamification (Spielelemente im Alltag), Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen (Leveraged Assets) und Staff on Demand (Personal auf Abruf). Daneben nennen sie IDEAS: Interfaces, Dashboards, Experimentation, Autonomy und Social Technologies. Außerdem schreiben sie, dass sich wichtige Geschäftsfunktionen aus der Organisation hinaus verlagern lassen, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür steht der Buchstabe E in der Abkürzung IDEAS?",
+          "beleg": "IDEAS. Interfaces Dashboards Experimentation Autonomy Social Technologies",
+          "belegDe": "IDEAS. Interfaces, Dashboards, Experimentation, Autonomy, Social Technologies",
+          "optionen": [
+            {
+              "text": "Engagement der Mitarbeiter",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Evaluation von Ergebnissen",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Effizienz der Prozesse",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Experimentation",
+              "ok": true,
+              "fb": "Richtig: Das E in IDEAS steht nach den Autoren für Experimentation."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welches Element zählen die Autoren zu den SCALE-Elementen?",
+          "beleg": "SCALE elements like crowdsourcing, community management, gamification, incentive competitions, data science, leveraged assets and staff on demand",
+          "belegDe": "SCALE-Elemente wie Crowdsourcing, Community-Management, Gamification, Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen und Staff on Demand",
+          "optionen": [
+            {
+              "text": "Autonomy (Eigenständigkeit der Teams)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Dashboards (Anzeigetafeln für Kennzahlen)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Interfaces (Schnittstellen zu Kunden)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Staff on Demand (Personal auf Abruf)",
+              "ok": true,
+              "fb": "Richtig: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wohin lassen sich laut den Autoren wichtige Geschäftsfunktionen verlagern?",
+          "beleg": "major business functions can be transferred outside of the organization—to users, fans, partners or the general public.",
+          "belegDe": "wichtige Geschäftsfunktionen lassen sich aus der Organisation hinaus verlagern, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
+          "optionen": [
+            {
+              "text": "In die Abteilung für Informationstechnik des Unternehmens",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "Nach außen, etwa zu Nutzern, Fans oder Partnern",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "In eine zentrale Konzerneinheit unter der Geschäftsleitung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "An wenige Spezialisten im oberen Management der Firma",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-zugang-statt-eigentum",
+      "kurz": "Zugang statt Eigentum",
+      "titel": "Zugang statt Eigentum: Waze nutzt Daten, die schon da sind",
+      "karte": "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten. Eigentum funktioniere dort gut, in einer überfließenden, informationsbasierten Welt arbeite Zugriff oder Teilen besser. Als Beispiel nennen sie Waze, das die GPS-Messwerte nutzte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, dass in einer Welt des Überflusses Zugang über Eigentum siegen werde.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür sind Organisationsstrukturen laut den Autoren entstanden?",
+          "beleg": "Our organizational structures have evolved to manage scarcity.",
+          "belegDe": "Unsere Organisationsstrukturen haben sich entwickelt, um Knappheit zu verwalten.",
+          "optionen": [
+            {
+              "text": "Um Knappheit zu verwalten",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um Mitarbeiter dauerhaft zu motivieren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um schnelles Wachstum zu steuern",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um Innovationen gezielt zu fördern",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Ressource nutzte Waze, ohne sie zu besitzen?",
+          "beleg": "Access resources you don’t own. In Waze’s case, the company made use of the GPS readings already on its users’ smartphones.",
+          "belegDe": "Greife auf Ressourcen zu, die dir nicht gehören. Im Fall von Waze nutzte das Unternehmen die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren.",
+          "optionen": [
+            {
+              "text": "Satelliten, die das Unternehmen selbst betrieb",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "Bilder aus Verkehrskameras der Stadtverwaltungen",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "Kartendaten aus einem eigenen Vermessungsteam",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "GPS-Messwerte auf den Smartphones der Nutzer",
+              "ok": true,
+              "fb": "Richtig: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was siegt in einer Welt des Überflusses laut dem zitierten Buch „Abundance“ über Eigentum?",
+          "beleg": "access will triumph over ownership.",
+          "belegDe": "Zugang wird über Eigentum siegen.",
+          "optionen": [
+            {
+              "text": "Das Teilen von Eigentum in Genossenschaften",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Zugang",
+              "ok": true,
+              "fb": "Richtig: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Der Schutz geistigen Eigentums durch Patente",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Die Bündelung von Eigentum bei Plattformen",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-community-drohne",
+      "kurz": "Community: Drohne 300 Dollar",
+      "titel": "Community: Predator für 4 Millionen, Eigenbau für 300 Dollar",
+      "karte": "Als Beispiel für die Wirkung einer Community nennen die Autoren einen Kostenvergleich: Ein Predator kostet 4 Millionen Dollar, die selbstgebaute Drohne (DIY) nur 300 Dollar. Ein im Buch zitierter Satz lautet: Wer Communities aufbaue und öffentlich arbeite, müsse die richtigen Leute nicht suchen, sie fänden einen. Als Schritte beim Aufbau nennen die Autoren: den MTP nutzen, um frühe Mitglieder anzuziehen, die Community pflegen und eine Plattform schaffen, die den Austausch unter Gleichen (Peer-to-Peer) automatisiert.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was kostet laut den Autoren die selbstgebaute Drohne im Vergleich zum Predator?",
+          "beleg": "A Predator costs $4 million. The DIY drone costs just $300.",
+          "belegDe": "Ein Predator kostet 4 Millionen Dollar. Die selbstgebaute Drohne kostet nur 300 Dollar.",
+          "optionen": [
+            {
+              "text": "300 Dollar",
+              "ok": true,
+              "fb": "Richtig: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "30.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "4.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "3 Millionen Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was geschieht laut dem zitierten Satz, wenn man Communities aufbaut und öffentlich arbeitet?",
+          "beleg": "you don’t have to find the right people, they find you.",
+          "belegDe": "du musst die richtigen Leute nicht finden, sie finden dich.",
+          "optionen": [
+            {
+              "text": "Konkurrenten übernehmen die Ideen deutlich schneller",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Die richtigen Leute finden einen selbst",
+              "ok": true,
+              "fb": "Richtig: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Man braucht Personalberater, um passende Leute zu finden",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Investoren verlangen früher mehr Mitsprache im Projekt",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was sollte laut den Autoren eine Plattform für eine Community leisten?",
+          "beleg": "Create a platform to automate peer-to-peer engagement.",
+          "belegDe": "Schaffe eine Plattform, um das Engagement unter Gleichen (Peer-to-Peer) zu automatisieren.",
+          "optionen": [
+            {
+              "text": "Die Kommunikation auf Führungskräfte begrenzen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Die Moderation durch Angestellte ersetzen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Den Austausch unter Gleichen automatisieren",
+              "ok": true,
+              "fb": "Richtig: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Die Mitglieder nach ihren Beiträgen bezahlen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-kaggle-allstate",
+      "kurz": "Kaggle und Allstate",
+      "titel": "Kaggle: Wettbewerb um den Algorithmus eines Versicherers",
+      "karte": "Nach den Autoren bietet Kaggle eine Plattform für private und öffentliche Algorithmus-Wettbewerbe, bei der mehr als 185.000 Datenwissenschaftler weltweit um Preise und Anerkennung antreten. 2011 ließ der Versicherer Allstate mit 40 Versicherungsmathematikern und Datenwissenschaftlern seinen über sechs Jahrzehnte optimierten Schadens-Algorithmus dort prüfen. 107 Teams übertrafen ihn binnen drei Tagen; nach drei Monaten war er um 271 Prozent verbessert. Zudem schreiben die Autoren: Die meisten klügsten Menschen der Welt haben nicht die passenden Qualifikationsnachweise.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie schnell wurde Allstates Algorithmus im Wettbewerb laut den Autoren übertroffen?",
+          "beleg": "It turned out that the Allstate algorithm, which has been carefully optimized for over six decades, was bested within three days by 107 competing teams.",
+          "belegDe": "Es stellte sich heraus, dass der Allstate-Algorithmus, der über sechs Jahrzehnte sorgfältig optimiert worden war, innerhalb von drei Tagen von 107 konkurrierenden Teams übertroffen wurde.",
+          "optionen": [
+            {
+              "text": "Innerhalb von drei Tagen",
+              "ok": true,
+              "fb": "Richtig: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Nach etwa drei Wochen",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Erst nach einem Jahr",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Nach rund sechs Monaten",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Um wie viel Prozent war der ursprüngliche Algorithmus am Ende des Wettbewerbs verbessert?",
+          "beleg": "Three months later, when the contest ended, Allstate’s original algorithm had been improved 271 percent.",
+          "belegDe": "Drei Monate später, als der Wettbewerb endete, war Allstates ursprünglicher Algorithmus um 271 Prozent verbessert worden.",
+          "optionen": [
+            {
+              "text": "Um 127 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 27 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 271 Prozent",
+              "ok": true,
+              "fb": "Richtig: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 71 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was trifft laut den Autoren auf die meisten der klügsten Menschen der Welt zu?",
+          "beleg": "The reality is that most of the world’s smartest people don’t have the right credentials.",
+          "belegDe": "Tatsächlich haben die meisten der klügsten Menschen der Welt nicht die passenden Qualifikationsnachweise.",
+          "optionen": [
+            {
+              "text": "Sie wollen an Wettbewerben um Preise nicht teilnehmen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Sie arbeiten bereits für Konkurrenten ohne Wechselwunsch",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Sie leben überwiegend in Ländern ohne Internetzugang",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Ihnen fehlen die passenden Qualifikationsnachweise",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-algorithmen-daten",
+      "kurz": "Algorithmen und Daten",
+      "titel": "Algorithmen: Die Welt läuft auf ihnen",
+      "karte": "Nach den Autoren läuft die Welt weitgehend auf Algorithmen, vom Antiblockiersystem über Amazons Empfehlungen und dynamische Flugpreise bis zur Kreditkarten-Betrugserkennung. 2012 baute ein Team bei Google X ein neuronales Netz aus 16.000 Prozessoren; nach drei Tagen mit zehn Millionen YouTube-Vorschaubildern erkannte es Katzen, ohne menschliches Eingreifen oder menschliche Eingaben. Fast alle Geschäftseinsichten und Entscheidungen von morgen seien datengetrieben. Als Nutzen von Big Data nennen sie die 5P: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Fähigkeit entwickelte das Netz bei Google X nach drei Tagen mit YouTube-Bildern?",
+          "beleg": "After allowing it to browse ten million randomly selected YouTube video thumbnails for three days, the network began to recognize cats",
+          "belegDe": "Nachdem man es drei Tage lang zehn Millionen zufällig ausgewählte YouTube-Vorschaubilder durchsuchen ließ, begann das Netz, Katzen zu erkennen",
+          "optionen": [
+            {
+              "text": "Es übersetzte die Videotitel",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es erkannte Katzen",
+              "ok": true,
+              "fb": "Richtig: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es sortierte Videos nach Genres",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es erkannte menschliche Gesichter",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was fehlte laut den Autoren beim Lernvorgang des Netzes bei Google X?",
+          "beleg": "Importantly, this was without any human intervention or input.",
+          "belegDe": "Wichtig: Das geschah ohne jedes menschliche Eingreifen oder jede menschliche Eingabe.",
+          "optionen": [
+            {
+              "text": "Ausreichend viele Beispielbilder von Katzen",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Eine Genehmigung der YouTube-Betreiber",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Die Verbindungen zwischen den Prozessoren",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Menschliches Eingreifen und menschliche Eingaben",
+              "ok": true,
+              "fb": "Richtig: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welcher Begriff gehört zu den 5P des Nutzens von Big Data nach den Autoren?",
+          "beleg": "5P benefits of big data: productivity, prevention, participation, personalization and prediction.",
+          "belegDe": "5P-Nutzen von Big Data: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
+          "optionen": [
+            {
+              "text": "Planungssicherheit",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Profitabilität",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Prävention",
+              "ok": true,
+              "fb": "Richtig: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Patentierung",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-okr",
+      "kurz": "OKR: Ziele von unten",
+      "titel": "OKR: Ziele von unten, Fortschritt in Zahlen",
+      "karte": "Nach den Autoren beantwortet die OKR-Methode (Objectives and Key Results) zwei Fragen: Wohin will ich? (Objectives) Woran merke ich, dass ich vorankomme? (Key Results). KPIs (Kennzahlen) legt man von oben nach unten fest, OKRs von unten nach oben. Objectives sind qualitativ, Key Results quantitativ. Mitarbeiterbeurteilungen seien von OKRs unabhängig. Als Orientierung nennen sie bis zu fünf Objectives und vier Key Results je Initiative; Key Results sollten zu 60 bis 70 Prozent erreicht werden, sonst sei die Latte zu niedrig.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie werden OKRs laut den Autoren im Unterschied zu KPIs festgelegt?",
+          "beleg": "KPIs are determined top-down, while OKRs are determined bottom-up.",
+          "belegDe": "KPIs werden von oben nach unten festgelegt, OKRs dagegen von unten nach oben.",
+          "optionen": [
+            {
+              "text": "Von unten nach oben",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten."
+            },
+            {
+              "text": "Gemeinsam mit externen Beratern im Quartalsrhythmus",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten."
+            },
+            {
+              "text": "Von oben nach unten durch die Geschäftsleitung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten."
+            },
+            {
+              "text": "Einmal jährlich durch die Personalabteilung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Erreichungsquote sollten Key Results laut den Autoren haben?",
+          "beleg": "key results should see an achievement rate of 60 to 70 percent; if they don’t, the bar has been set too low.",
+          "belegDe": "Key Results sollten eine Erreichungsquote von 60 bis 70 Prozent haben; wenn nicht, wurde die Latte zu niedrig gesetzt.",
+          "optionen": [
+            {
+              "text": "60 bis 70 Prozent",
+              "ok": true,
+              "fb": "Richtig: Key Results sollten nach den Autoren zu 60 bis 70 Prozent erreicht werden."
+            },
+            {
+              "text": "Rund 30 bis 40 Prozent",
+              "ok": false,
+              "fb": "Falsch: Key Results sollten nach den Autoren zu 60 bis 70 Prozent erreicht werden."
+            },
+            {
+              "text": "Rund 80 bis 90 Prozent",
+              "ok": false,
+              "fb": "Falsch: Key Results sollten nach den Autoren zu 60 bis 70 Prozent erreicht werden."
+            },
+            {
+              "text": "Rund 90 bis 100 Prozent",
+              "ok": false,
+              "fb": "Falsch: Key Results sollten nach den Autoren zu 60 bis 70 Prozent erreicht werden."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie unterscheiden sich Objectives und Key Results laut den Autoren in ihrer Art?",
+          "beleg": "Objectives are qualitative and Key Results are quantitative.",
+          "belegDe": "Objectives sind qualitativ und Key Results sind quantitativ.",
+          "optionen": [
+            {
+              "text": "Objectives sind qualitativ, Key Results quantitativ",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren sind Objectives qualitativ und Key Results quantitativ."
+            },
+            {
+              "text": "Objectives sind quantitativ, Key Results qualitativ",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Objectives qualitativ und Key Results quantitativ."
+            },
+            {
+              "text": "Beide sind quantitativ und zahlenbasiert",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Objectives qualitativ und Key Results quantitativ."
+            },
+            {
+              "text": "Beide sind qualitativ und beschreibend",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Objectives qualitativ und Key Results quantitativ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-dashboards-feedback",
+      "kurz": "Dashboards und Feedback",
+      "titel": "Dashboards: Fortschritt häufiger sichtbar machen",
+      "karte": "Nach den Autoren kostet das Sammeln interner Fortschrittszahlen Zeit, Mühe und teure IT; deshalb seien Ergebnisse meist jährlich, bestenfalls vierteljährlich erfasst worden. Für Verhaltensänderung und Wirkung nennen sie Spezifität und häufiges Feedback als wichtig und verweisen auf Ergebnisse aus Neurowissenschaft, Gamification und Verhaltensökonomie. Ein im Buch zitierter Satz lautet: Deine To-do-Liste sollte genauso süchtig machen wie deine Facebook-Pinnwand.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie wurden Ergebnisse früher laut den Autoren meist erfasst?",
+          "beleg": "That’s why results were usually tracked annually or, at best, quarterly.",
+          "belegDe": "Deshalb wurden Ergebnisse meist jährlich oder bestenfalls vierteljährlich erfasst.",
+          "optionen": [
+            {
+              "text": "Wöchentlich, bestenfalls täglich",
+              "ok": false,
+              "fb": "Falsch: Ergebnisse wurden nach den Autoren meist jährlich, bestenfalls vierteljährlich erfasst."
+            },
+            {
+              "text": "Monatlich, bestenfalls wöchentlich",
+              "ok": false,
+              "fb": "Falsch: Ergebnisse wurden nach den Autoren meist jährlich, bestenfalls vierteljährlich erfasst."
+            },
+            {
+              "text": "Jährlich, bestenfalls vierteljährlich",
+              "ok": true,
+              "fb": "Richtig: Ergebnisse wurden nach den Autoren meist jährlich, bestenfalls vierteljährlich erfasst."
+            },
+            {
+              "text": "Halbjährlich, bestenfalls monatlich",
+              "ok": false,
+              "fb": "Falsch: Ergebnisse wurden nach den Autoren meist jährlich, bestenfalls vierteljährlich erfasst."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Warum wurden interne Fortschrittszahlen früher selten erfasst?",
+          "beleg": "Collecting internal progress statistics takes time, effort and expensive IT.",
+          "belegDe": "Das Sammeln interner Fortschrittsstatistiken kostet Zeit, Mühe und teure IT.",
+          "optionen": [
+            {
+              "text": "Die Zahlen galten als vertraulich und durften nicht erhoben werden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kostet das Sammeln interner Fortschrittszahlen Zeit, Mühe und teure IT."
+            },
+            {
+              "text": "Es gab keine Vorgaben für die Erfassung durch Mitarbeiter",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kostet das Sammeln interner Fortschrittszahlen Zeit, Mühe und teure IT."
+            },
+            {
+              "text": "Das Sammeln kostet Zeit, Mühe und teure IT",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren kostet das Sammeln interner Fortschrittszahlen Zeit, Mühe und teure IT."
+            },
+            {
+              "text": "Die Führung hielt solche Zahlen für unwichtig und entbehrlich",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kostet das Sammeln interner Fortschrittszahlen Zeit, Mühe und teure IT."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welche zwei Merkmale heben die Autoren für Verhaltensänderung hervor?",
+          "beleg": "Scientific results in neuroscience, gamification and behavioral economics have shown the importance of both specificity and frequent feedback in driving behavioral change and, ultimately, having an impact.",
+          "belegDe": "Wissenschaftliche Ergebnisse aus Neurowissenschaft, Gamification und Verhaltensökonomie haben die Bedeutung von sowohl Spezifität als auch häufigem Feedback gezeigt, um Verhaltensänderung voranzutreiben und letztlich Wirkung zu erzielen.",
+          "optionen": [
+            {
+              "text": "Strenge Kontrolle und Quartalsberichte",
+              "ok": false,
+              "fb": "Falsch: Die Autoren nennen Spezifität und häufiges Feedback als wichtig für Verhaltensänderung."
+            },
+            {
+              "text": "Wettbewerb und feste Rangfolgen",
+              "ok": false,
+              "fb": "Falsch: Die Autoren nennen Spezifität und häufiges Feedback als wichtig für Verhaltensänderung."
+            },
+            {
+              "text": "Spezifität und häufiges Feedback",
+              "ok": true,
+              "fb": "Richtig: Die Autoren nennen Spezifität und häufiges Feedback als wichtig für Verhaltensänderung."
+            },
+            {
+              "text": "Lob und feste Bonuszahlungen",
+              "ok": false,
+              "fb": "Falsch: Die Autoren nennen Spezifität und häufiges Feedback als wichtig für Verhaltensänderung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-autonomie-teams",
+      "kurz": "Autonome Teams",
+      "titel": "Autonomie und selbstorganisierte Teams",
+      "karte": "Nach den Autoren ist Autonomie eine Voraussetzung für Innovation ohne Erlaubnis (permissionless innovation). Viele Exponential Organizations organisieren sich intern in selbstorganisierten, interdisziplinären Teams mit radikal dezentraler Entscheidungsgewalt. Die Autoren nennen auch den Ökonomen Scott Page von der University of Michigan: Diverse Teams beantworteten komplexe Fragen erfolgreicher als homogene Gruppen oder Einzelne.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür ist Autonomie laut den Autoren eine Voraussetzung?",
+          "beleg": "Autonomy is a prerequisite for permissionless innovation.",
+          "belegDe": "Autonomie ist eine Voraussetzung für Innovation ohne Erlaubnis.",
+          "optionen": [
+            {
+              "text": "Für niedrigere Kosten in der Produktion",
+              "ok": false,
+              "fb": "Falsch: Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis."
+            },
+            {
+              "text": "Für eine hohe Effizienz der Verwaltung",
+              "ok": false,
+              "fb": "Falsch: Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis."
+            },
+            {
+              "text": "Für klare Hierarchien im Konzern",
+              "ok": false,
+              "fb": "Falsch: Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis."
+            },
+            {
+              "text": "Für Innovation ohne vorherige Erlaubnis",
+              "ok": true,
+              "fb": "Richtig: Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie organisieren sich viele Exponential Organizations laut den Autoren intern?",
+          "beleg": "organizing internally—though not in traditional departments with layers of middle management, but rather by self-organized, interdisciplinary teams and with radically decentralized authority.",
+          "belegDe": "intern organisieren sie sich nicht in klassischen Abteilungen mit Schichten mittleren Managements, sondern in selbstorganisierten, interdisziplinären Teams mit radikal dezentraler Entscheidungsgewalt.",
+          "optionen": [
+            {
+              "text": "In Abteilungen mit mehreren Schichten mittleren Managements",
+              "ok": false,
+              "fb": "Falsch: Viele Exponential Organizations organisieren sich nach den Autoren in selbstorganisierten, interdisziplinären Teams."
+            },
+            {
+              "text": "In selbstorganisierten, interdisziplinären Teams",
+              "ok": true,
+              "fb": "Richtig: Viele Exponential Organizations organisieren sich nach den Autoren in selbstorganisierten, interdisziplinären Teams."
+            },
+            {
+              "text": "In Teams mit zentral festgelegten Anweisungen",
+              "ok": false,
+              "fb": "Falsch: Viele Exponential Organizations organisieren sich nach den Autoren in selbstorganisierten, interdisziplinären Teams."
+            },
+            {
+              "text": "In einer Matrix aus Fachbereichen und Projektgruppen",
+              "ok": false,
+              "fb": "Falsch: Viele Exponential Organizations organisieren sich nach den Autoren in selbstorganisierten, interdisziplinären Teams."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welche Teams beantworten komplexe Fragen laut dem erwähnten Ökonomen erfolgreicher?",
+          "beleg": "University of Michigan economist Scott Page found that diverse teams are more successful at answering complex questions than are homogenous groups or individuals",
+          "belegDe": "Der Ökonom Scott Page von der University of Michigan fand heraus, dass diverse Teams komplexe Fragen erfolgreicher beantworten als homogene Gruppen oder Einzelne",
+          "optionen": [
+            {
+              "text": "Große Gruppen mit vielen Hierarchiestufen",
+              "ok": false,
+              "fb": "Falsch: Diverse Teams beantworten komplexe Fragen nach dem erwähnten Ökonomen erfolgreicher."
+            },
+            {
+              "text": "Diverse Teams",
+              "ok": true,
+              "fb": "Richtig: Diverse Teams beantworten komplexe Fragen nach dem erwähnten Ökonomen erfolgreicher."
+            },
+            {
+              "text": "Gleichförmig besetzte Gruppen",
+              "ok": false,
+              "fb": "Falsch: Diverse Teams beantworten komplexe Fragen nach dem erwähnten Ökonomen erfolgreicher."
+            },
+            {
+              "text": "Einzelne hochqualifizierte Fachleute",
+              "ok": false,
+              "fb": "Falsch: Diverse Teams beantworten komplexe Fragen nach dem erwähnten Ökonomen erfolgreicher."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bruecken": [
+    {
+      "von": [
+        5
+      ],
+      "titel": "Isaacson: Zweck im Masterplan",
+      "url": "/buch/isaacson-elon-musk/",
+      "ziel": "isaacson-elon-musk"
+    },
+    {
+      "von": [
+        15
+      ],
+      "titel": "Harnish: Boss-lose Organisation",
+      "url": "/buch/harnish-scaling-up/",
+      "ziel": "harnish-scaling-up"
+    },
+    {
+      "von": [
+        13
+      ],
+      "titel": "Harnish: Quartalsziel und Rhythmus",
+      "url": "/buch/harnish-scaling-up/",
+      "ziel": "harnish-scaling-up"
+    }
+  ],
+  "platzhalter": false,
+  "suchBeschreibung": "Was macht eine Organisation exponentiell? {n} Lernkarten zu „Exponentielle Organisationen“ von Salim Ismail, Michael S. Malone und Yuri van Geest, je mit Quelle und {fragen} Fragen.",
+  "coverBreite": 467,
+  "coverHoehe": 700
+}
