@@ -21,16 +21,16 @@
     "Wetter und Autowäsche",
     "6Ds und Disruption",
     "Kelly: acht Eigenschaften",
+    "Zugang statt Eigentum",
+    "SCALE und IDEAS",
+    "Algorithmen und Daten",
+    "Kaggle und Allstate",
+    "Community: Drohne 300 Dollar",
     "MTP: Sinn und Beteiligung",
     "Kultur und Zappos",
-    "Schnellstes Lernen gewinnt",
-    "SCALE und IDEAS",
-    "Zugang statt Eigentum",
-    "Community: Drohne 300 Dollar",
-    "Kaggle und Allstate",
-    "Algorithmen und Daten",
     "OKR: Ziele von unten",
     "Dashboards und Feedback",
+    "Schnellstes Lernen gewinnt",
     "Autonome Teams"
   ],
   "kartenStatus": "Jede Karte nennt ihre Quelle und hat drei Fragen.",
@@ -64,6 +64,26 @@
       "titel": "Kelly: acht Eigenschaften"
     },
     {
+      "slug": "exo-zugang-statt-eigentum",
+      "titel": "Zugang statt Eigentum"
+    },
+    {
+      "slug": "exo-scale-ideas-ueberblick",
+      "titel": "SCALE und IDEAS"
+    },
+    {
+      "slug": "exo-algorithmen-daten",
+      "titel": "Algorithmen und Daten"
+    },
+    {
+      "slug": "exo-kaggle-allstate",
+      "titel": "Kaggle und Allstate"
+    },
+    {
+      "slug": "exo-community-drohne",
+      "titel": "Community: Drohne 300 Dollar"
+    },
+    {
       "slug": "exo-mtp",
       "titel": "MTP: Sinn und Beteiligung"
     },
@@ -72,36 +92,16 @@
       "titel": "Kultur und Zappos"
     },
     {
-      "slug": "exo-experimentieren",
-      "titel": "Schnellstes Lernen gewinnt"
-    },
-    {
-      "slug": "exo-scale-ideas-ueberblick",
-      "titel": "SCALE und IDEAS"
-    },
-    {
-      "slug": "exo-zugang-statt-eigentum",
-      "titel": "Zugang statt Eigentum"
-    },
-    {
-      "slug": "exo-community-drohne",
-      "titel": "Community: Drohne 300 Dollar"
-    },
-    {
-      "slug": "exo-kaggle-allstate",
-      "titel": "Kaggle und Allstate"
-    },
-    {
-      "slug": "exo-algorithmen-daten",
-      "titel": "Algorithmen und Daten"
-    },
-    {
       "slug": "exo-okr",
       "titel": "OKR: Ziele von unten"
     },
     {
       "slug": "exo-dashboards-feedback",
       "titel": "Dashboards und Feedback"
+    },
+    {
+      "slug": "exo-experimentieren",
+      "titel": "Schnellstes Lernen gewinnt"
     },
     {
       "slug": "exo-autonomie-teams",
@@ -131,7 +131,7 @@
     ],
     [
       2,
-      12,
+      7,
       "verwandt"
     ],
     [
@@ -141,57 +141,12 @@
     ],
     [
       4,
-      9,
-      "verwandt"
-    ],
-    [
       5,
+      "verwandt"
+    ],
+    [
       10,
-      "verwandt"
-    ],
-    [
-      5,
-      6,
-      "verwandt"
-    ],
-    [
-      6,
-      13,
-      "verwandt"
-    ],
-    [
-      7,
-      14,
-      "verwandt"
-    ],
-    [
-      7,
-      15,
-      "verwandt"
-    ],
-    [
-      8,
-      10,
-      "verwandt"
-    ],
-    [
-      8,
-      12,
-      "verwandt"
-    ],
-    [
-      8,
       9,
-      "verwandt"
-    ],
-    [
-      8,
-      13,
-      "verwandt"
-    ],
-    [
-      8,
-      15,
       "verwandt"
     ],
     [
@@ -205,8 +160,58 @@
       "verwandt"
     ],
     [
-      13,
       14,
+      13,
+      "verwandt"
+    ],
+    [
+      14,
+      15,
+      "verwandt"
+    ],
+    [
+      6,
+      9,
+      "verwandt"
+    ],
+    [
+      6,
+      7,
+      "verwandt"
+    ],
+    [
+      6,
+      5,
+      "verwandt"
+    ],
+    [
+      6,
+      12,
+      "verwandt"
+    ],
+    [
+      6,
+      15,
+      "verwandt"
+    ],
+    [
+      9,
+      8,
+      "verwandt"
+    ],
+    [
+      8,
+      7,
+      "verwandt"
+    ],
+    [
+      12,
+      13,
+      "verwandt"
+    ],
+    [
+      1,
+      2,
       "verwandt"
     ]
   ],
@@ -223,7 +228,7 @@
       "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten; in einer informationsbasierten Welt arbeite Zugriff oder Teilen besser. Waze nutzte die GPS-Messwerte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, Zugang werde über Eigentum siegen. Für den Fall, dass Information kostenlos ist, nennt Kelly, gemeint ist Kevin Kelly (Gründungsredakteur der Zeitschrift Wired), nach den Autoren acht Eigenschaften, darunter Interpretation und Findability.",
       "Als IDEAS nennen die Autoren Interfaces, Dashboards, Experimentation, Autonomy und Social Technologies. Nach ihnen werden OKRs von unten nach oben festgelegt, KPIs von oben nach unten, und Key Results sollten zu 60 bis 70 Prozent erreicht werden. Ergebnisse wurden früher meist jährlich, bestenfalls vierteljährlich erfasst; für Verhaltensänderung nennen die Autoren Spezifität und häufiges Feedback als wichtig. Autonomie ist nach den Autoren eine Voraussetzung für Innovation ohne Erlaubnis, und viele ExOs organisieren sich in selbstorganisierten, interdisziplinären Teams mit radikal dezentraler Entscheidungsgewalt. Mit Organisationen ohne Boss befasst sich auch [[buch:harnish-scaling-up|Verne Harnishs „Scaling Up“]]: Nach Harnish experimentieren einige Firmen mit einer Boss-losen Organisation, in der im Prinzip jeder sein eigener Anführer ist, und er nennt sie agile Scaleups.",
       "Zitiert wird die Wettbewerbsregel, dass gewinnt, wer am schnellsten lernt, und der Rat, ein Vorhaben erst zu skalieren, wenn man es sicher hinbekommen hat. Nach den Autoren sagt der Hotelier Chip Conley, Kultur sei das, was geschieht, wenn der Chef geht, und eine Unternehmenskultur beginne damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen. Als Leitsatz zitieren sie außerdem, man müsse sich selbst disruptieren, sonst täten es andere.",
-      "Unsere Einordnung: Die Karten stellen die Begriffe des Buchs in vier Gruppen nebeneinander: Information beschleunigt alles, Zweck, Kultur und Lernen, SCALE als Zugang von außen sowie IDEAS mit Steuern, Messen und Teams.",
+      "Unsere Einordnung: Die Karten folgen einer Geschichte in vier Schritten: Information beschleunigt alles, SCALE als Zugang von außen, Zweck und Kultur als Brücke nach innen, IDEAS mit Steuern, Messen und Teams.",
       "Wer die Karten durchspielt, kann erkunden, wie Zweck, Community, Algorithmen, Kennzahlen und selbstorganisierte Teams zusammenhängen."
     ],
     "autor": "Heiko Miertzsch",
@@ -721,6 +726,496 @@
       ]
     },
     {
+      "slug": "exo-zugang-statt-eigentum",
+      "kurz": "Zugang statt Eigentum",
+      "titel": "Zugang statt Eigentum: Waze nutzt Daten, die schon da sind",
+      "karte": "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten. Eigentum funktioniere dort gut, in einer überfließenden, informationsbasierten Welt arbeite Zugriff oder Teilen besser. Als Beispiel nennen sie Waze, das die GPS-Messwerte nutzte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, dass in einer Welt des Überflusses Zugang über Eigentum siegen werde.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür sind Organisationsstrukturen laut den Autoren entstanden?",
+          "beleg": "Our organizational structures have evolved to manage scarcity.",
+          "belegDe": "Unsere Organisationsstrukturen haben sich entwickelt, um Knappheit zu verwalten.",
+          "optionen": [
+            {
+              "text": "Um Knappheit zu verwalten",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um Mitarbeiter dauerhaft zu motivieren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um schnelles Wachstum zu steuern",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            },
+            {
+              "text": "Um Innovationen gezielt zu fördern",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Ressource nutzte Waze, ohne sie zu besitzen?",
+          "beleg": "Access resources you don’t own. In Waze’s case, the company made use of the GPS readings already on its users’ smartphones.",
+          "belegDe": "Greife auf Ressourcen zu, die dir nicht gehören. Im Fall von Waze nutzte das Unternehmen die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren.",
+          "optionen": [
+            {
+              "text": "Satelliten, die das Unternehmen selbst betrieb",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "Bilder aus Verkehrskameras der Stadtverwaltungen",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "Kartendaten aus einem eigenen Vermessungsteam",
+              "ok": false,
+              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            },
+            {
+              "text": "GPS-Messwerte auf den Smartphones der Nutzer",
+              "ok": true,
+              "fb": "Richtig: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was siegt in einer Welt des Überflusses laut dem zitierten Buch „Abundance“ über Eigentum?",
+          "beleg": "access will triumph over ownership.",
+          "belegDe": "Zugang wird über Eigentum siegen.",
+          "optionen": [
+            {
+              "text": "Das Teilen von Eigentum in Genossenschaften",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Zugang",
+              "ok": true,
+              "fb": "Richtig: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Der Schutz geistigen Eigentums durch Patente",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            },
+            {
+              "text": "Die Bündelung von Eigentum bei Plattformen",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-scale-ideas-ueberblick",
+      "kurz": "SCALE und IDEAS",
+      "titel": "SCALE und IDEAS: Begriffe im Überblick",
+      "karte": "Nach den Autoren lassen sich SCALE-Elemente nutzen, um zu Plattformen zu werden: Crowdsourcing, Community-Management, Gamification (Spielelemente im Alltag), Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen (Leveraged Assets) und Staff on Demand (Personal auf Abruf). Daneben nennen sie IDEAS: Interfaces, Dashboards, Experimentation, Autonomy und Social Technologies. Außerdem schreiben sie, dass sich wichtige Geschäftsfunktionen aus der Organisation hinaus verlagern lassen, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wofür steht der Buchstabe E in der Abkürzung IDEAS?",
+          "beleg": "IDEAS. Interfaces Dashboards Experimentation Autonomy Social Technologies",
+          "belegDe": "IDEAS. Interfaces, Dashboards, Experimentation, Autonomy, Social Technologies",
+          "optionen": [
+            {
+              "text": "Engagement der Mitarbeiter",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Evaluation von Ergebnissen",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Effizienz der Prozesse",
+              "ok": false,
+              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
+            },
+            {
+              "text": "Experimentation",
+              "ok": true,
+              "fb": "Richtig: Das E in IDEAS steht nach den Autoren für Experimentation."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welches Element zählen die Autoren zu den SCALE-Elementen?",
+          "beleg": "SCALE elements like crowdsourcing, community management, gamification, incentive competitions, data science, leveraged assets and staff on demand",
+          "belegDe": "SCALE-Elemente wie Crowdsourcing, Community-Management, Gamification, Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen und Staff on Demand",
+          "optionen": [
+            {
+              "text": "Autonomy (Eigenständigkeit der Teams)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Dashboards (Anzeigetafeln für Kennzahlen)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Interfaces (Schnittstellen zu Kunden)",
+              "ok": false,
+              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            },
+            {
+              "text": "Staff on Demand (Personal auf Abruf)",
+              "ok": true,
+              "fb": "Richtig: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wohin lassen sich laut den Autoren wichtige Geschäftsfunktionen verlagern?",
+          "beleg": "major business functions can be transferred outside of the organization—to users, fans, partners or the general public.",
+          "belegDe": "wichtige Geschäftsfunktionen lassen sich aus der Organisation hinaus verlagern, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
+          "optionen": [
+            {
+              "text": "In die Abteilung für Informationstechnik des Unternehmens",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "Nach außen, etwa zu Nutzern, Fans oder Partnern",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "In eine zentrale Konzerneinheit unter der Geschäftsleitung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            },
+            {
+              "text": "An wenige Spezialisten im oberen Management der Firma",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-algorithmen-daten",
+      "kurz": "Algorithmen und Daten",
+      "titel": "Algorithmen: Die Welt läuft auf ihnen",
+      "karte": "Nach den Autoren läuft die Welt weitgehend auf Algorithmen, vom Antiblockiersystem über Amazons Empfehlungen und dynamische Flugpreise bis zur Kreditkarten-Betrugserkennung. 2012 baute ein Team bei Google X ein neuronales Netz aus 16.000 Prozessoren; nach drei Tagen mit zehn Millionen YouTube-Vorschaubildern erkannte es Katzen, ohne menschliches Eingreifen oder menschliche Eingaben. Fast alle Geschäftseinsichten und Entscheidungen von morgen seien datengetrieben. Als Nutzen von Big Data nennen sie die 5P: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Fähigkeit entwickelte das Netz bei Google X nach drei Tagen mit YouTube-Bildern?",
+          "beleg": "After allowing it to browse ten million randomly selected YouTube video thumbnails for three days, the network began to recognize cats",
+          "belegDe": "Nachdem man es drei Tage lang zehn Millionen zufällig ausgewählte YouTube-Vorschaubilder durchsuchen ließ, begann das Netz, Katzen zu erkennen",
+          "optionen": [
+            {
+              "text": "Es übersetzte die Videotitel",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es erkannte Katzen",
+              "ok": true,
+              "fb": "Richtig: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es sortierte Videos nach Genres",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            },
+            {
+              "text": "Es erkannte menschliche Gesichter",
+              "ok": false,
+              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was fehlte laut den Autoren beim Lernvorgang des Netzes bei Google X?",
+          "beleg": "Importantly, this was without any human intervention or input.",
+          "belegDe": "Wichtig: Das geschah ohne jedes menschliche Eingreifen oder jede menschliche Eingabe.",
+          "optionen": [
+            {
+              "text": "Ausreichend viele Beispielbilder von Katzen",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Eine Genehmigung der YouTube-Betreiber",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Die Verbindungen zwischen den Prozessoren",
+              "ok": false,
+              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            },
+            {
+              "text": "Menschliches Eingreifen und menschliche Eingaben",
+              "ok": true,
+              "fb": "Richtig: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welcher Begriff gehört zu den 5P des Nutzens von Big Data nach den Autoren?",
+          "beleg": "5P benefits of big data: productivity, prevention, participation, personalization and prediction.",
+          "belegDe": "5P-Nutzen von Big Data: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
+          "optionen": [
+            {
+              "text": "Planungssicherheit",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Profitabilität",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Prävention",
+              "ok": true,
+              "fb": "Richtig: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            },
+            {
+              "text": "Patentierung",
+              "ok": false,
+              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-kaggle-allstate",
+      "kurz": "Kaggle und Allstate",
+      "titel": "Kaggle: Wettbewerb um den Algorithmus eines Versicherers",
+      "karte": "Nach den Autoren bietet Kaggle eine Plattform für private und öffentliche Algorithmus-Wettbewerbe, bei der mehr als 185.000 Datenwissenschaftler weltweit um Preise und Anerkennung antreten. 2011 ließ der Versicherer Allstate mit 40 Versicherungsmathematikern und Datenwissenschaftlern seinen über sechs Jahrzehnte optimierten Schadens-Algorithmus dort prüfen. 107 Teams übertrafen ihn binnen drei Tagen; nach drei Monaten war er um 271 Prozent verbessert. Zudem schreiben die Autoren: Die meisten klügsten Menschen der Welt haben nicht die passenden Qualifikationsnachweise.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie schnell wurde Allstates Algorithmus im Wettbewerb laut den Autoren übertroffen?",
+          "beleg": "It turned out that the Allstate algorithm, which has been carefully optimized for over six decades, was bested within three days by 107 competing teams.",
+          "belegDe": "Es stellte sich heraus, dass der Allstate-Algorithmus, der über sechs Jahrzehnte sorgfältig optimiert worden war, innerhalb von drei Tagen von 107 konkurrierenden Teams übertroffen wurde.",
+          "optionen": [
+            {
+              "text": "Innerhalb von drei Tagen",
+              "ok": true,
+              "fb": "Richtig: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Nach etwa drei Wochen",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Erst nach einem Jahr",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            },
+            {
+              "text": "Nach rund sechs Monaten",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Um wie viel Prozent war der ursprüngliche Algorithmus am Ende des Wettbewerbs verbessert?",
+          "beleg": "Three months later, when the contest ended, Allstate’s original algorithm had been improved 271 percent.",
+          "belegDe": "Drei Monate später, als der Wettbewerb endete, war Allstates ursprünglicher Algorithmus um 271 Prozent verbessert worden.",
+          "optionen": [
+            {
+              "text": "Um 127 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 27 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 271 Prozent",
+              "ok": true,
+              "fb": "Richtig: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            },
+            {
+              "text": "Um 71 Prozent",
+              "ok": false,
+              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was trifft laut den Autoren auf die meisten der klügsten Menschen der Welt zu?",
+          "beleg": "The reality is that most of the world’s smartest people don’t have the right credentials.",
+          "belegDe": "Tatsächlich haben die meisten der klügsten Menschen der Welt nicht die passenden Qualifikationsnachweise.",
+          "optionen": [
+            {
+              "text": "Sie wollen an Wettbewerben um Preise nicht teilnehmen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Sie arbeiten bereits für Konkurrenten ohne Wechselwunsch",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Sie leben überwiegend in Ländern ohne Internetzugang",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            },
+            {
+              "text": "Ihnen fehlen die passenden Qualifikationsnachweise",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "exo-community-drohne",
+      "kurz": "Community: Drohne 300 Dollar",
+      "titel": "Community: Predator für 4 Millionen, Eigenbau für 300 Dollar",
+      "karte": "Als Beispiel für die Wirkung einer Community nennen die Autoren einen Kostenvergleich: Ein Predator kostet 4 Millionen Dollar, die selbstgebaute Drohne (DIY) nur 300 Dollar. Ein im Buch zitierter Satz lautet: Wer Communities aufbaue und öffentlich arbeite, müsse die richtigen Leute nicht suchen, sie fänden einen. Als Schritte beim Aufbau nennen die Autoren: den MTP nutzen, um frühe Mitglieder anzuziehen, die Community pflegen und eine Plattform schaffen, die den Austausch unter Gleichen (Peer-to-Peer) automatisiert.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was kostet laut den Autoren die selbstgebaute Drohne im Vergleich zum Predator?",
+          "beleg": "A Predator costs $4 million. The DIY drone costs just $300.",
+          "belegDe": "Ein Predator kostet 4 Millionen Dollar. Die selbstgebaute Drohne kostet nur 300 Dollar.",
+          "optionen": [
+            {
+              "text": "300 Dollar",
+              "ok": true,
+              "fb": "Richtig: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "30.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "4.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            },
+            {
+              "text": "3 Millionen Dollar",
+              "ok": false,
+              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was geschieht laut dem zitierten Satz, wenn man Communities aufbaut und öffentlich arbeitet?",
+          "beleg": "you don’t have to find the right people, they find you.",
+          "belegDe": "du musst die richtigen Leute nicht finden, sie finden dich.",
+          "optionen": [
+            {
+              "text": "Konkurrenten übernehmen die Ideen deutlich schneller",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Die richtigen Leute finden einen selbst",
+              "ok": true,
+              "fb": "Richtig: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Man braucht Personalberater, um passende Leute zu finden",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            },
+            {
+              "text": "Investoren verlangen früher mehr Mitsprache im Projekt",
+              "ok": false,
+              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was sollte laut den Autoren eine Plattform für eine Community leisten?",
+          "beleg": "Create a platform to automate peer-to-peer engagement.",
+          "belegDe": "Schaffe eine Plattform, um das Engagement unter Gleichen (Peer-to-Peer) zu automatisieren.",
+          "optionen": [
+            {
+              "text": "Die Kommunikation auf Führungskräfte begrenzen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Die Moderation durch Angestellte ersetzen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Den Austausch unter Gleichen automatisieren",
+              "ok": true,
+              "fb": "Richtig: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            },
+            {
+              "text": "Die Mitglieder nach ihren Beiträgen bezahlen",
+              "ok": false,
+              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "exo-mtp",
       "kurz": "MTP: Sinn und Beteiligung",
       "titel": "Massive Transformative Purpose (MTP): Sinn und Beteiligung",
@@ -911,594 +1406,6 @@
               "text": "Mit einem Leitbild, das die Geschäftsführung vorgibt",
               "ok": false,
               "fb": "Falsch: Nach den Autoren beginnt eine Unternehmenskultur damit, Leistung wirksam zu verfolgen, zu steuern und zu belohnen."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-experimentieren",
-      "kurz": "Schnellstes Lernen gewinnt",
-      "titel": "Wer am schnellsten lernt, gewinnt: Experimentieren und Skalieren",
-      "karte": "Nach den Autoren gehört zur Haltung der Lean-Startup-Philosophie, dass experimentiert und Scheitern eingeplant wird. Sie zitieren die Wettbewerbsregel der Gegenwart: Es gewinnt, wer am schnellsten lernt. Ein weiterer zitierter Satz: Erfolg ist ein schlechter Lehrer und verführt kluge Menschen zu der Annahme, sie könnten nicht verlieren. Aus dem Buch „The Innovator’s Method“ nennen sie den Rat, ein Vorhaben erst zu skalieren, wenn man es sicher hinbekommen hat.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Wer gewinnt nach der zitierten Wettbewerbsregel der Gegenwart?",
-          "beleg": "The modern rule of competition is whoever learns fastest, wins.",
-          "belegDe": "Die moderne Wettbewerbsregel lautet: Wer am schnellsten lernt, gewinnt.",
-          "optionen": [
-            {
-              "text": "Wer die niedrigsten Preise bietet",
-              "ok": false,
-              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
-            },
-            {
-              "text": "Wer die meisten Mittel einsetzt",
-              "ok": false,
-              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
-            },
-            {
-              "text": "Wer am schnellsten lernt",
-              "ok": true,
-              "fb": "Richtig: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
-            },
-            {
-              "text": "Wer die größte Marktmacht besitzt",
-              "ok": false,
-              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Wozu verleitet Erfolg laut dem zitierten Satz kluge Menschen?",
-          "beleg": "Success is a lousy teacher. It seduces smart people into thinking they can’t lose.",
-          "belegDe": "Erfolg ist ein schlechter Lehrer. Er verführt kluge Menschen zu dem Glauben, sie könnten nicht verlieren.",
-          "optionen": [
-            {
-              "text": "Ihre Teams stärker zu kontrollieren als zuvor",
-              "ok": false,
-              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
-            },
-            {
-              "text": "Neue Märkte zu meiden und bei Bewährtem zu bleiben",
-              "ok": false,
-              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
-            },
-            {
-              "text": "Weitere Wetten mit höherem Risiko einzugehen",
-              "ok": false,
-              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
-            },
-            {
-              "text": "Zu glauben, sie könnten nicht verlieren",
-              "ok": true,
-              "fb": "Richtig: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Was rät der zitierte Satz aus „The Innovator’s Method“ vor dem Skalieren?",
-          "beleg": "Don’t try to scale it until you nail it.",
-          "belegDe": "Versuche nicht, es zu skalieren, bevor du es sicher hinbekommen hast.",
-          "optionen": [
-            {
-              "text": "Es erst sicher hinbekommen, dann skalieren",
-              "ok": true,
-              "fb": "Richtig: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
-            },
-            {
-              "text": "Erst viele Kunden gewinnen, dann Fehler beheben",
-              "ok": false,
-              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
-            },
-            {
-              "text": "Erst Geld einsammeln, dann den Betrieb vergrößern",
-              "ok": false,
-              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
-            },
-            {
-              "text": "Erst Wettbewerber beobachten, dann eigene Pläne machen",
-              "ok": false,
-              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-scale-ideas-ueberblick",
-      "kurz": "SCALE und IDEAS",
-      "titel": "SCALE und IDEAS: Begriffe im Überblick",
-      "karte": "Nach den Autoren lassen sich SCALE-Elemente nutzen, um zu Plattformen zu werden: Crowdsourcing, Community-Management, Gamification (Spielelemente im Alltag), Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen (Leveraged Assets) und Staff on Demand (Personal auf Abruf). Daneben nennen sie IDEAS: Interfaces, Dashboards, Experimentation, Autonomy und Social Technologies. Außerdem schreiben sie, dass sich wichtige Geschäftsfunktionen aus der Organisation hinaus verlagern lassen, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Wofür steht der Buchstabe E in der Abkürzung IDEAS?",
-          "beleg": "IDEAS. Interfaces Dashboards Experimentation Autonomy Social Technologies",
-          "belegDe": "IDEAS. Interfaces, Dashboards, Experimentation, Autonomy, Social Technologies",
-          "optionen": [
-            {
-              "text": "Engagement der Mitarbeiter",
-              "ok": false,
-              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
-            },
-            {
-              "text": "Evaluation von Ergebnissen",
-              "ok": false,
-              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
-            },
-            {
-              "text": "Effizienz der Prozesse",
-              "ok": false,
-              "fb": "Falsch: Das E in IDEAS steht nach den Autoren für Experimentation."
-            },
-            {
-              "text": "Experimentation",
-              "ok": true,
-              "fb": "Richtig: Das E in IDEAS steht nach den Autoren für Experimentation."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Welches Element zählen die Autoren zu den SCALE-Elementen?",
-          "beleg": "SCALE elements like crowdsourcing, community management, gamification, incentive competitions, data science, leveraged assets and staff on demand",
-          "belegDe": "SCALE-Elemente wie Crowdsourcing, Community-Management, Gamification, Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen und Staff on Demand",
-          "optionen": [
-            {
-              "text": "Autonomy (Eigenständigkeit der Teams)",
-              "ok": false,
-              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
-            },
-            {
-              "text": "Dashboards (Anzeigetafeln für Kennzahlen)",
-              "ok": false,
-              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
-            },
-            {
-              "text": "Interfaces (Schnittstellen zu Kunden)",
-              "ok": false,
-              "fb": "Falsch: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
-            },
-            {
-              "text": "Staff on Demand (Personal auf Abruf)",
-              "ok": true,
-              "fb": "Richtig: Staff on Demand gehört nach den Autoren zu den SCALE-Elementen."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Wohin lassen sich laut den Autoren wichtige Geschäftsfunktionen verlagern?",
-          "beleg": "major business functions can be transferred outside of the organization—to users, fans, partners or the general public.",
-          "belegDe": "wichtige Geschäftsfunktionen lassen sich aus der Organisation hinaus verlagern, zu Nutzern, Fans, Partnern oder der Öffentlichkeit.",
-          "optionen": [
-            {
-              "text": "In die Abteilung für Informationstechnik des Unternehmens",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
-            },
-            {
-              "text": "Nach außen, etwa zu Nutzern, Fans oder Partnern",
-              "ok": true,
-              "fb": "Richtig: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
-            },
-            {
-              "text": "In eine zentrale Konzerneinheit unter der Geschäftsleitung",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
-            },
-            {
-              "text": "An wenige Spezialisten im oberen Management der Firma",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren lassen sich wichtige Geschäftsfunktionen nach außen verlagern, etwa zu Nutzern, Fans oder Partnern."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-zugang-statt-eigentum",
-      "kurz": "Zugang statt Eigentum",
-      "titel": "Zugang statt Eigentum: Waze nutzt Daten, die schon da sind",
-      "karte": "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten. Eigentum funktioniere dort gut, in einer überfließenden, informationsbasierten Welt arbeite Zugriff oder Teilen besser. Als Beispiel nennen sie Waze, das die GPS-Messwerte nutzte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, dass in einer Welt des Überflusses Zugang über Eigentum siegen werde.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Wofür sind Organisationsstrukturen laut den Autoren entstanden?",
-          "beleg": "Our organizational structures have evolved to manage scarcity.",
-          "belegDe": "Unsere Organisationsstrukturen haben sich entwickelt, um Knappheit zu verwalten.",
-          "optionen": [
-            {
-              "text": "Um Knappheit zu verwalten",
-              "ok": true,
-              "fb": "Richtig: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
-            },
-            {
-              "text": "Um Mitarbeiter dauerhaft zu motivieren",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
-            },
-            {
-              "text": "Um schnelles Wachstum zu steuern",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
-            },
-            {
-              "text": "Um Innovationen gezielt zu fördern",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Welche Ressource nutzte Waze, ohne sie zu besitzen?",
-          "beleg": "Access resources you don’t own. In Waze’s case, the company made use of the GPS readings already on its users’ smartphones.",
-          "belegDe": "Greife auf Ressourcen zu, die dir nicht gehören. Im Fall von Waze nutzte das Unternehmen die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren.",
-          "optionen": [
-            {
-              "text": "Satelliten, die das Unternehmen selbst betrieb",
-              "ok": false,
-              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
-            },
-            {
-              "text": "Bilder aus Verkehrskameras der Stadtverwaltungen",
-              "ok": false,
-              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
-            },
-            {
-              "text": "Kartendaten aus einem eigenen Vermessungsteam",
-              "ok": false,
-              "fb": "Falsch: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
-            },
-            {
-              "text": "GPS-Messwerte auf den Smartphones der Nutzer",
-              "ok": true,
-              "fb": "Richtig: Waze nutzte nach den Autoren die GPS-Messwerte, die ohnehin auf den Smartphones seiner Nutzer waren."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Was siegt in einer Welt des Überflusses laut dem zitierten Buch „Abundance“ über Eigentum?",
-          "beleg": "access will triumph over ownership.",
-          "belegDe": "Zugang wird über Eigentum siegen.",
-          "optionen": [
-            {
-              "text": "Das Teilen von Eigentum in Genossenschaften",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
-            },
-            {
-              "text": "Zugang",
-              "ok": true,
-              "fb": "Richtig: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
-            },
-            {
-              "text": "Der Schutz geistigen Eigentums durch Patente",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
-            },
-            {
-              "text": "Die Bündelung von Eigentum bei Plattformen",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Buch wird Zugang über Eigentum siegen."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-community-drohne",
-      "kurz": "Community: Drohne 300 Dollar",
-      "titel": "Community: Predator für 4 Millionen, Eigenbau für 300 Dollar",
-      "karte": "Als Beispiel für die Wirkung einer Community nennen die Autoren einen Kostenvergleich: Ein Predator kostet 4 Millionen Dollar, die selbstgebaute Drohne (DIY) nur 300 Dollar. Ein im Buch zitierter Satz lautet: Wer Communities aufbaue und öffentlich arbeite, müsse die richtigen Leute nicht suchen, sie fänden einen. Als Schritte beim Aufbau nennen die Autoren: den MTP nutzen, um frühe Mitglieder anzuziehen, die Community pflegen und eine Plattform schaffen, die den Austausch unter Gleichen (Peer-to-Peer) automatisiert.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Was kostet laut den Autoren die selbstgebaute Drohne im Vergleich zum Predator?",
-          "beleg": "A Predator costs $4 million. The DIY drone costs just $300.",
-          "belegDe": "Ein Predator kostet 4 Millionen Dollar. Die selbstgebaute Drohne kostet nur 300 Dollar.",
-          "optionen": [
-            {
-              "text": "300 Dollar",
-              "ok": true,
-              "fb": "Richtig: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
-            },
-            {
-              "text": "30.000 Dollar",
-              "ok": false,
-              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
-            },
-            {
-              "text": "4.000 Dollar",
-              "ok": false,
-              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
-            },
-            {
-              "text": "3 Millionen Dollar",
-              "ok": false,
-              "fb": "Falsch: Die selbstgebaute Drohne kostet nach den Autoren 300 Dollar, der Predator 4 Millionen Dollar."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Was geschieht laut dem zitierten Satz, wenn man Communities aufbaut und öffentlich arbeitet?",
-          "beleg": "you don’t have to find the right people, they find you.",
-          "belegDe": "du musst die richtigen Leute nicht finden, sie finden dich.",
-          "optionen": [
-            {
-              "text": "Konkurrenten übernehmen die Ideen deutlich schneller",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
-            },
-            {
-              "text": "Die richtigen Leute finden einen selbst",
-              "ok": true,
-              "fb": "Richtig: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
-            },
-            {
-              "text": "Man braucht Personalberater, um passende Leute zu finden",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
-            },
-            {
-              "text": "Investoren verlangen früher mehr Mitsprache im Projekt",
-              "ok": false,
-              "fb": "Falsch: Nach dem zitierten Satz müssen Gründer die richtigen Leute nicht finden, sie finden einen selbst."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Was sollte laut den Autoren eine Plattform für eine Community leisten?",
-          "beleg": "Create a platform to automate peer-to-peer engagement.",
-          "belegDe": "Schaffe eine Plattform, um das Engagement unter Gleichen (Peer-to-Peer) zu automatisieren.",
-          "optionen": [
-            {
-              "text": "Die Kommunikation auf Führungskräfte begrenzen",
-              "ok": false,
-              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
-            },
-            {
-              "text": "Die Moderation durch Angestellte ersetzen",
-              "ok": false,
-              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
-            },
-            {
-              "text": "Den Austausch unter Gleichen automatisieren",
-              "ok": true,
-              "fb": "Richtig: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
-            },
-            {
-              "text": "Die Mitglieder nach ihren Beiträgen bezahlen",
-              "ok": false,
-              "fb": "Falsch: Eine Plattform soll nach den Autoren den Austausch unter Gleichen (Peer-to-Peer) automatisieren."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-kaggle-allstate",
-      "kurz": "Kaggle und Allstate",
-      "titel": "Kaggle: Wettbewerb um den Algorithmus eines Versicherers",
-      "karte": "Nach den Autoren bietet Kaggle eine Plattform für private und öffentliche Algorithmus-Wettbewerbe, bei der mehr als 185.000 Datenwissenschaftler weltweit um Preise und Anerkennung antreten. 2011 ließ der Versicherer Allstate mit 40 Versicherungsmathematikern und Datenwissenschaftlern seinen über sechs Jahrzehnte optimierten Schadens-Algorithmus dort prüfen. 107 Teams übertrafen ihn binnen drei Tagen; nach drei Monaten war er um 271 Prozent verbessert. Zudem schreiben die Autoren: Die meisten klügsten Menschen der Welt haben nicht die passenden Qualifikationsnachweise.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Wie schnell wurde Allstates Algorithmus im Wettbewerb laut den Autoren übertroffen?",
-          "beleg": "It turned out that the Allstate algorithm, which has been carefully optimized for over six decades, was bested within three days by 107 competing teams.",
-          "belegDe": "Es stellte sich heraus, dass der Allstate-Algorithmus, der über sechs Jahrzehnte sorgfältig optimiert worden war, innerhalb von drei Tagen von 107 konkurrierenden Teams übertroffen wurde.",
-          "optionen": [
-            {
-              "text": "Innerhalb von drei Tagen",
-              "ok": true,
-              "fb": "Richtig: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
-            },
-            {
-              "text": "Nach etwa drei Wochen",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
-            },
-            {
-              "text": "Erst nach einem Jahr",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
-            },
-            {
-              "text": "Nach rund sechs Monaten",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus wurde nach den Autoren innerhalb von drei Tagen von 107 Teams übertroffen."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Um wie viel Prozent war der ursprüngliche Algorithmus am Ende des Wettbewerbs verbessert?",
-          "beleg": "Three months later, when the contest ended, Allstate’s original algorithm had been improved 271 percent.",
-          "belegDe": "Drei Monate später, als der Wettbewerb endete, war Allstates ursprünglicher Algorithmus um 271 Prozent verbessert worden.",
-          "optionen": [
-            {
-              "text": "Um 127 Prozent",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
-            },
-            {
-              "text": "Um 27 Prozent",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
-            },
-            {
-              "text": "Um 271 Prozent",
-              "ok": true,
-              "fb": "Richtig: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
-            },
-            {
-              "text": "Um 71 Prozent",
-              "ok": false,
-              "fb": "Falsch: Allstates Algorithmus war nach den Autoren am Ende des Wettbewerbs um 271 Prozent verbessert."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Was trifft laut den Autoren auf die meisten der klügsten Menschen der Welt zu?",
-          "beleg": "The reality is that most of the world’s smartest people don’t have the right credentials.",
-          "belegDe": "Tatsächlich haben die meisten der klügsten Menschen der Welt nicht die passenden Qualifikationsnachweise.",
-          "optionen": [
-            {
-              "text": "Sie wollen an Wettbewerben um Preise nicht teilnehmen",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
-            },
-            {
-              "text": "Sie arbeiten bereits für Konkurrenten ohne Wechselwunsch",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
-            },
-            {
-              "text": "Sie leben überwiegend in Ländern ohne Internetzugang",
-              "ok": false,
-              "fb": "Falsch: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
-            },
-            {
-              "text": "Ihnen fehlen die passenden Qualifikationsnachweise",
-              "ok": true,
-              "fb": "Richtig: Nach den Autoren fehlen den meisten der klügsten Menschen der Welt die passenden Qualifikationsnachweise."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "exo-algorithmen-daten",
-      "kurz": "Algorithmen und Daten",
-      "titel": "Algorithmen: Die Welt läuft auf ihnen",
-      "karte": "Nach den Autoren läuft die Welt weitgehend auf Algorithmen, vom Antiblockiersystem über Amazons Empfehlungen und dynamische Flugpreise bis zur Kreditkarten-Betrugserkennung. 2012 baute ein Team bei Google X ein neuronales Netz aus 16.000 Prozessoren; nach drei Tagen mit zehn Millionen YouTube-Vorschaubildern erkannte es Katzen, ohne menschliches Eingreifen oder menschliche Eingaben. Fast alle Geschäftseinsichten und Entscheidungen von morgen seien datengetrieben. Als Nutzen von Big Data nennen sie die 5P: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
-      "quelle": {
-        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
-        "url": "",
-        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
-        "abgerufen": ""
-      },
-      "fragen": [
-        {
-          "n": 1,
-          "frage": "Welche Fähigkeit entwickelte das Netz bei Google X nach drei Tagen mit YouTube-Bildern?",
-          "beleg": "After allowing it to browse ten million randomly selected YouTube video thumbnails for three days, the network began to recognize cats",
-          "belegDe": "Nachdem man es drei Tage lang zehn Millionen zufällig ausgewählte YouTube-Vorschaubilder durchsuchen ließ, begann das Netz, Katzen zu erkennen",
-          "optionen": [
-            {
-              "text": "Es übersetzte die Videotitel",
-              "ok": false,
-              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
-            },
-            {
-              "text": "Es erkannte Katzen",
-              "ok": true,
-              "fb": "Richtig: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
-            },
-            {
-              "text": "Es sortierte Videos nach Genres",
-              "ok": false,
-              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
-            },
-            {
-              "text": "Es erkannte menschliche Gesichter",
-              "ok": false,
-              "fb": "Falsch: Das Netz bei Google X erkannte nach den Autoren nach drei Tagen mit YouTube-Bildern Katzen."
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "frage": "Was fehlte laut den Autoren beim Lernvorgang des Netzes bei Google X?",
-          "beleg": "Importantly, this was without any human intervention or input.",
-          "belegDe": "Wichtig: Das geschah ohne jedes menschliche Eingreifen oder jede menschliche Eingabe.",
-          "optionen": [
-            {
-              "text": "Ausreichend viele Beispielbilder von Katzen",
-              "ok": false,
-              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
-            },
-            {
-              "text": "Eine Genehmigung der YouTube-Betreiber",
-              "ok": false,
-              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
-            },
-            {
-              "text": "Die Verbindungen zwischen den Prozessoren",
-              "ok": false,
-              "fb": "Falsch: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
-            },
-            {
-              "text": "Menschliches Eingreifen und menschliche Eingaben",
-              "ok": true,
-              "fb": "Richtig: Das Netz lernte nach den Autoren ohne menschliches Eingreifen oder menschliche Eingaben."
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "frage": "Welcher Begriff gehört zu den 5P des Nutzens von Big Data nach den Autoren?",
-          "beleg": "5P benefits of big data: productivity, prevention, participation, personalization and prediction.",
-          "belegDe": "5P-Nutzen von Big Data: Produktivität, Prävention, Teilhabe, Personalisierung und Vorhersage.",
-          "optionen": [
-            {
-              "text": "Planungssicherheit",
-              "ok": false,
-              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
-            },
-            {
-              "text": "Profitabilität",
-              "ok": false,
-              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
-            },
-            {
-              "text": "Prävention",
-              "ok": true,
-              "fb": "Richtig: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
-            },
-            {
-              "text": "Patentierung",
-              "ok": false,
-              "fb": "Falsch: Prävention gehört nach den Autoren zu den 5P des Nutzens von Big Data."
             }
           ]
         }
@@ -1701,6 +1608,104 @@
       ]
     },
     {
+      "slug": "exo-experimentieren",
+      "kurz": "Schnellstes Lernen gewinnt",
+      "titel": "Wer am schnellsten lernt, gewinnt: Experimentieren und Skalieren",
+      "karte": "Nach den Autoren gehört zur Haltung der Lean-Startup-Philosophie, dass experimentiert und Scheitern eingeplant wird. Sie zitieren die Wettbewerbsregel der Gegenwart: Es gewinnt, wer am schnellsten lernt. Ein weiterer zitierter Satz: Erfolg ist ein schlechter Lehrer und verführt kluge Menschen zu der Annahme, sie könnten nicht verlieren. Aus dem Buch „The Innovator’s Method“ nennen sie den Rat, ein Vorhaben erst zu skalieren, wenn man es sicher hinbekommen hat.",
+      "quelle": {
+        "titel": "Exponential Organizations (Ismail, Malone, van Geest), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Salim Ismail, Michael S. Malone, Yuri van Geest: Exponential Organizations (englische Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wer gewinnt nach der zitierten Wettbewerbsregel der Gegenwart?",
+          "beleg": "The modern rule of competition is whoever learns fastest, wins.",
+          "belegDe": "Die moderne Wettbewerbsregel lautet: Wer am schnellsten lernt, gewinnt.",
+          "optionen": [
+            {
+              "text": "Wer die niedrigsten Preise bietet",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer die meisten Mittel einsetzt",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer am schnellsten lernt",
+              "ok": true,
+              "fb": "Richtig: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            },
+            {
+              "text": "Wer die größte Marktmacht besitzt",
+              "ok": false,
+              "fb": "Falsch: Nach der zitierten Regel gewinnt, wer am schnellsten lernt."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wozu verleitet Erfolg laut dem zitierten Satz kluge Menschen?",
+          "beleg": "Success is a lousy teacher. It seduces smart people into thinking they can’t lose.",
+          "belegDe": "Erfolg ist ein schlechter Lehrer. Er verführt kluge Menschen zu dem Glauben, sie könnten nicht verlieren.",
+          "optionen": [
+            {
+              "text": "Ihre Teams stärker zu kontrollieren als zuvor",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Neue Märkte zu meiden und bei Bewährtem zu bleiben",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Weitere Wetten mit höherem Risiko einzugehen",
+              "ok": false,
+              "fb": "Falsch: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            },
+            {
+              "text": "Zu glauben, sie könnten nicht verlieren",
+              "ok": true,
+              "fb": "Richtig: Erfolg verführt nach dem zitierten Satz kluge Menschen zu dem Glauben, sie könnten nicht verlieren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was rät der zitierte Satz aus „The Innovator’s Method“ vor dem Skalieren?",
+          "beleg": "Don’t try to scale it until you nail it.",
+          "belegDe": "Versuche nicht, es zu skalieren, bevor du es sicher hinbekommen hast.",
+          "optionen": [
+            {
+              "text": "Es erst sicher hinbekommen, dann skalieren",
+              "ok": true,
+              "fb": "Richtig: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst viele Kunden gewinnen, dann Fehler beheben",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst Geld einsammeln, dann den Betrieb vergrößern",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            },
+            {
+              "text": "Erst Wettbewerber beobachten, dann eigene Pläne machen",
+              "ok": false,
+              "fb": "Falsch: Der Rat lautet nach den Autoren: Ein Vorhaben erst sicher hinbekommen, dann skalieren."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "exo-autonomie-teams",
       "kurz": "Autonome Teams",
       "titel": "Autonomie und selbstorganisierte Teams",
@@ -1802,7 +1807,7 @@
   "bruecken": [
     {
       "von": [
-        5
+        10
       ],
       "titel": "Isaacson: Zweck im Masterplan",
       "url": "/buch/isaacson-elon-musk/",
@@ -1818,7 +1823,7 @@
     },
     {
       "von": [
-        13
+        12
       ],
       "titel": "Harnish: Quartalsziel und Rhythmus",
       "url": "/buch/harnish-scaling-up/",
