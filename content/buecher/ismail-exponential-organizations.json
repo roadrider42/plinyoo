@@ -220,7 +220,7 @@
     "titel": "Exponentiell wachsen: Was das Buch von 2014 über KI heute lehrt",
     "anreisser": "2014: die Preis-Leistung von Daten verdoppelt sich alle ein bis zwei Jahre. Heute vervielfacht KI die Verarbeitungsgeschwindigkeit noch einmal. Was aus dem Buch gilt jetzt noch — und was wird dadurch erst richtig interessant?",
     "absaetze": [
-      "Das Buch „Exponentielle Organisationen\" erschien 2014. Es beschreibt, wie sich im informationsbasierten Umfeld die Preis-Leistung alle ein bis zwei Jahre verdoppelt und wie Organisationen auf dieses Wachstum zugreifen. Zwölf Jahre später vervielfacht KI die Verarbeitungsgeschwindigkeit noch einmal. Was aus dem Buch gilt jetzt noch — und was wird dadurch erst richtig interessant? Die Karten dieser Seite stammen aus den Markierungen eines Lesers in der englischen Ausgabe; verfasst ist das Buch von Salim Ismail (Gründungsdirektor der Singularity University) mit Michael S. Malone und Yuri van Geest.",
+      "Das Buch „Exponentielle Organisationen\" erschien 2014. Es beschreibt, wie sich im informationsbasierten Umfeld die Preis-Leistung alle ein bis zwei Jahre verdoppelt und wie Organisationen auf dieses Wachstum zugreifen. Zwölf Jahre später vervielfacht KI die Verarbeitungsgeschwindigkeit noch einmal. Was aus dem Buch gilt jetzt noch — und was wird dadurch erst richtig interessant? Die Karten dieser Seite stammen aus meinen eigenen Markierungen in der englischen Ausgabe; verfasst ist das Buch von Salim Ismail (Gründungsdirektor der Singularity University) mit Michael S. Malone und Yuri van Geest.",
       "Nach den Autoren springt die Entwicklung in einem informationsbasierten Umfeld auf einen exponentiellen Wachstumspfad: Das Preis-Leistungs-Verhältnis verdoppelt sich alle ein bis zwei Jahre. Eine Exponential Organization (ExO) erreicht nach ihnen geometrische Ergebnisse je Einsatz, selbst hochmoderne klassische Unternehmen nur arithmetische. Als Beispiel nennen sie Google, dessen Umsatz von 2002 bis 2012 auf das 125-Fache sprang. Ein anderes Beispiel: Santiago Bilinkis, ein argentinischer Unternehmer, fand nach drei Monaten Recherche heraus, dass genauere Wettervorhersagen die Umsätze der Waschbetriebe in Buenos Aires gedrückt hatten.",
       "Nach den Autoren sind Organisationsstrukturen entstanden, um Knappheit zu verwalten; in einer informationsbasierten Welt arbeite Zugriff oder Teilen besser. Waze nutzte die GPS-Messwerte, die auf den Smartphones seiner Nutzer ohnehin vorhanden waren. Peter Diamandis (Gründer der XPRIZE-Stiftung) und Steven Kotler (Autor und Journalist) argumentieren in „Abundance“, Zugang werde über Eigentum siegen. Für den Fall, dass Information kostenlos ist, nennt Kelly, gemeint ist Kevin Kelly (Gründungsredakteur der Zeitschrift Wired), nach den Autoren acht Eigenschaften, darunter Interpretation und Findability.",
       "Nach den Autoren lassen sich SCALE-Elemente nutzen, um zu Plattformen zu werden: Crowdsourcing, Community-Management, Gamification, Anreizwettbewerbe, Datenwissenschaft, gehebelte Ressourcen und Staff on Demand (Personal auf Abruf). Wichtige Geschäftsfunktionen lassen sich laut den Autoren zu Nutzern, Fans, Partnern oder der Öffentlichkeit verlagern. Beim Wettbewerb auf der Plattform Kaggle wurde der über sechs Jahrzehnte optimierte Algorithmus des Versicherers Allstate nach den Autoren binnen drei Tagen von 107 Teams übertroffen und am Ende um 271 Prozent verbessert. Die Welt läuft laut den Autoren weitgehend auf Algorithmen, und fast alle Geschäftseinsichten von morgen seien datengetrieben.",
@@ -233,7 +233,7 @@
       "Wer die Karten durchspielt, kann erkunden, wie Zweck, Community, Algorithmen, Kennzahlen und selbstorganisierte Teams zusammenhängen."
     ],
     "autor": "Heiko Miertzsch",
-    "grundlage": "Aus den Markierungen eines Lesers in der englischen Ausgabe des Buchs „Exponential Organizations“ (Diversion Books, 2014); die deutschen Fassungen der Belege sind unsere Übersetzung."
+    "grundlage": "Grundlage sind eigene Markierungen in der englischen Ausgabe des Buchs „Exponential Organizations“ (Diversion Books, 2014); die deutschen Fassungen der Belege sind unsere Übersetzung."
   },
   "kartenvoll": [
     {
@@ -1834,5 +1834,6 @@
   "platzhalter": false,
   "suchBeschreibung": "Exponentiell wachsen: Was das Buch von 2014 über KI heute lehrt. {n} Lernkarten zu „Exponentielle Organisationen“, je mit Quelle und {fragen} Fragen.",
   "coverBreite": 467,
-  "coverHoehe": 700
+  "coverHoehe": 700,
+  "liveSeit": "2026-12-06"
 }

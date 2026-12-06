@@ -1165,8 +1165,14 @@ async function main() {
     if (!/^[a-z0-9-]+$/.test(b.slug)) throw new Error(`${f}: Slug nur a-z, 0-9, Bindestrich`);
     alle.push(b);
   }
-  // Veröffentlichte Bücher, das neueste (höchste nr) zuerst. Ohne nr zählt die Dateireihenfolge.
-  const sichtbar = alle.filter((b) => !b.draft || mitEntwuerfen).sort((x, y) => (y.nr ?? 0) - (x.nr ?? 0));
+  // Veröffentlichte Bücher, das neueste zuerst. Zuerst nach liveSeit (ISO-Datum, höchstes zuerst, Fallback leer),
+  // dann nach nr (höchste zuerst, Fallback 0). So steuert liveSeit die chronologische Reihenfolge, auch wenn ein Buch mit
+  // niedrigerer nr später live geht; Bücher ohne liveSeit fallen auf die nr-Reihenfolge zurück.
+  const sichtbar = alle.filter((b) => !b.draft || mitEntwuerfen).sort((x, y) => {
+    const d = (y.liveSeit ?? '').localeCompare(x.liveSeit ?? '');
+    if (d !== 0) return d;
+    return (y.nr ?? 0) - (x.nr ?? 0);
+  });
   const neu = sichtbar[0];
   // Jede Brücke prüfen, auch die von Entwürfen: ein Ziel außerhalb /buch/<slug>/ oder ohne Buch bricht den Bau (#505 Q2-6).
   const alleSlugs = new Set(alle.map((b) => b.slug));
