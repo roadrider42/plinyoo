@@ -226,6 +226,7 @@ def main():
         "amazonUrl": str(meta.get("amazon_url") or "").strip(),
         "cover": "cover.jpg" if cover else "",
         "coverCredit": str(meta.get("cover_credit") or "").strip(),
+        "liveSeit": str(meta.get("live_seit") or "").strip(),
         "naechsteWoche": str(meta.get("ausblick") or "").strip(),
         "probeTitel": "Probier es an den Karten aus",
         "graphTitel": str(meta.get("graph_titel") or f"Der Wissensgraph zu {meta['titel_buch']}").strip(),
