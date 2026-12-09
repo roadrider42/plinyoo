@@ -7,7 +7,7 @@
   "hero": {
     "login": "Anmelden",
     "eyebrow": "Lernplattform — Coach und Begleiter in einem",
-    "title": "Dein Lernpfad ist einzigartig.",
+    "title": "Lernplattform mit Lernkarten",
     "subtitle": "Du weißt, wo du heute stehst und wohin du willst. Den Weg dazwischen findest du auf Karten, die aufeinander verweisen — nicht in einem Kursplan.",
     "cta": "Ich will dabei sein",
     "cta_primary": "Ich will dabei sein",
@@ -675,8 +675,8 @@
   },
   "seo": {
     "start": {
-      "title": "plinyoo: Lernplattform für Wissen, Teams und eigene Wege",
-      "description": "Dein Lernpfad ist einzigartig. Finde deinen Weg auf Karten, die aufeinander verweisen — nicht in einem Kursplan."
+      "title": "Lernplattform mit Lernkarten | plinyoo",
+      "description": "Lernplattform mit Lernkarten: Dein Lernpfad ist einzigartig. Finde deinen Weg auf Karten, die aufeinander verweisen — nicht in einem Kursplan."
     },
     "zugang": {
       "title": "Zugang | plinyoo",

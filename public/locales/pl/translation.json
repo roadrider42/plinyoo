@@ -7,7 +7,7 @@
   "hero": {
     "login": "Zaloguj się",
     "eyebrow": "Platforma do nauki — coach i towarzysz w jednym",
-    "title": "Twoja ścieżka nauki jest wyjątkowa.",
+    "title": "Platforma do nauki z kartami",
     "subtitle": "Wiesz, gdzie dziś jesteś i dokąd chcesz dojść. Drogę pomiędzy znajdziesz na kartach, które odsyłają do siebie nawzajem — nie w planie kursu.",
     "cta_primary": "Poproś o dostęp",
     "cta_secondary": "Dla inwestorów",
@@ -324,8 +324,8 @@
   },
   "seo": {
     "start": {
-      "title": "plinyoo: platforma do nauki — wiedza i zespoły",
-      "description": "Twoja ścieżka nauki jest wyjątkowa. Znajdź swoją drogę na kartach, które odsyłają do siebie nawzajem — nie w planie kursu."
+      "title": "Platforma do nauki z kartami | plinyoo",
+      "description": "Platforma do nauki z kartami: Twoja ścieżka nauki jest wyjątkowa. Znajdź swoją drogę na kartach, które odsyłają do siebie nawzajem — nie w planie kursu."
     },
     "zugang": {
       "title": "Dostęp | plinyoo",

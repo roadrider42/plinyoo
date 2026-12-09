@@ -33,8 +33,10 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const WURZEL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const TITEL = 'plinyoo: Lernplattform für Wissen, Teams und eigene Wege';
-const BESCHREIBUNG_ANFANG = 'Dein Lernpfad ist einzigartig.';
+// Wortlaut geändert 09.12.2026 (Karte t_75198032, Heiko): Hauptbegriff der
+// Startseite; die Fassung vom 21.11.2026 steht in der Historie dieser Datei.
+const TITEL = 'Lernplattform mit Lernkarten | plinyoo';
+const BESCHREIBUNG_ANFANG = 'Lernplattform mit Lernkarten:';
 
 const distArg = process.argv.indexOf('--dist');
 const dist = distArg > 0 ? resolve(process.argv[distArg + 1] ?? '') : join(WURZEL, 'dist');

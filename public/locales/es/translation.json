@@ -7,7 +7,7 @@
   "hero": {
     "login": "Iniciar sesión",
     "eyebrow": "Plataforma de aprendizaje: coach y compañero en uno",
-    "title": "Tu camino de aprendizaje es único.",
+    "title": "Plataforma de aprendizaje con tarjetas",
     "subtitle": "Sabes dónde estás hoy y adónde quieres llegar. El camino entre ambos puntos lo encuentras en tarjetas que se remiten entre sí, no en un plan de curso.",
     "cta_primary": "Solicitar acceso",
     "cta_secondary": "Para inversores",
@@ -324,8 +324,8 @@
   },
   "seo": {
     "start": {
-      "title": "plinyoo: plataforma de aprendizaje, conocimiento y equipos",
-      "description": "Tu camino de aprendizaje es único. Encuentra tu camino en tarjetas que se remiten entre sí, no en un plan de curso."
+      "title": "Plataforma de aprendizaje con tarjetas | plinyoo",
+      "description": "Plataforma de aprendizaje con tarjetas: Tu camino de aprendizaje es único. Encuentra tu camino en tarjetas que se remiten entre sí, no en un plan de curso."
     },
     "zugang": {
       "title": "Acceso | plinyoo",

@@ -7,7 +7,7 @@
   "hero": {
     "login": "Se connecter",
     "eyebrow": "Plateforme d’apprentissage — coach et compagnon en un",
-    "title": "Ton parcours d’apprentissage est unique.",
+    "title": "Plateforme d’apprentissage avec cartes",
     "subtitle": "Tu sais où tu en es aujourd’hui et où tu veux aller. Le chemin entre les deux, tu le trouves sur des cartes qui renvoient les unes aux autres — pas dans un plan de cours.",
     "cta_primary": "Demander l’accès",
     "cta_secondary": "Pour les investisseurs",
@@ -324,8 +324,8 @@
   },
   "seo": {
     "start": {
-      "title": "plinyoo : plateforme d’apprentissage, savoir et équipes",
-      "description": "Ton parcours d’apprentissage est unique. Trouve ton chemin sur des cartes qui renvoient les unes aux autres — pas dans un plan de cours."
+      "title": "Plateforme d’apprentissage avec cartes | plinyoo",
+      "description": "Plateforme d’apprentissage avec cartes : Ton parcours d’apprentissage est unique. Trouve ton chemin sur des cartes qui renvoient les unes aux autres — pas dans un plan de cours."
     },
     "zugang": {
       "title": "Accès | plinyoo",

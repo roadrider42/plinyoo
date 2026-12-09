@@ -7,7 +7,7 @@
   "hero": {
     "login": "Log in",
     "eyebrow": "Learning platform — coach and companion in one",
-    "title": "Your learning path is unique.",
+    "title": "Learning platform with flashcards",
     "subtitle": "You know where you stand today and where you want to go. You find the way in between on cards that point to one another — not in a course plan.",
     "cta": "I’d like to be part of it",
     "cta_primary": "I’d like to be part of it",
@@ -345,8 +345,8 @@
   },
   "seo": {
     "start": {
-      "title": "plinyoo: Learning platform for knowledge and teams",
-      "description": "Your learning path is unique. Find your way on cards that point to one another — not in a course plan."
+      "title": "Learning platform with flashcards | plinyoo",
+      "description": "Learning platform with flashcards: Your learning path is unique. Find your way on cards that point to one another — not in a course plan."
     },
     "zugang": {
       "title": "Access | plinyoo",
