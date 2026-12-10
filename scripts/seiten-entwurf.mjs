@@ -103,12 +103,16 @@ footer a{color:var(--muted);padding:12px 0}
 .netz{width:100%;height:auto;max-width:440px}
 @media(min-width:768px){
 body{font-size:18px}
-header.top .haupt-nav{display:flex}
-header.top details{display:none}
 .karten3{grid-template-columns:repeat(3,1fr)}
 .vn{grid-template-columns:1fr 1fr}
 footer{padding-bottom:30px}
 }
+@media(min-width:960px){
+header.top .haupt-nav{display:flex}
+header.top details{display:none}
+}
+header.top .btn{white-space:nowrap}
+header.top .haupt-nav a,header.top .haupt-nav span{white-space:nowrap}
 `;
 
 // A: hell und ruhig. Einstieg links Text, rechts das Wissensnetz als Bild.

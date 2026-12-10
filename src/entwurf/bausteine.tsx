@@ -31,7 +31,7 @@ export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
         <SprachLink to="/" className={`flex h-11 items-center font-sans text-xl font-bold ${text}`} aria-label="plinyoo, zur Startseite">
           plinyoo
         </SprachLink>
-        <nav aria-label="Hauptnavigation" className="hidden items-center gap-6 md:flex">
+        <nav aria-label="Hauptnavigation" className="hidden items-center gap-6 lg:flex">
           {NAV.map((n) => (
             <a key={n.href} href={n.href} className={`text-[0.95rem] font-medium ${link}`}>{n.label}</a>
           ))}
@@ -40,14 +40,14 @@ export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
           </a>
         </nav>
         <div className="flex items-center gap-2">
-          <div className="hidden md:block"><LanguageSwitcher /></div>
+          <div className="hidden lg:block"><LanguageSwitcher /></div>
           <SprachLink
             to="/zugang/"
-            className={`flex min-h-[44px] items-center rounded-lg px-4 text-sm font-semibold ${dunkel ? 'bg-white text-primary hover:bg-mist-green' : 'bg-primary text-white hover:bg-primary/90'}`}
+            className={`flex min-h-[44px] items-center whitespace-nowrap rounded-lg px-4 text-sm font-semibold ${dunkel ? 'bg-white text-primary hover:bg-mist-green' : 'bg-primary text-white hover:bg-primary/90'}`}
           >
             Zugang anfragen
           </SprachLink>
-          <details className="md:hidden [&_summary::-webkit-details-marker]:hidden">
+          <details className="lg:hidden [&_summary::-webkit-details-marker]:hidden">
             <summary
               aria-label="Menü"
               className={`flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg border text-xl ${dunkel ? 'border-white/30 text-white' : 'border-border text-primary'}`}
