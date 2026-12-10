@@ -8,7 +8,7 @@ import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
 import Wissensuniversum from '@/components/ui/Wissensuniversum';
-import { BeispielKarte, EntwurfKopf, Platzhalter, PersonBlock, Wissensnetz } from '@/entwurf/bausteine';
+import { BeispielKarte, EntwurfKopf, PersonBlock, Wissensnetz } from '@/entwurf/bausteine';
 import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
@@ -216,7 +216,6 @@ export default function StartB() {
             {FEATURES.aufruf.link}
           </SprachLink>
         </div>
-        <div className="mt-4"><Platzhalter>{FEATURES.platzhalter}</Platzhalter></div>
       </section>
 
       {/* 5 Bücher als Chips */}

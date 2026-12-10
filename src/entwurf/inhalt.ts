@@ -91,7 +91,7 @@ export const FEATURES = {
       rolle: 'Für Kurator:innen',
       zeilen: [
         { f: 'Eigene Karten schreiben und verlinken', s: 'heute' },                                  // FAQ, Bereich „Erstellen“
-        { f: 'Karten aus Obsidian, Dateien und Webseiten übernehmen', s: 'heute' },                  // V4 Heiko 10.12.2026 15:46: „Webseiten“ statt „Wikipedia“. ACHTUNG: Webseiten-Import gibt es laut Heiko noch nicht, er wird gebaut. Vor dem Livegang klären. Heute belegt: Dateien, Wikipedia-Seiten, Obsidian (FAQ)
+        // V6 (Heiko 10.12.2026, Hinweis zur Karte): Die Zeile „Webseiten übernehmen“ ist entfernt, den Webseiten-Import gibt es noch nicht. Eine Zeile für Obsidian und Dateien folgt nur, wenn Heiko sie will.
         { f: 'Karten verbinden und Lücken sehen', s: 'heute' },                                      // FK ✅, NE 0.9.333, 0.9.335 (Fakten offen)
         { f: 'Sichtbarkeit wählen: privat, nur für Follower, öffentlich', s: 'heute' },              // FK ✅, NE 0.9.324, 0.9.332
       ],
@@ -104,7 +104,6 @@ export const FEATURES = {
       ],
     },
   ],
-  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Die Zeile „Webseiten übernehmen“ gibt es laut Heiko heute noch nicht (wird gebaut): vor dem Livegang klären, ob sie so stehen darf.',
 } as const;
 
 // V3: Botschaft für den einzelnen Lernenden, Abschnitt direkt nach dem Wissensgraph. Funktionen nur aus der Liste oben (belegt).
@@ -189,7 +188,7 @@ export const BUECHER = [
 export const FAQ = [
   { f: 'Wie passen Lernkarten zu meinem Seminar und meiner Erfahrung?', a: 'Sie ergänzen beides. Erfahrung, Urteil und Begleitung bleiben bei dir. Die Karten legen die Grundlage darunter: Teilnehmende können sich vorbereiten und finden danach alles wieder.' }, // [vorhanden] Trainer-FAQ; V4 positiv formuliert
   { f: 'Wie funktioniert das Wiederholen?', a: 'plinyoo nutzt Spaced Repetition: Die Fragen wiederholen sich in Abständen, die sich nach deinem Lerntempo richten. Was sitzt, kommt später wieder. Was noch wackelt, früher.' }, // V4 allgemeiner (Heiko 10.12.2026 15:46)
-  { f: 'Kann ich meine vorhandenen Texte übernehmen?', a: 'Ja, aus Dateien, Webseiten und Obsidian. Vor dem Import siehst du, was neu ist und was sich ändert. Neue Karten kommen als Entwurf an; Lernende sehen sie erst, wenn du sie freigibst.' }, // [vorhanden] gekürzt; V4 „Webseiten“ statt „Wikipedia-Seiten“ (Heiko 10.12.2026 15:46; Webseiten-Import noch nicht gebaut, vor Livegang klären)
+  { f: 'Kann ich meine vorhandenen Texte übernehmen?', a: 'Ja, aus Dateien und Obsidian. Vor dem Import siehst du, was neu ist und was sich ändert. Neue Karten kommen als Entwurf an; Lernende sehen sie erst, wenn du sie freigibst.' }, // [vorhanden] gekürzt; V4 „Webseiten“ statt „Wikipedia-Seiten“ (Heiko 10.12.2026 15:46; Webseiten-Import noch nicht gebaut, vor Livegang klären)
   { f: 'Was kostet plinyoo?', a: 'Für Kuratoren ist ein fester Monatspreis geplant. Wen du einlädst, zahlt nichts für plinyoo. Wir richten dich persönlich ein und sprechen die Bedingungen mit dir ab.' }, // [vorhanden] gekürzt, ohne Zahl
 ] as const;
 
