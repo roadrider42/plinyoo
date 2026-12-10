@@ -115,8 +115,8 @@ export function ZugangB({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: 
         <section className="bg-primary px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-16">
           <div className="mx-auto max-w-md lg:mx-0 lg:ml-auto lg:max-w-lg">
             <h1 className="font-sans text-3xl font-bold leading-tight sm:text-4xl">{ZUGANG.h1}</h1>
-            <p className="mt-3 text-white/85">{ZUGANG.lead}</p>
-            <div aria-live="polite" className="mt-6 rounded-xl border border-white/15 bg-white/5 p-4">
+            <p className="mt-3 leading-relaxed text-white/85">{ZUGANG.lead}</p>
+            <div aria-live="polite" className="mt-6 rounded-xl border border-white/15 bg-white/5 p-4 leading-relaxed">
               {rolle ? (
                 <>
                   <p className="text-xs font-semibold uppercase tracking-wide text-soft-teal">{rolle.rolle}</p>

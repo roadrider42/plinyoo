@@ -25,8 +25,8 @@ body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "IBM Plex Sans",-a
 a{color:var(--graphite)}
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
 .sprachen{background:var(--surface2);border-bottom:1px solid var(--line);font-size:13px}
-.sprachen .wrap{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 12px;padding-top:6px;padding-bottom:6px}
-.sprachen a{color:var(--muted);text-decoration:none;padding:4px 2px}
+.sprachen .wrap{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 8px;padding-top:0;padding-bottom:0}
+.sprachen a{color:var(--muted);text-decoration:none;padding:12px 4px}
 .sprachen a[aria-current]{color:var(--graphite);font-weight:700}
 header.top{position:relative;border-bottom:1px solid var(--line);background:#fff}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:8px;padding-bottom:8px}
@@ -99,7 +99,7 @@ ul.punkte li{margin:6px 0}
 .abschluss a:not(.btn){color:#fff}
 footer{padding:26px 0 90px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px}
-footer a{color:var(--muted);padding:6px 0}
+footer a{color:var(--muted);padding:12px 0}
 .netz{width:100%;height:auto;max-width:440px}
 @media(min-width:768px){
 body{font-size:18px}
@@ -141,7 +141,8 @@ header.top summary{color:#fff;border-color:rgba(255,255,255,.35)}
 .hero-bild{display:block}
 @media(min-width:900px){.hero{padding:64px 0 60px}.hero .wrap{grid-template-columns:1.05fr .95fr}}
 .sek.alt{background:var(--mist)}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(16,24,40,.12)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(16,24,40,.12);transform:translateY(110%);transition:transform .25s}
+.sticky.sichtbar{transform:none}
 .sticky .btn{display:flex;width:100%;margin:0}
 @media(min-width:768px){.sticky{display:none}}
 details.auf{border-top:1px solid var(--line)}
@@ -227,6 +228,9 @@ function skript(t) {
     a.addEventListener('click',function(){if(window.plausible)window.plausible('Zugang geklickt',{props:{seite:${JSON.stringify(t.kampagne)},sprache:${JSON.stringify(t.lang)},stelle:a.getAttribute('data-inhalt')||'standard'}})});
   });
   document.querySelectorAll('[data-beispiel]').forEach(function(b){b.addEventListener('click',function(){if(window.plausible)window.plausible('Beispielthema geklickt',{props:{seite:${JSON.stringify(t.kampagne)}}})})});
+  // Feste Schaltfläche (Variante b, Telefon) erst zeigen, wenn der Einstieg aus dem Bild ist
+  var s=document.querySelector('.sticky'),h=document.querySelector('.hero');
+  if(s&&h&&'IntersectionObserver' in window){new IntersectionObserver(function(e){s.classList.toggle('sichtbar',!e[0].isIntersecting)}).observe(h)}
 })();
 </script>`;
 }
