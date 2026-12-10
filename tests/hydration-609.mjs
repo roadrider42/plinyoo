@@ -129,8 +129,17 @@ const textAusHtml = async (page, pfad) => {
 
 // NUR_FALL=<Teil des Namens>: nur diese Fälle (zum Nachmessen). Ein Teillauf endet nie grün (Exit 2).
 const NUR_FALL = process.env.NUR_FALL;
+const TEIL = (process.env.TEIL ?? '').match(/^(\d+)\/(\d+)$/)?.slice(1).map(Number) ?? null;
+if (process.env.TEIL && (!TEIL || TEIL[0] < 1 || TEIL[0] > TEIL[1])) nichtMessbar(`TEIL=${process.env.TEIL} ist keine Angabe der Form i/n mit 1 <= i <= n`);
+let fallNr = 0;
+let gelaufen = 0;
 async function fall(name, { pfad, locale = 'de-DE', reducedMotion = 'no-preference', jahrPlus = 0, text = true, huelle = false, nachher, breit = false, texte }) {
   if (NUR_FALL && !name.includes(NUR_FALL)) return true;
+  // TEIL=<i>/<n>: nur jeder n-te Fall ab dem i-ten, damit die CI die Fälle auf n Jobs verteilen kann.
+  // Alle Teile zusammen sind genau alle Fälle; jeder Teil ist ein vollständiges Urteil über seine Fälle.
+  const nr = fallNr++;
+  if (TEIL && nr % TEIL[1] !== TEIL[0] - 1) return true;
+  gelaufen++;
   const browser = await chromium.launch({ args: ['--single-process'] });
   const rot = [];
   try {
@@ -309,4 +318,5 @@ server.close();
 const rotZahl = ergebnisse.filter((x) => !x).length;
 if (rotZahl) { console.log(`ROT: ${rotZahl} von ${ergebnisse.length} Fällen`); process.exit(1); }
 if (NUR_FALL) { console.log(`TEILLAUF (NUR_FALL=${NUR_FALL}): kein Urteil über die Prüfung`); process.exit(2); }
-console.log(`GRUEN Y1-Y3: ${ergebnisse.length} Fälle, keine Abweichung beim Übernehmen, #root nie ersetzt, alte Adresse mit Herkunft`);
+if (TEIL && gelaufen === 0) { console.log(`NICHT MESSBAR: Teil ${TEIL.join('/')} hat keinen Fall (${ergebnisse.length} Fälle insgesamt)`); process.exit(2); }
+console.log(`GRUEN Y1-Y3: ${TEIL ? `Teil ${TEIL.join('/')}, ${gelaufen} von ${ergebnisse.length}` : ergebnisse.length} Fälle, keine Abweichung beim Übernehmen, #root nie ersetzt, alte Adresse mit Herkunft`);
