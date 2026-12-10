@@ -228,6 +228,10 @@ function skript(t) {
     a.addEventListener('click',function(){if(window.plausible)window.plausible('Zugang geklickt',{props:{seite:${JSON.stringify(t.kampagne)},sprache:${JSON.stringify(t.lang)},stelle:a.getAttribute('data-inhalt')||'standard'}})});
   });
   document.querySelectorAll('[data-beispiel]').forEach(function(b){b.addEventListener('click',function(){if(window.plausible)window.plausible('Beispielthema geklickt',{props:{seite:${JSON.stringify(t.kampagne)}}})})});
+})();
+</script>
+<script>
+(function(){
   // Feste Schaltfläche (Variante b, Telefon) erst zeigen, wenn der Einstieg aus dem Bild ist
   var s=document.querySelector('.sticky'),h=document.querySelector('.hero');
   if(s&&h&&'IntersectionObserver' in window){new IntersectionObserver(function(e){s.classList.toggle('sichtbar',!e[0].isIntersecting)}).observe(h)}
