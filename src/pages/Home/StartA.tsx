@@ -1,14 +1,17 @@
 // src/pages/Home/StartA.tsx — ENTWURF Variante A „Rollen zuerst“ (Auftrag t_30d0c428).
 // Idee: Wer ankommt, sieht in der ersten Bildschirmhöhe, für wen plinyoo ist, und wählt seine Rolle. Hell, ruhig, viel Weiß.
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { SprachLink } from '@/components/SprachLink';
+import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
-import { BeispielKarte, EntwurfKopf, Platzhalter } from '@/entwurf/bausteine';
+import { EntwurfKopf, Platzhalter } from '@/entwurf/bausteine';
 import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
 export default function StartA() {
+  const { t } = useTranslation();
   return (
     <div className="bg-white text-main-text">
       <EntwurfKopf />
@@ -20,7 +23,11 @@ export default function StartA() {
           <h1 className="mt-3 max-w-3xl font-sans text-[2.25rem] font-bold leading-[1.08] tracking-tight text-primary text-balance sm:text-5xl">
             Lernplattform mit Lernkarten
           </h1>
-          <p className="mt-4 max-w-2xl text-[1.05rem] leading-relaxed sm:text-lg">
+          <p className="mt-4 flex max-w-2xl flex-wrap items-baseline gap-x-2.5 gap-y-1 text-[1.05rem] leading-snug">
+            <s className="text-text-muted decoration-2">{t('hero.faden.contrastFrom')}</s>
+            <span className="flex items-baseline gap-2.5"><span className="font-bold text-accent" aria-hidden="true">→</span><span className="font-semibold text-primary">{t('hero.faden.contrastTo')}</span></span>
+          </p>
+          <p className="mt-3 max-w-2xl text-[1.05rem] leading-relaxed sm:text-lg">
             Du weißt, wo du heute stehst und wohin du willst. Den Weg dazwischen findest du auf Karten, die aufeinander verweisen — nicht in einem Kursplan.
           </p>
 
@@ -71,7 +78,7 @@ export default function StartA() {
               ))}
             </ul>
           </div>
-          <BeispielKarte />
+          <HeroFaden />
         </div>
       </section>
 

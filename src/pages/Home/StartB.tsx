@@ -2,7 +2,9 @@
 // Idee: Das Prinzip zeigen statt beschreiben. Dunkler Einstieg mit Wissensnetz und einer echten Karte; die Rolle folgt danach
 // als Auswahlzeilen (aufklappbar), mit einem einzigen Hauptweg nach oben („Ich will dabei sein“).
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { SprachLink } from '@/components/SprachLink';
+import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import { BeispielKarte, EntwurfKopf, Platzhalter, Wissensnetz } from '@/entwurf/bausteine';
 import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
@@ -10,6 +12,7 @@ import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, ty
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
 export default function StartB() {
+  const { t } = useTranslation();
   return (
     <div className="bg-white text-main-text">
       <EntwurfKopf dunkel />
@@ -20,7 +23,11 @@ export default function StartB() {
         <div className="relative mx-auto grid w-full max-w-5xl gap-10 px-5 pb-14 pt-10 sm:px-8 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:items-center">
           <div>
             <h1 className="font-sans text-[2.25rem] font-bold leading-[1.06] tracking-tight text-balance sm:text-5xl">Lernplattform mit Lernkarten</h1>
-            <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-white/85 sm:text-lg">
+            <p className="mt-4 flex max-w-xl flex-wrap items-baseline gap-x-2.5 gap-y-1 text-[1.05rem] leading-snug">
+              <s className="text-white/60 decoration-2">{t('hero.faden.contrastFrom')}</s>
+              <span className="flex items-baseline gap-2.5"><span className="font-bold text-highlight" aria-hidden="true">→</span><span className="font-semibold">{t('hero.faden.contrastTo')}</span></span>
+            </p>
+            <p className="mt-3 max-w-xl text-[1.05rem] leading-relaxed text-white/85 sm:text-lg">
               Du weißt, wo du heute stehst und wohin du willst. Den Weg dazwischen findest du auf Karten, die aufeinander verweisen — nicht in einem Kursplan.
             </p>
             <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
@@ -33,7 +40,7 @@ export default function StartB() {
             </div>
             <ZugangHinweis className="mt-2 !text-white/70" />
           </div>
-          <div id="karte" className="scroll-mt-4"><BeispielKarte dunkel /></div>
+          <div id="karte" className="scroll-mt-4 flex justify-center"><HeroFaden /></div>
         </div>
       </section>
 
@@ -49,11 +56,14 @@ export default function StartB() {
         </ol>
       </section>
 
-      {/* 3 Grundgedanke als große Aussage */}
-      <section className="mx-auto w-full max-w-4xl px-5 py-16 sm:px-8 sm:py-24">
-        <p className="text-sm font-semibold uppercase tracking-wide text-soft-teal">Warum Karten</p>
-        <h2 className="mt-2 font-sans text-3xl font-bold leading-tight text-primary sm:text-4xl">{GRUNDGEDANKE.h2}</h2>
-        <p className="mt-5 max-w-2xl text-[1.05rem] leading-relaxed sm:text-lg">{GRUNDGEDANKE.text}</p>
+      {/* 3 Grundgedanke als große Aussage, daneben eine ganze Karte zum Lesen */}
+      <section className="mx-auto grid w-full max-w-5xl gap-10 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-2 md:items-center">
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wide text-soft-teal">Warum Karten</p>
+          <h2 className="mt-2 font-sans text-3xl font-bold leading-tight text-primary sm:text-4xl">{GRUNDGEDANKE.h2}</h2>
+          <p className="mt-5 text-[1.05rem] leading-relaxed sm:text-lg">{GRUNDGEDANKE.text}</p>
+        </div>
+        <BeispielKarte />
       </section>
 
       {/* 4 Rollen als Auswahlzeilen */}
