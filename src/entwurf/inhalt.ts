@@ -6,9 +6,9 @@
 //   PLATZHALTER  wartet auf Heiko. Erscheint in der Vorschau sichtbar so.
 
 export const NAV = [
-  { label: 'Bücher', href: '/buch/' },
+  // V4 (Heiko 10.12.2026 15:46): „Bücher“ ist kein eigener Menüpunkt mehr. Die Bücher bleiben über den Abschnitt „Probier es an einem Buch aus“ und die Fußzeile erreichbar.
   { label: 'Für Lernende', href: '/fuer-lernende/' },                // [Entwurf V3] Heiko 10.12.2026 12:29: auch der einzelne Lernende
-  { label: 'Für Trainer', href: '/fuer-trainer/' },
+  { label: 'Für Kurator:innen', href: '/fuer-trainer/' },            // [Entwurf V4] statt „Für Trainer“: auch Führungskräfte ohne Trainer- oder Coach-Rolle. Adresse bleibt /fuer-trainer/ (Adressänderung braucht Freigabe)
   { label: 'Für Teams', href: '/fuer-teams/' },
   { label: 'Beratung', href: '/lokale-ki-wissensdatenbank/' },      // [Entwurf V2] Beratungs-Seite aus Vault 17, Adresse Arbeitsannahme
 ] as const;
@@ -34,10 +34,10 @@ export const ANWENDUNGEN = {
   },
   weitere: [
     {
-      titel: 'Trainer:innen',
+      titel: 'Trainer:innen und Fachleute',                      // [Entwurf V4] auch Führungskräfte, die Wissen weitergeben
       untertitel: 'Aus Unterlagen werden Karten',
       text: 'Notizen, Folien und Skripte werden zu Karten mit Quelle und Fragen. Sie bleiben nach dem Seminar nutzbar.', // [Entwurf] nach /fuer-trainer/ (PR #62)
-      link: 'Mehr für Trainer',
+      link: 'Mehr für Kurator:innen',
       href: '/fuer-trainer/',
     },
     {
@@ -60,8 +60,15 @@ export const ANWENDUNGEN = {
 // V2: Feature-Tabelle (Vorschlag von Heiko: auch zeigen, was heute noch nicht geht, zum Beispiel Mehrsprachigkeit).
 // Jede Zeile nennt ihre Quelle. Der Stand je Zeile ist ein Entwurf und muss von Heiko bestätigt werden.
 export const FEATURES = {
-  h2: 'Was plinyoo heute kann und was noch nicht',                  // [Entwurf]
-  intro: 'Eine ehrliche Übersicht. Was fehlt, steht dabei.',        // [Entwurf]
+  h2: 'Was plinyoo heute kann',                                    // [Entwurf V4] ohne „noch nicht“ (Heiko 10.12.2026 15:46: keine Ankündigung von Funktionen)
+  intro: 'Diese Funktionen nutzt du heute, je nach Aufgabe.',        // [Entwurf V4]
+  // V4: Aufruf statt Ankündigung („Welche Funktion fehlt dir?“, Vorschlag Heiko)
+  aufruf: {
+    frage: 'Welche Funktion fehlt dir?',
+    text: 'Sag uns, was du für deinen Weg brauchst.',
+    link: 'Schreib uns',
+    href: '/kontakt/',
+  },
   // V3 (Heiko 10.12.2026 12:29): auch der einzelne Lernende, mehr vorhandene Funktionen, Mehrsprachigkeit ist umgesetzt.
   // Quelle je Zeile steht im Kommentar. FK = Vault 02-produkt/feature-katalog.md (Stand 18.11.2026), NE = Neuigkeiten der App.
   gruppen: [
@@ -70,11 +77,11 @@ export const FEATURES = {
       zeilen: [
         { f: 'Karten mit Quelle und Fragen', s: 'heute' },                                            // Buchseiten und Lernkarten auf dieser Seite
         { f: 'Unter jeder Karte siehst du, wohin es weitergeht', s: 'heute' },                       // FK „Rund um eine Karte“ ✅ (Fakten 24.10.2026)
-        { f: 'Wiederholen: Was sitzt, kommt später. Was wackelt, früher.', s: 'heute' },             // FAQ der bisherigen Startseite; FK ✅
+        { f: 'Spaced Repetition: Die Fragen wiederholen sich nach deinem Lerntempo', s: 'heute' },   // FAQ der bisherigen Startseite; FK ✅; V4 allgemeiner (Heiko 10.12.2026 15:46)
         { f: 'Weiterlernen dort, wo du zuletzt warst', s: 'heute' },                                 // FK ✅
         { f: 'Dein Ziel: „Was willst du können?“ ordnet die Liste', s: 'heute' },                    // FK „Dein Ziel“ ✅
         { f: 'Themen folgen und Einladungen annehmen', s: 'heute' },                                 // FK ✅, NE 0.9.322, 0.9.328, 0.9.331 (Fakten offen)
-        { f: 'Wolke: alle Karten eines Themas als Bild', s: 'heute' },                               // FK ✅, NE 0.9.335
+        { f: 'Wolke: alle Karten eines Themas als Bild, mit deinen Stärken und weißen Flecken', s: 'heute' }, // FK ✅, NE 0.9.335; Zusatz V4 Wortlaut Heiko 10.12.2026 15:46
         { f: 'Mehrsprachig lernen: Lernsprache wählen, Karten dort, wo es sie gibt', s: 'heute' },   // FAQ der bisherigen Startseite (zehn Sprachen zur Wahl); Heiko 10.12.2026 12:29 „schon implementiert“
         { f: 'Oberfläche auf Deutsch und Englisch', s: 'heute' },                                    // FAQ der bisherigen Startseite; Code origin/main 09df8ae01 (de, en)
       ],
@@ -83,7 +90,7 @@ export const FEATURES = {
       rolle: 'Für Kurator:innen',
       zeilen: [
         { f: 'Eigene Karten schreiben und verlinken', s: 'heute' },                                  // FAQ, Bereich „Erstellen“
-        { f: 'Karten aus Obsidian, Dateien und Wikipedia übernehmen', s: 'heute' },                  // FAQ
+        { f: 'Karten aus Obsidian, Dateien und Webseiten übernehmen', s: 'heute' },                  // V4 Heiko 10.12.2026 15:46: „Webseiten“ statt „Wikipedia“. ACHTUNG: Webseiten-Import gibt es laut Heiko noch nicht, er wird gebaut. Vor dem Livegang klären. Heute belegt: Dateien, Wikipedia-Seiten, Obsidian (FAQ)
         { f: 'Karten verbinden und Lücken sehen', s: 'heute' },                                      // FK ✅, NE 0.9.333, 0.9.335 (Fakten offen)
         { f: 'Sichtbarkeit wählen: privat, nur für Follower, öffentlich', s: 'heute' },              // FK ✅, NE 0.9.324, 0.9.332
       ],
@@ -92,18 +99,17 @@ export const FEATURES = {
       rolle: 'Für Wegbereiter:innen',
       zeilen: [
         { f: 'Menschen per Link oder QR-Code in ein Thema holen', s: 'heute' },                      // FK ✅ (QR im Code belegt, live nicht gemessen)
-        { f: 'Auswertung für die Leitung: Fortschritt, Abschluss, Export', s: 'noch nicht' },        // FK Abschnitt 7 ❌; Teams-Seite: „bauen wir gerade aus“
-        { f: 'Pflichtkarten mit Frist, Erinnerung und Zertifikat', s: 'noch nicht' },                // FK Abschnitt 7; Markenregeln: gibt es nicht
+        // V4: Die Zeilen „Auswertung für die Leitung“ und „Pflichtkarten mit Frist, Erinnerung und Zertifikat“ (beide „noch nicht“) sind entfernt (Heiko 10.12.2026 15:46).
       ],
     },
   ],
-  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Weitere Zeilen und „geplant“ nur mit Heikos Angabe. Die Zeile „Oberfläche in weiteren Sprachen: noch nicht“ ist entfernt, bis Heiko sagt, was mit „Mehrsprachigkeit“ gemeint ist (Frage V3-2).',
+  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Die Zeile „Webseiten übernehmen“ gibt es laut Heiko heute noch nicht (wird gebaut): vor dem Livegang klären, ob sie so stehen darf.',
 } as const;
 
 // V3: Botschaft für den einzelnen Lernenden, Abschnitt direkt nach dem Wissensgraph. Funktionen nur aus der Liste oben (belegt).
 export const FUER_DICH = {
   eyebrow: 'Für Lernende',
-  h2: 'Du lernst für dich? Dann brauchst du kein Team.',          // [Entwurf V3]
+  h2: 'Du lernst für dich? Dann bestimmen deine Ziele den Weg.',   // [Entwurf V4] positiv statt „Dann brauchst du kein Team.“ (Heiko 10.12.2026 15:46)
   lead: 'Du suchst dir ein Thema, liest Karten mit Quelle und beantwortest die Fragen dazu. Wohin du danach gehst, entscheidest du.', // [Entwurf V3]
   punkte: [
     { t: 'Du bestimmst das Ziel', x: 'Sag, was du können willst. Die Liste ordnet sich danach.' },                       // FK „Dein Ziel“
@@ -125,7 +131,7 @@ export const ROLLEN: Record<RolleKey, {
   learner: {
     titel: 'Du willst für dich lernen?',                          // [Entwurf V3] statt „Du willst lernen?“ (vorhanden): auch ohne Team
     rolle: 'Lernende:r',
-    kurz: 'Du brauchst kein Team und keinen Kurs. Du liest eine Karte, beantwortest die Fragen und entscheidest selbst, wohin es als Nächstes geht.', // [Entwurf V3] erster Satz neu, Rest vorhanden (Trainer-Seite „Jede Person geht ihren Weg“, gekürzt)
+    kurz: 'Du lernst allein oder ergänzend zu Team und Kurs. Du liest eine Karte, beantwortest die Fragen und entscheidest selbst, wohin es als Nächstes geht.', // [Entwurf V4] positiv statt „Du brauchst kein Team und keinen Kurs.“ (Heiko 10.12.2026 15:46)
     mehr: 'Mehr für Lernende',
     mehrHref: '/fuer-lernende/',
     kaufmotiv: 'Im eigenen Tempo lernen, auf eigenem Weg.',      // [Entwurf] Kaufmotiv laut Leitlinie
@@ -134,7 +140,7 @@ export const ROLLEN: Record<RolleKey, {
     titel: 'Du gibst Wissen weiter?',                            // [Entwurf] statt „Du willst die Welt klüger machen?“ (Zielgruppe Trainer)
     rolle: 'Kurator:in',
     kurz: 'Du bringst dein Wissen in Karten, die nach dem Seminar nutzbar bleiben. Du bleibst der Experte.', // [Entwurf] Kernsatz 2 (Vault 24, Abschnitt 3)
-    mehr: 'Mehr für Trainer',
+    mehr: 'Mehr für Kurator:innen',
     mehrHref: '/fuer-trainer/',
     kaufmotiv: 'Eigenes Wissen strukturieren, weitergeben und dauerhaft wiederverwendbar machen.', // Leitlinie
   },
@@ -180,9 +186,9 @@ export const BUECHER = [
 ] as const;
 
 export const FAQ = [
-  { f: 'Ersetzen Lernkarten mein Seminar oder meine Erfahrung?', a: 'Nein. Erfahrung, Urteil und Begleitung bleiben bei dir. Die Karten legen die Grundlage darunter: Teilnehmende können sich vorbereiten und finden danach alles wieder.' }, // [vorhanden] Trainer-FAQ
-  { f: 'Wie funktioniert das Wiederholen?', a: 'Jede Frage, die jemand beantwortet, bekommt einen Termin, an dem sie wiederkommt. Falsch beantwortet: schon am nächsten Tag. Richtig beantwortet: nach einem Tag, dann nach sechs Tagen, danach in immer größeren Abständen.' }, // [vorhanden] gekürzt
-  { f: 'Kann ich meine vorhandenen Texte übernehmen?', a: 'Ja, aus Dateien, Wikipedia-Seiten und Obsidian. Vor dem Import siehst du, was neu ist und was sich ändert. Neue Karten kommen als Entwurf an; Lernende sehen sie erst, wenn du sie freigibst.' }, // [vorhanden] gekürzt
+  { f: 'Wie passen Lernkarten zu meinem Seminar und meiner Erfahrung?', a: 'Sie ergänzen beides. Erfahrung, Urteil und Begleitung bleiben bei dir. Die Karten legen die Grundlage darunter: Teilnehmende können sich vorbereiten und finden danach alles wieder.' }, // [vorhanden] Trainer-FAQ; V4 positiv formuliert
+  { f: 'Wie funktioniert das Wiederholen?', a: 'plinyoo nutzt Spaced Repetition: Die Fragen wiederholen sich in Abständen, die sich nach deinem Lerntempo richten. Was sitzt, kommt später wieder. Was noch wackelt, früher.' }, // V4 allgemeiner (Heiko 10.12.2026 15:46)
+  { f: 'Kann ich meine vorhandenen Texte übernehmen?', a: 'Ja, aus Dateien, Webseiten und Obsidian. Vor dem Import siehst du, was neu ist und was sich ändert. Neue Karten kommen als Entwurf an; Lernende sehen sie erst, wenn du sie freigibst.' }, // [vorhanden] gekürzt; V4 „Webseiten“ statt „Wikipedia-Seiten“ (Heiko 10.12.2026 15:46; Webseiten-Import noch nicht gebaut, vor Livegang klären)
   { f: 'Was kostet plinyoo?', a: 'Für Kuratoren ist ein fester Monatspreis geplant. Wen du einlädst, zahlt nichts für plinyoo. Wir richten dich persönlich ein und sprechen die Bedingungen mit dir ab.' }, // [vorhanden] gekürzt, ohne Zahl
 ] as const;
 
@@ -193,7 +199,7 @@ export const PERSON = {
 
 export const SCHLUSS = {
   h2: 'Fang mit einer Karte an.',                                // [vorhanden] cta.title
-  text: 'Du brauchst keinen Kursplan. Du brauchst eine erste Karte und den Verweis, der dich zur nächsten bringt.', // [vorhanden] cta.subtitle
+  text: 'Du brauchst einen Anfang und ein Ziel. Oder du lässt dich inspirieren, ganz ohne Ziel: Auch das geht. Eine erste Karte und der Verweis zur nächsten genügen.', // [Entwurf V4] positiv, Ziel und Inspiration (Heiko 10.12.2026 15:46); vorher „Du brauchst keinen Kursplan …“
   cta: 'Ich will dabei sein',
   hinweis: 'Wir melden uns persönlich bei dir.',                 // [vorhanden] cta.hinweis
 };

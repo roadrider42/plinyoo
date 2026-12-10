@@ -77,9 +77,9 @@
     ]
   },
   "abgrenzung": {
-    "h2": "Was plinyoo nicht ist",
+    "h2": "Wo plinyoo ansetzt",
     "absaetze": [
-      "plinyoo verwaltet keine Kurse und ersetzt keine Trainer. Erfahrung, Urteil und Begleitung bleiben bei euch. Was heute noch fehlt, sagen wir offen: Was du als Wegbereiter:in über den Fortschritt deiner Leute siehst, bauen wir gerade aus. Jede Person sieht ihren eigenen Fortschritt."
+      "plinyoo ergänzt eure Arbeit mit Kursen, Trainings und Führung. Erfahrung, Urteil und Begleitung bleiben bei euch. Jede Person sieht ihren eigenen Fortschritt: Jede gelernte Karte wird ein Stern in ihrem Wissensuniversum."
     ]
   },
   "vertrauen": {
@@ -101,19 +101,19 @@
   "faq": {
     "h2": "Häufige Fragen von Teamleitungen",
     "items": [
-      { "f": "Ersetzt plinyoo Schulungen, Erfahrung oder Führung?", "a": "Nein. Erfahrung, Urteil und Begleitung bleiben bei euch. Die Karten legen die Grundlage darunter: Wer sich vorbereiten kann und danach alles wiederfindet, baut Wissen leichter auf." },
+      { "f": "Wie passt plinyoo zu Schulungen, Erfahrung und Führung?", "a": "plinyoo ergänzt sie. Erfahrung, Urteil und Begleitung bleiben bei euch. Die Karten legen die Grundlage darunter: Wer sich vorbereiten kann und danach alles wiederfindet, baut Wissen leichter auf." },
       { "f": "Wie kommen meine Leute in ein Thema?", "a": "Per Einladungslink, E-Mail oder QR-Code. Beim Beitritt entsteht ein Konto. plinyoo läuft im Browser, auch am Handy." },
       { "f": "Kann ich Inhalte nur für mein Team freigeben?", "a": "Ja. Stell ein Thema auf „Nur für Follower“. Dann sehen es alle, die ihm folgen. „Privat“ ist für dich allein." },
-      { "f": "Sehe ich, was mein Team gelernt hat?", "a": "Jede Person sieht ihren eigenen Fortschritt: Jede gelernte Karte wird ein Stern in ihrem Wissensuniversum. Was du als Leitung über den Fortschritt siehst, bauen wir gerade aus." },
+      { "f": "Sehe ich, was mein Team gelernt hat?", "a": "Jede Person sieht ihren eigenen Fortschritt: Jede gelernte Karte wird ein Stern in ihrem Wissensuniversum." },
       { "f": "Kann ich plinyoo nutzen, damit sich Mitarbeitende auf Pflichtschulungen vorbereiten?", "a": "Ja. Deine Leute bereiten sich freiwillig vor, in ihrem eigenen Tempo und auf ihrem eigenen Weg durch die Karten. Wir glauben: Wer so lernt, hat bessere Chancen, eine Pflichtschulung zu bestehen." },
       { "f": "Kann ich plinyoo unter eigener Marke einsetzen?", "a": "plinyoo ist als White-Label-Plattform angelegt, also für den Einsatz unter eigener Marke. Sprich uns an, wenn dir das wichtig ist." },
-      { "f": "Was kostet plinyoo für ein Team?", "a": "PLATZHALTER: Preise und Bedingungen nennt Heiko, vorher steht hier keine Zahl. Wir richten dich persönlich ein und sprechen die Bedingungen mit dir ab." }
+      { "f": "Was kostet plinyoo für ein Team?", "a": "Wir legen die Preise gerade fest. Nimm bitte Kontakt auf: Wir finden gemeinsam heraus, was zu deinem Team passt." }
     ]
   },
   "abschluss": {
     "h2": "Dein erstes Thema für dein Team",
     "absaetze": [
-      "plinyoo ist im Aufbau. Du richtest dein erstes Thema gemeinsam mit uns ein, und was du dabei brauchst, bestimmt mit, was wir als Nächstes bauen.",
+      "Du richtest dein erstes Thema gemeinsam mit uns ein. Was du dabei brauchst, hören wir uns an.",
       "Du führst ein Team und willst sehen, wie euer Wissen als Thema aussieht? Frag Zugang an. Wir melden uns persönlich bei dir."
     ],
     "cta": "Zugang als Wegbereiter:in anfragen",

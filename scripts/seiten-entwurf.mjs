@@ -13,7 +13,7 @@ export const esc = (s) =>
 export const escInline = (s) => esc(s).replace(/&lt;(\/?(?:strong|em))&gt;/g, '<$1>');
 const fuelle = (s, werte) => String(s).replace(/\{(\w+)\}/g, (_, k) => werte[k] ?? '');
 
-const NAV = [['Bücher', '/buch/'], ['Für Lernende', '/fuer-lernende/'], ['Für Trainer', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/'], ['Beratung', '/lokale-ki-wissensdatenbank/']];
+const NAV = [['Für Lernende', '/fuer-lernende/'], ['Für Kurator:innen', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/'], ['Beratung', '/lokale-ki-wissensdatenbank/']]; // V4: kein eigener Menüpunkt „Bücher“ (Heiko 10.12.2026 15:46); „Für Kurator:innen“ statt „Für Trainer“, Adresse bleibt
 
 /* ------------------------------------------------------------------ Gestaltung */
 

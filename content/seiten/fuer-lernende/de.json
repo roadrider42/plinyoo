@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "Für Lernende",
     "h1": "Lerne in deinem Tempo, auf deinem Weg.",
-    "lead": "Du brauchst kein Team und keinen Kurs. Du suchst dir ein Thema, liest Karten mit Quelle und beantwortest die Fragen dazu. Die Verweise zeigen dir, wohin es weitergehen kann. Du entscheidest.",
+    "lead": "Du lernst allein oder ergänzend zu Team und Kurs. Du suchst dir ein Thema, liest Karten mit Quelle und beantwortest die Fragen dazu. Die Verweise zeigen dir, wohin es weitergehen kann. Du entscheidest.",
     "cta": "Zugang als Lernende:r anfragen",
     "hinweis": "Wir melden uns persönlich bei dir."
   },
@@ -64,9 +64,9 @@
     "items": [
       { "titel": "Dein Ziel", "text": "Sag, was du können willst. Das ordnet die Liste der Karten." },
       { "titel": "Themen folgen", "text": "Du findest öffentliche Themen selbst. Eine Einladung nimmst du an oder lässt sie liegen." },
-      { "titel": "Wiederholen", "text": "Falsch beantwortet: Die Frage kommt schon am nächsten Tag wieder. Richtig beantwortet: nach einem Tag, dann nach sechs Tagen, danach in immer größeren Abständen." },
+      { "titel": "Wiederholen", "text": "Spaced Repetition: Die Fragen wiederholen sich nach deinem Lerntempo." },
       { "titel": "Weiterlernen", "text": "Du machst dort weiter, wo du zuletzt warst. Du musst nicht suchen." },
-      { "titel": "Wolke", "text": "Alle Karten eines Themas als ein Bild. So siehst du, was es gibt und wie es zusammenhängt." },
+      { "titel": "Wolke", "text": "Alle Karten eines Themas als ein Bild. Du siehst deine Stärken und deine weißen Flecken." },
       { "titel": "Deine Lernsprache", "text": "Wähle eine Lernsprache. Die Karten erscheinen dort, wo es sie in dieser Sprache gibt." }
     ]
   },
@@ -76,13 +76,13 @@
     "items": [
       { "rolle": "Allein", "titel": "Du suchst dir ein Thema", "text": "Du startest bei einer Karte, die dich interessiert, und gehst deinen Weg." },
       { "rolle": "Auf Einladung", "titel": "Jemand lädt dich ein", "text": "Eine Trainer:in oder Teamleitung holt dich in ein Thema. Du gehst trotzdem selbst durch die Karten, in deinem Tempo." },
-      { "rolle": "Mit eigenem Wissen", "titel": "Du schreibst selbst Karten", "text": "Dann übernimmst du die Aufgabe der Kurator:in. Wie das aussieht, steht auf der Seite für Trainer.", "link": { "text": "Für Trainer", "href": "/fuer-trainer/" } }
+      { "rolle": "Mit eigenem Wissen", "titel": "Du schreibst selbst Karten", "text": "Dann übernimmst du die Aufgabe der Kurator:in. Wie das aussieht, steht auf der Seite für Kurator:innen.", "link": { "text": "Für Kurator:innen", "href": "/fuer-trainer/" } }
     ]
   },
   "abgrenzung": {
-    "h2": "Was plinyoo nicht ist",
+    "h2": "Wo plinyoo ansetzt",
     "absaetze": [
-      "plinyoo ist kein Kurs mit festem Ablauf und kein Ersatz für Erfahrung oder für jemanden, der dich begleitet. Es gibt dir Wissen mit Quelle in kleinen Bausteinen, aus denen du dir deinen Weg baust. plinyoo ist im Aufbau. Was fehlt, steht offen auf der Startseite."
+      "plinyoo ergänzt Erfahrung und alle, die dich begleiten. Es gibt dir Wissen mit Quelle in kleinen Bausteinen, aus denen du dir deinen Weg baust: allein oder neben einem Kurs, einem Team oder einem Training."
     ]
   },
   "person": {
@@ -91,20 +91,20 @@
   "faq": {
     "h2": "Häufige Fragen von Lernenden",
     "items": [
-      { "f": "Brauche ich ein Team, einen Trainer oder einen Betrieb?", "a": "Nein. Du kannst allein mit einem Thema anfangen. Wenn dich jemand einlädt, nimmst du die Einladung an, wenn du magst." },
+      { "f": "Kann ich allein mit plinyoo lernen?", "a": "Ja. Du kannst allein mit einem Thema anfangen. Du kannst plinyoo auch ergänzend zu einem Team oder einem Kurs nutzen. Wenn dich jemand einlädt, nimmst du die Einladung an, wenn du magst." },
       { "f": "Kann ich plinyoo ausprobieren, ohne mich anzumelden?", "a": "Ja. Auf den Buchseiten spielst du Karten mit Quelle und Fragen ohne Anmeldung durch." },
-      { "f": "Wie funktioniert das Wiederholen?", "a": "Jede Frage, die du beantwortest, bekommt einen Termin, an dem sie wiederkommt. Falsch beantwortet: schon am nächsten Tag. Richtig beantwortet: nach einem Tag, dann nach sechs Tagen, danach in immer größeren Abständen." },
+      { "f": "Wie funktioniert das Wiederholen?", "a": "plinyoo nutzt Spaced Repetition: Die Fragen wiederholen sich in Abständen, die sich nach deinem Lerntempo richten. Was sitzt, kommt später wieder. Was noch wackelt, früher." },
       { "f": "Kann ich in meiner Sprache lernen?", "a": "Du kannst eine Lernsprache wählen. Die Karten erscheinen dort, wo es sie in dieser Sprache gibt. Die Oberfläche gibt es auf Deutsch und Englisch." },
-      { "f": "Was kostet plinyoo für mich?", "a": "PLATZHALTER: Preise und Bedingungen für Lernende nennt Heiko, vorher steht hier keine Zahl. Wir richten dich persönlich ein und sprechen alles mit dir ab." }
+      { "f": "Was kostet plinyoo für mich?", "a": "Wenn du einem Kurator oder einer Kuratorin als Follower folgst, kostet plinyoo dich nichts. Alles andere sprechen wir persönlich mit dir ab." }
     ]
   },
   "abschluss": {
     "h2": "Fang mit einer Karte an.",
     "absaetze": [
-      "Du brauchst keinen Kursplan. Du brauchst eine erste Karte und den Verweis, der dich zur nächsten bringt.",
+      "Eine erste Karte und der Verweis zur nächsten genügen. Du brauchst einen Anfang und ein Ziel, oder du lässt dich ohne Ziel inspirieren.",
       "Frag Zugang an. Wir melden uns persönlich bei dir."
     ],
     "cta": "Zugang als Lernende:r anfragen",
-    "pilot": "plinyoo ist im Aufbau. Was du brauchst, bestimmt mit, was wir als Nächstes bauen."
+    "pilot": "Welche Funktion fehlt dir? Sag es uns."
   }
 }

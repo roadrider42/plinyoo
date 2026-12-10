@@ -33,7 +33,7 @@ export default function StartB() {
               Du weißt, wo du heute stehst und wohin du willst. Den Weg dazwischen findest du auf Karten, die aufeinander verweisen — nicht in einem Kursplan.
             </p>
             <p className="mt-3 max-w-xl text-[1.05rem] font-semibold leading-snug text-white">
-              Du lernst allein, auf Einladung oder im Team. Zum Loslegen brauchst du kein Team.
+              Du lernst allein, auf Einladung oder im Team. Beginne mit deinem Ziel oder mit deiner Neugier.
             </p>
             <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
               <SprachLink to="/zugang/" className="flex min-h-[52px] items-center justify-center rounded-xl bg-highlight px-8 text-[0.95rem] font-semibold text-primary hover:brightness-105">
@@ -185,33 +185,36 @@ export default function StartB() {
         </div>
       </section>
 
-      {/* V2: Feature-Tabelle, ehrlich mit „noch nicht“ */}
+      {/* V2: Feature-Tabelle. V4: nur, was heute geht; keine Ankündigungen, dafür der Aufruf „Welche Funktion fehlt dir?“ */}
       <section className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20" aria-labelledby="features-h">
         <h2 id="features-h" className="font-sans text-2xl font-bold text-primary sm:text-3xl">{FEATURES.h2}</h2>
         <p className="mt-2 max-w-2xl text-text-muted">{FEATURES.intro}</p>
         <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-white">
           <table className="w-full border-collapse text-left">
-            <thead className="bg-surface-2 text-sm text-text-muted">
-              <tr><th scope="col" className="px-4 py-3 font-semibold sm:px-5">Funktion</th><th scope="col" className="w-40 px-4 py-3 font-semibold sm:px-5">Stand</th></tr>
-            </thead>
+            <caption className="sr-only">{FEATURES.h2}</caption>
             <tbody className="divide-y divide-border">
               {FEATURES.gruppen.map((g) => (
                 <React.Fragment key={g.rolle}>
                   <tr className="bg-main-background"><th scope="colgroup" colSpan={2} className="px-4 py-2 text-left text-xs font-semibold uppercase tracking-wide text-soft-teal sm:px-5">{g.rolle}</th></tr>
                   {g.zeilen.map((z) => (
                     <tr key={z.f}>
-                      <td className="px-4 py-3 sm:px-5">{z.f}</td>
-                      <td className="px-4 py-3 sm:px-5">
-                        <span className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold ${z.s === 'heute' ? 'bg-mist-green text-primary' : 'bg-amber-100 text-primary'}`}>
-                          <span aria-hidden="true" className="mr-1.5">{z.s === 'heute' ? '✓' : '–'}</span>{z.s}
-                        </span>
-                      </td>
+                      <td className="w-10 px-4 py-3 text-center text-primary sm:px-5" aria-hidden="true">✓</td>
+                      <td className="py-3 pr-4 sm:pr-5">{z.f}</td>
                     </tr>
                   ))}
                 </React.Fragment>
               ))}
             </tbody>
           </table>
+        </div>
+        <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-dashed border-border-strong bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+          <div>
+            <h3 className="font-sans text-lg font-semibold text-primary">{FEATURES.aufruf.frage}</h3>
+            <p className="mt-1 text-text-muted">{FEATURES.aufruf.text}</p>
+          </div>
+          <SprachLink to={FEATURES.aufruf.href} className="flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-6 text-[0.95rem] font-semibold text-white hover:bg-primary/90 sm:flex-none">
+            {FEATURES.aufruf.link}
+          </SprachLink>
         </div>
         <div className="mt-4"><Platzhalter>{FEATURES.platzhalter}</Platzhalter></div>
       </section>
