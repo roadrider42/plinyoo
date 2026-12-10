@@ -1,8 +1,8 @@
 {
-  "_hinweis": "ENTWURF V5 (Heiko 10.12.2026 16:05, Notiz 'Über mich'). Eine Quelle für Startseite (React) und die statischen Seiten (scripts/seiten-entwurf.mjs). Der Wortlaut der Absätze steht so in der Notiz von Heiko. Das Foto ist ein Ausschnitt (560 x 700 px, WebP) aus dem Bild in der Notiz.",
+  "_hinweis": "ENTWURF V5 (Heiko 10.12.2026 16:05, Notiz 'Über mich'). Eine Quelle für Startseite (React) und die statischen Seiten (scripts/seiten-entwurf.mjs). Der Wortlaut der Absätze steht so in der Notiz von Heiko. Das Foto ist ein Ausschnitt (600 x 800 px, WebP, V6: Kopf mit Luft nach oben, unten bei den Armen abgeschnitten) aus dem Bild in der Notiz.",
   "h2": "Wer hinter plinyoo steht",
   "name": "Heiko Miertzsch",
-  "bild": { "src": "/bilder/heiko-miertzsch.webp", "alt": "Porträt von Heiko Miertzsch", "w": 560, "h": 700 },
+  "bild": { "src": "/bilder/heiko-miertzsch.webp", "alt": "Porträt von Heiko Miertzsch", "w": 600, "h": 800 },
   "absaetze": [
     "Ich bin Heiko Miertzsch, Wirtschaftsingenieur und Unternehmer. Angefangen habe ich mit 15 Jahren, auf dem Amiga zu programmieren, und seitdem treibt mich Neugier an. Sie hat mich durch viele Branchen geführt, und überall habe ich gelernt: Gute Lösungen entstehen, wenn man genau hinschaut und Technik und Menschen zusammenbringt. Mich begeistert die Welt von Star Trek, weil sie zeigt, wie Menschen und KI friedlich zusammenleben und gemeinsam Neues entdecken.",
     "Dieses Bild treibt auch meine Vision einer Wissensgesellschaft an: Wissen soll allen offenstehen, und Technik soll Menschen beim Lernen unterstützen. Mit plinyoo baue ich genau daran: Lernen, das sich nach dir richtet und dich Schritt für Schritt weiterbringt."

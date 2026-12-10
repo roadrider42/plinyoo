@@ -90,7 +90,7 @@ export function Wissensnetz({ className = '', dunkel = false }: { className?: st
 
 /**
  * „Wer hinter plinyoo steht“ (V5, Text und Foto von Heiko). `voll`: ganze Fassung mit Überschrift (Startseite).
- * `kurz`: Foto, zwei Sätze und Link auf die ganze Fassung (Unterseiten, Zugang). Das Bild hat feste Maße (560 x 700).
+ * `kurz`: Foto, zwei Sätze und Link auf die ganze Fassung (Unterseiten, Zugang). Das Bild hat feste Maße (600 x 800).
  */
 export function PersonBlock({ variante = 'voll', mitH2 = true, id }: { variante?: 'voll' | 'kurz'; mitH2?: boolean; id?: string }) {
   const bild = (
@@ -101,7 +101,7 @@ export function PersonBlock({ variante = 'voll', mitH2 = true, id }: { variante?
       height={PERSON.bild.h}
       loading="lazy"
       decoding="async"
-      className={`h-auto rounded-2xl object-cover ${variante === 'voll' ? 'w-44 sm:w-56' : 'w-24 sm:w-28'}`}
+      className={`h-auto rounded-2xl object-cover ${variante === 'voll' ? 'w-64 max-w-full sm:w-72' : 'w-24 sm:w-28'}`}
     />
   );
   if (variante === 'kurz') {
@@ -117,16 +117,13 @@ export function PersonBlock({ variante = 'voll', mitH2 = true, id }: { variante?
     );
   }
   return (
-    <div data-person="voll" id={id} className="flex flex-col gap-6 sm:flex-row sm:items-start">
-      <div className="shrink-0">
-        {bild}
-        <p className="mt-2 text-sm font-semibold text-primary">{PERSON.name}</p>
-      </div>
-      <div>
-        {mitH2 && <h2 className="font-sans text-2xl font-bold text-primary">{PERSON.h2}</h2>}
-        <div className="mt-4 space-y-4 leading-relaxed text-main-text">
-          {PERSON.absaetze.map((a) => <p key={a}>{a}</p>)}
-        </div>
+    <div data-person="voll" id={id} className="max-w-2xl">
+      {/* V6: Foto oben, Text darunter in lesbarer Zeilenlänge (Heiko 10.12.2026 16:16) */}
+      {bild}
+      <p className="mt-2 text-sm font-semibold text-primary">{PERSON.name}</p>
+      {mitH2 && <h2 className="mt-6 font-sans text-2xl font-bold text-primary sm:text-3xl">{PERSON.h2}</h2>}
+      <div className="mt-4 space-y-4 text-[1.05rem] leading-relaxed text-main-text">
+        {PERSON.absaetze.map((a) => <p key={a}>{a}</p>)}
       </div>
     </div>
   );

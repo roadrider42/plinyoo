@@ -235,13 +235,15 @@ export default function StartB() {
         </ul>
       </section>
 
-      {/* 6 Person + FAQ in Aufklappern */}
+      {/* 6 Person: Foto oben, Text darunter (V6) */}
+      <section id="ueber-mich" className="mx-auto w-full max-w-5xl scroll-mt-6 px-5 py-14 sm:px-8 sm:py-20">
+        <PersonBlock variante="voll" />
+      </section>
+
+      {/* 7 FAQ in Aufklappern */}
       <section className="bg-main-background">
-        <div className="mx-auto grid w-full max-w-5xl gap-10 px-5 py-14 sm:px-8 sm:py-20 md:grid-cols-[1fr_1.4fr]">
-          <div id="ueber-mich" className="scroll-mt-6">
-            <PersonBlock variante="voll" />
-          </div>
-          <div>
+        <div className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
+          <div className="max-w-3xl">
             <h2 className="font-sans text-2xl font-bold text-primary">Häufige Fragen</h2>
             <div className="mt-4 divide-y divide-border rounded-2xl border border-border bg-white">
               {FAQ.map((q) => (
@@ -257,7 +259,7 @@ export default function StartB() {
         </div>
       </section>
 
-      {/* 7 Schluss */}
+      {/* 8 Schluss */}
       <section className="bg-primary text-white">
         <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-5 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between">
           <div className="max-w-xl">
