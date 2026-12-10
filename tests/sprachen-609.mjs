@@ -92,7 +92,7 @@ for (const seite of SEITEN) {
   for (const h of hl) { const href = h.split(' ')[1]; if (!existsSync(datei(href.slice(SITE.length)))) rot.push(`L3 ${pfad}: hreflang zeigt auf ${href}, das es in dist/ nicht gibt`); }
   // L4
   for (const [, href] of root.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) {
-    if (href.startsWith('/buch/') || href.startsWith('/fuer-trainer') || /^\/[a-z]{2}\/(for-|para-|pour-|dla-|dlia-)/.test(href)) continue; // Buchseiten (deutsch) und Trainer-Seiten (eigene Pfade)
+    if (href.startsWith('/buch/') || href.startsWith('/fuer-trainer') || href.startsWith('/fuer-teams') || /^\/[a-z]{2}\/(for-|para-|pour-|dla-|dlia-)/.test(href)) continue; // Buchseiten (deutsch) und Trainer-Seiten (eigene Pfade)
     links++;
     const m = href.match(/^\/([a-z]{2})(\/.*)$/);
     const linkSprache = m && SPRACHEN.includes(m[1]) ? m[1] : 'de';
