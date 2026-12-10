@@ -9,7 +9,7 @@ import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
 import Wissensuniversum from '@/components/ui/Wissensuniversum';
 import { BeispielKarte, EntwurfKopf, Platzhalter, Wissensnetz } from '@/entwurf/bausteine';
-import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
+import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
@@ -31,6 +31,9 @@ export default function StartB() {
             </p>
             <p className="mt-3 max-w-xl text-[1.05rem] leading-relaxed text-white/85 sm:text-lg">
               Du weißt, wo du heute stehst und wohin du willst. Den Weg dazwischen findest du auf Karten, die aufeinander verweisen — nicht in einem Kursplan.
+            </p>
+            <p className="mt-3 max-w-xl text-[1.05rem] font-semibold leading-snug text-white">
+              Du lernst allein, auf Einladung oder im Team. Zum Loslegen brauchst du kein Team.
             </p>
             <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
               <SprachLink to="/zugang/" className="flex min-h-[52px] items-center justify-center rounded-xl bg-highlight px-8 text-[0.95rem] font-semibold text-primary hover:brightness-105">
@@ -56,6 +59,29 @@ export default function StartB() {
           className="mx-auto w-full max-w-5xl px-5 py-12 sm:px-8 sm:py-16"
         />
       </div>
+
+      {/* V3 (Heiko 10.12.2026 12:29): Botschaft für den einzelnen Lernenden */}
+      <section id="fuer-dich" className="border-b border-border bg-mist-green" aria-labelledby="fuer-dich-h">
+        <div className="mx-auto w-full max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
+          <p className="text-sm font-semibold uppercase tracking-wide text-soft-teal">{FUER_DICH.eyebrow}</p>
+          <h2 id="fuer-dich-h" className="mt-2 font-sans text-2xl font-bold text-primary sm:text-3xl">{FUER_DICH.h2}</h2>
+          <p className="mt-3 max-w-2xl text-[1.05rem] leading-relaxed">{FUER_DICH.lead}</p>
+          <ul className="mt-7 grid gap-4 sm:grid-cols-2">
+            {FUER_DICH.punkte.map((p) => (
+              <li key={p.t} className="rounded-2xl border border-border bg-white p-5">
+                <strong className="block font-sans text-lg font-semibold text-primary">{p.t}</strong>
+                <span className="mt-1 block leading-relaxed text-text-muted">{p.x}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5">
+            <SprachLink to="/zugang/?rolle=learner" className="flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-6 text-[0.95rem] font-semibold text-white hover:bg-primary/90">
+              Ich will dabei sein
+            </SprachLink>
+            <a href={FUER_DICH.href} className="flex min-h-[44px] items-center text-[0.95rem] font-semibold text-accent underline-offset-4 hover:underline">{FUER_DICH.link} &rarr;</a>
+          </div>
+        </div>
+      </section>
 
       {/* 2 Drei Merkmale als Streifen */}
       <section className="border-b border-border bg-main-background">
@@ -137,7 +163,7 @@ export default function StartB() {
             {REIHE.map((key, i) => {
               const r = ROLLEN[key];
               return (
-                <details key={key} open={i === 2} className="group rounded-2xl border border-border bg-white open:shadow-ci">
+                <details key={key} open={i === 0} className="group rounded-2xl border border-border bg-white open:shadow-ci">
                   <summary className="flex min-h-[64px] cursor-pointer list-none items-center justify-between gap-3 px-5 py-3 [&::-webkit-details-marker]:hidden">
                     <span><span className="block text-xs font-semibold uppercase tracking-wide text-soft-teal">{r.rolle}</span><span className="font-sans text-lg font-semibold text-primary">{r.titel}</span></span>
                     <span aria-hidden="true" className="text-xl text-accent transition-transform group-open:rotate-45">+</span>
@@ -169,15 +195,20 @@ export default function StartB() {
               <tr><th scope="col" className="px-4 py-3 font-semibold sm:px-5">Funktion</th><th scope="col" className="w-40 px-4 py-3 font-semibold sm:px-5">Stand</th></tr>
             </thead>
             <tbody className="divide-y divide-border">
-              {FEATURES.zeilen.map((z) => (
-                <tr key={z.f}>
-                  <td className="px-4 py-3 sm:px-5">{z.f}</td>
-                  <td className="px-4 py-3 sm:px-5">
-                    <span className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold ${z.s === 'heute' ? 'bg-mist-green text-primary' : 'bg-amber-100 text-primary'}`}>
-                      <span aria-hidden="true" className="mr-1.5">{z.s === 'heute' ? '✓' : '–'}</span>{z.s}
-                    </span>
-                  </td>
-                </tr>
+              {FEATURES.gruppen.map((g) => (
+                <React.Fragment key={g.rolle}>
+                  <tr className="bg-main-background"><th scope="colgroup" colSpan={2} className="px-4 py-2 text-left text-xs font-semibold uppercase tracking-wide text-soft-teal sm:px-5">{g.rolle}</th></tr>
+                  {g.zeilen.map((z) => (
+                    <tr key={z.f}>
+                      <td className="px-4 py-3 sm:px-5">{z.f}</td>
+                      <td className="px-4 py-3 sm:px-5">
+                        <span className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold ${z.s === 'heute' ? 'bg-mist-green text-primary' : 'bg-amber-100 text-primary'}`}>
+                          <span aria-hidden="true" className="mr-1.5">{z.s === 'heute' ? '✓' : '–'}</span>{z.s}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </React.Fragment>
               ))}
             </tbody>
           </table>

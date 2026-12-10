@@ -13,7 +13,7 @@ export const esc = (s) =>
 export const escInline = (s) => esc(s).replace(/&lt;(\/?(?:strong|em))&gt;/g, '<$1>');
 const fuelle = (s, werte) => String(s).replace(/\{(\w+)\}/g, (_, k) => werte[k] ?? '');
 
-const NAV = [['Bücher', '/buch/'], ['Für Trainer', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/'], ['Beratung', '/lokale-ki-wissensdatenbank/']];
+const NAV = [['Bücher', '/buch/'], ['Für Lernende', '/fuer-lernende/'], ['Für Trainer', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/'], ['Beratung', '/lokale-ki-wissensdatenbank/']];
 
 /* ------------------------------------------------------------------ Gestaltung */
 
@@ -454,6 +454,80 @@ ${faelle}
 ${rollen}
 ${abgrenzung}
 ${vertrauen}
+${faqAbschnitt(q, v)}
+${abschlussBand(a, zugang)}
+</main>
+${fussBody()}
+${sticky}
+${skript(t)}
+</body>
+</html>
+`;
+}
+
+/* ------------------------------------------------------------------ Seite "Für Lernende" (neu, V3) */
+
+// ENTWURF (Auftrag t_872f2280, V3, Rückmeldung Heiko 10.12.2026 12:29): Botschaft für den einzelnen Lernenden, nicht nur Teams.
+export function lernendeNeu(t, alle, entwurf, beispielWerte, v) {
+  const zugang = '/zugang/?rolle=learner';
+  const h = t.hero, p = t.problem, pr = t.prinzip, fa = t.faelle, ro = t.rollen, ab = t.abgrenzung, q = t.faq, a = t.abschluss, b = t.beispiel;
+  const nachher = t.karte;
+  const karte = `<div class="vnk nach"><p class="vn-t">${esc(nachher.label)}</p><p class="vn-h">${esc(nachher.titel)}</p><p>${esc(nachher.text)}</p>
+      <dl>${nachher.zeilen.map((z) => `<dt>${esc(z.k)}</dt><dd>${esc(z.v)}</dd>`).join('')}</dl><p class="kennz">${esc(nachher.kennzeichnung)}</p></div>`;
+  const hero = `<section class="hero"><div class="wrap"><div>
+    <p class="eyebrow">${esc(h.eyebrow)}</p>
+    <h1>${esc(h.h1)}</h1>
+    <p class="lead">${escInline(h.lead)}</p>
+    <p><a class="btn haupt" data-zugang data-inhalt="hero" href="${zugang}">${esc(h.cta)}</a></p>
+    <p class="hinweis">${esc(h.hinweis)}</p>
+    <p><a class="sprung" href="#unterwegs">Was dich unterwegs unterstützt ↓</a></p>
+  </div><div class="hero-bild">${v === 'b' ? karte : netz()}</div></div></section>`;
+
+  const problem = `<section class="sek alt" aria-labelledby="problem-h"><div class="wrap">
+  <h2 id="problem-h">${esc(p.h2)}</h2>
+  <p class="lead">${esc(p.intro)}</p>
+  <div class="karten3">${p.punkte.map((x) => `<div class="k3"><p>${esc(x)}</p></div>`).join('')}</div>
+  <p class="kennz">${esc(p.kennzeichnung)}</p>
+  <p>${escInline(p.schluss)}</p>
+</div></section>`;
+
+  const prinzip = `<section class="sek" aria-labelledby="prinzip-h"><div class="wrap">
+  <h2 id="prinzip-h">${esc(pr.h2)}</h2>
+  <p class="lead">${esc(pr.lead)}</p>
+  ${absaetze(pr.absaetze)}
+  ${v === 'a' ? `<div class="vn"><div style="text-align:center">${netz()}</div>${karte}</div>` : ''}
+  <p><a class="btn" data-beispiel href="${esc(b.href)}">${esc(b.link)}</a></p>
+</div></section>`;
+
+  const faelle = `<section class="sek alt" id="unterwegs" aria-labelledby="faelle-h"><div class="wrap">
+  <h2 id="faelle-h">${esc(fa.h2)}</h2>
+  <div class="karten3">${fa.items.map((x) => `<div class="k3"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('')}</div>
+</div></section>`;
+
+  const rollen = `<section class="sek" aria-labelledby="rollen-h"><div class="wrap">
+  <h2 id="rollen-h">${esc(ro.h2)}</h2>
+  <p>${escInline(ro.intro)}</p>
+  <div class="karten3">${ro.items.map((x) => `<div class="k3"><p class="rolle-t">${esc(x.rolle)}</p><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}${x.link ? ` <a href="${esc(x.link.href)}">${esc(x.link.text)}</a>` : ''}</p></div>`).join('')}</div>
+</div></section>`;
+
+  const abgrenzung = `<section class="sek alt" aria-labelledby="ab-h"><div class="wrap">
+  <h2 id="ab-h">${esc(ab.h2)}</h2>
+  ${absaetze(ab.absaetze)}
+  ${platzhalter(t.person.text)}
+</div></section>`;
+
+  const sticky = v === 'b' ? `<div class="sticky"><a class="btn haupt" data-zugang data-inhalt="fest" href="${zugang}">${esc(h.cta)}</a></div>` : '';
+  return `${kopfHead(t, alle, v === 'b' ? CSS_B : CSS_A, entwurf)}
+<body>
+${entwurf ? `<div style="background:#E3A72F;text-align:center;padding:8px;font-weight:600">${esc(t.entwurfHinweis)}</div>` : ''}
+${kopfBody(t, alle)}
+<main>
+${hero}
+${problem}
+${prinzip}
+${faelle}
+${rollen}
+${abgrenzung}
 ${faqAbschnitt(q, v)}
 ${abschlussBand(a, zugang)}
 </main>

@@ -9,7 +9,7 @@ import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { trainerNeu, teamsNeu, beratungNeu } from './seiten-entwurf.mjs';
+import { trainerNeu, teamsNeu, beratungNeu, lernendeNeu } from './seiten-entwurf.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const seitenDir = path.join(root, 'content', 'seiten');
@@ -379,7 +379,7 @@ async function main() {
       const out = path.join(distDir, ...t.pfad.split('/').filter(Boolean));
       await mkdir(out, { recursive: true });
       // ENTWURF (Auftrag t_30d0c428): deutsche Fassung in neuer Gestaltung (scripts/seiten-entwurf.mjs), andere Sprachen unverändert.
-      const neu = t.lang === 'de' && meta.entwurf ? ({ teams: teamsNeu, beratung: beratungNeu }[meta.entwurf] ?? trainerNeu) : null;
+      const neu = t.lang === 'de' && meta.entwurf ? ({ teams: teamsNeu, beratung: beratungNeu, lernende: lernendeNeu }[meta.entwurf] ?? trainerNeu) : null;
       const html = neu ? neu(t, alle, !!meta.draft, werte, varianten[meta.entwurf] ?? 'a') : seite(t, alle, !!meta.draft, werte);
       await writeFile(path.join(out, 'index.html'), html, 'utf8');
       await vorschaubild(t, path.join(out, 'og.png'));

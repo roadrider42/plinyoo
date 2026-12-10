@@ -7,6 +7,7 @@
 
 export const NAV = [
   { label: 'Bücher', href: '/buch/' },
+  { label: 'Für Lernende', href: '/fuer-lernende/' },                // [Entwurf V3] Heiko 10.12.2026 12:29: auch der einzelne Lernende
   { label: 'Für Trainer', href: '/fuer-trainer/' },
   { label: 'Für Teams', href: '/fuer-teams/' },
   { label: 'Beratung', href: '/lokale-ki-wissensdatenbank/' },      // [Entwurf V2] Beratungs-Seite aus Vault 17, Adresse Arbeitsannahme
@@ -61,16 +62,57 @@ export const ANWENDUNGEN = {
 export const FEATURES = {
   h2: 'Was plinyoo heute kann und was noch nicht',                  // [Entwurf]
   intro: 'Eine ehrliche Übersicht. Was fehlt, steht dabei.',        // [Entwurf]
-  zeilen: [
-    { f: 'Karten mit Quelle und Fragen', s: 'heute', q: 'Buchseiten und Lernkarten auf dieser Seite' },
-    { f: 'Wiederholen: Was sitzt, kommt später. Was wackelt, früher.', s: 'heute', q: 'FAQ der bisherigen Startseite' },
-    { f: 'Eigene Karten schreiben und verlinken', s: 'heute', q: 'FAQ der bisherigen Startseite, Bereich „Erstellen“' },
-    { f: 'Karten aus Obsidian, Dateien und Wikipedia übernehmen', s: 'heute', q: 'FAQ der bisherigen Startseite' },
-    { f: 'Oberfläche auf Deutsch und Englisch', s: 'heute', q: 'FAQ der bisherigen Startseite' },
-    { f: 'Lernsprache wählen, Karten nur dort, wo es sie gibt', s: 'heute', q: 'FAQ der bisherigen Startseite (zehn Sprachen zur Wahl)' },
-    { f: 'Oberfläche in weiteren Sprachen', s: 'noch nicht', q: 'Rückmeldung Heiko 10.12.2026 (Mehrsprachigkeit im Moment noch nicht). Die Webseite gibt es in sieben Sprachen, die App-Oberfläche nach der FAQ in zwei' },
+  // V3 (Heiko 10.12.2026 12:29): auch der einzelne Lernende, mehr vorhandene Funktionen, Mehrsprachigkeit ist umgesetzt.
+  // Quelle je Zeile steht im Kommentar. FK = Vault 02-produkt/feature-katalog.md (Stand 18.11.2026), NE = Neuigkeiten der App.
+  gruppen: [
+    {
+      rolle: 'Für Lernende',
+      zeilen: [
+        { f: 'Karten mit Quelle und Fragen', s: 'heute' },                                            // Buchseiten und Lernkarten auf dieser Seite
+        { f: 'Unter jeder Karte siehst du, wohin es weitergeht', s: 'heute' },                       // FK „Rund um eine Karte“ ✅ (Fakten 24.10.2026)
+        { f: 'Wiederholen: Was sitzt, kommt später. Was wackelt, früher.', s: 'heute' },             // FAQ der bisherigen Startseite; FK ✅
+        { f: 'Weiterlernen dort, wo du zuletzt warst', s: 'heute' },                                 // FK ✅
+        { f: 'Dein Ziel: „Was willst du können?“ ordnet die Liste', s: 'heute' },                    // FK „Dein Ziel“ ✅
+        { f: 'Themen folgen und Einladungen annehmen', s: 'heute' },                                 // FK ✅, NE 0.9.322, 0.9.328, 0.9.331 (Fakten offen)
+        { f: 'Wolke: alle Karten eines Themas als Bild', s: 'heute' },                               // FK ✅, NE 0.9.335
+        { f: 'Mehrsprachig lernen: Lernsprache wählen, Karten dort, wo es sie gibt', s: 'heute' },   // FAQ der bisherigen Startseite (zehn Sprachen zur Wahl); Heiko 10.12.2026 12:29 „schon implementiert“
+        { f: 'Oberfläche auf Deutsch und Englisch', s: 'heute' },                                    // FAQ der bisherigen Startseite; Code origin/main 09df8ae01 (de, en)
+      ],
+    },
+    {
+      rolle: 'Für Kurator:innen',
+      zeilen: [
+        { f: 'Eigene Karten schreiben und verlinken', s: 'heute' },                                  // FAQ, Bereich „Erstellen“
+        { f: 'Karten aus Obsidian, Dateien und Wikipedia übernehmen', s: 'heute' },                  // FAQ
+        { f: 'Karten verbinden und Lücken sehen', s: 'heute' },                                      // FK ✅, NE 0.9.333, 0.9.335 (Fakten offen)
+        { f: 'Sichtbarkeit wählen: privat, nur für Follower, öffentlich', s: 'heute' },              // FK ✅, NE 0.9.324, 0.9.332
+      ],
+    },
+    {
+      rolle: 'Für Wegbereiter:innen',
+      zeilen: [
+        { f: 'Menschen per Link oder QR-Code in ein Thema holen', s: 'heute' },                      // FK ✅ (QR im Code belegt, live nicht gemessen)
+        { f: 'Auswertung für die Leitung: Fortschritt, Abschluss, Export', s: 'noch nicht' },        // FK Abschnitt 7 ❌; Teams-Seite: „bauen wir gerade aus“
+        { f: 'Pflichtkarten mit Frist, Erinnerung und Zertifikat', s: 'noch nicht' },                // FK Abschnitt 7; Markenregeln: gibt es nicht
+      ],
+    },
   ],
-  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Weitere Zeilen und „geplant“ nur mit Heikos Angabe. Offen: ob die App-Ansichten „Wege und Lücken“ schon in der App laufen.',
+  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Weitere Zeilen und „geplant“ nur mit Heikos Angabe. Die Zeile „Oberfläche in weiteren Sprachen: noch nicht“ ist entfernt, bis Heiko sagt, was mit „Mehrsprachigkeit“ gemeint ist (Frage V3-2).',
+} as const;
+
+// V3: Botschaft für den einzelnen Lernenden, Abschnitt direkt nach dem Wissensgraph. Funktionen nur aus der Liste oben (belegt).
+export const FUER_DICH = {
+  eyebrow: 'Für Lernende',
+  h2: 'Du lernst für dich? Dann brauchst du kein Team.',          // [Entwurf V3]
+  lead: 'Du suchst dir ein Thema, liest Karten mit Quelle und beantwortest die Fragen dazu. Wohin du danach gehst, entscheidest du.', // [Entwurf V3]
+  punkte: [
+    { t: 'Du bestimmst das Ziel', x: 'Sag, was du können willst. Die Liste ordnet sich danach.' },                       // FK „Dein Ziel“
+    { t: 'Du folgst Themen', x: 'Öffentliche Themen findest du selbst. Eine Einladung nimmst du an oder lässt sie liegen.' }, // FK Themen folgen
+    { t: 'Karten kommen wieder', x: 'Was wackelt, kommt früher wieder. Was sitzt, später.' },                            // FAQ Wiederholen
+    { t: 'Du lernst in deiner Sprache', x: 'Wähle eine Lernsprache. Karten erscheinen dort, wo es sie gibt.' },            // FAQ, Heiko 10.12.
+  ],
+  link: 'Mehr für Lernende',
+  href: '/fuer-lernende/',
 } as const;
 
 export const ANMELDEN = { label: 'Anmelden', hinweis: 'PLATZHALTER: Ziel klären (heute 404, Frage 8)' } as const;
@@ -81,11 +123,11 @@ export const ROLLEN: Record<RolleKey, {
   titel: string; rolle: string; kurz: string; mehr: string; mehrHref: string; kaufmotiv: string;
 }> = {
   learner: {
-    titel: 'Du willst lernen?',                                   // [vorhanden] roles.learner.title
+    titel: 'Du willst für dich lernen?',                          // [Entwurf V3] statt „Du willst lernen?“ (vorhanden): auch ohne Team
     rolle: 'Lernende:r',
-    kurz: 'Du liest eine Karte, beantwortest die Fragen und entscheidest selbst, wohin es als Nächstes geht.', // [vorhanden, Trainer-Seite „Jede Person geht ihren Weg“, gekürzt]
-    mehr: 'Karten ausprobieren',
-    mehrHref: '/buch/',
+    kurz: 'Du brauchst kein Team und keinen Kurs. Du liest eine Karte, beantwortest die Fragen und entscheidest selbst, wohin es als Nächstes geht.', // [Entwurf V3] erster Satz neu, Rest vorhanden (Trainer-Seite „Jede Person geht ihren Weg“, gekürzt)
+    mehr: 'Mehr für Lernende',
+    mehrHref: '/fuer-lernende/',
     kaufmotiv: 'Im eigenen Tempo lernen, auf eigenem Weg.',      // [Entwurf] Kaufmotiv laut Leitlinie
   },
   curator: {

@@ -1,0 +1,110 @@
+{
+  "lang": "de",
+  "sprachname": "Deutsch",
+  "pfad": "/fuer-lernende/",
+  "ogLocale": "de_DE",
+  "entwurfHinweis": "ENTWURF — nicht veröffentlicht",
+  "_quellen": "ENTWURF V3 (Auftrag t_872f2280, Rückmeldung Heiko 10.12.2026 12:29: Botschaft für den einzelnen Lernenden). Neue Seite, braucht Heikos Freigabe (Adresse /fuer-lernende/ ist ein Vorschlag). Funktionen nur, wenn sie im Feature-Katalog (Vault 02-produkt/feature-katalog.md, Stand 18.11.2026) als vorhanden stehen oder in der bisherigen Startseiten-FAQ: Rund um eine Karte, Wiederholen, Weiterlernen, Dein Ziel, Themen folgen und Einladungen, Wolke, Lernsprache. Szenarien im Abschnitt Problem sind Einschätzung, keine Messwerte. Kernbotschaft Lernende:r aus Markenregeln 08 (Entwurf, nicht freigegeben). Beispielkarte: Buchseite /buch/dalrymple-anarchie/. Nichts davon ist freigegeben.",
+  "meta": {
+    "title": "Für Lernende: in deinem Tempo lernen | plinyoo",
+    "description": "Lerne in deinem Tempo, auf deinem Weg: Karten mit Quelle und Fragen, die aufeinander verweisen. Allein, auf Einladung oder im Team."
+  },
+  "og": {
+    "zeile": "Für Lernende",
+    "titel": "Lerne in deinem Tempo, auf deinem Weg."
+  },
+  "nav": {
+    "sprache": "Sprache",
+    "haupt": "Hauptnavigation",
+    "startseite": "plinyoo, zur Startseite"
+  },
+  "hero": {
+    "eyebrow": "Für Lernende",
+    "h1": "Lerne in deinem Tempo, auf deinem Weg.",
+    "lead": "Du brauchst kein Team und keinen Kurs. Du suchst dir ein Thema, liest Karten mit Quelle und beantwortest die Fragen dazu. Die Verweise zeigen dir, wohin es weitergehen kann. Du entscheidest.",
+    "cta": "Zugang als Lernende:r anfragen",
+    "hinweis": "Wir melden uns persönlich bei dir."
+  },
+  "problem": {
+    "h2": "Ein fester Plan passt selten zu dir",
+    "intro": "Du weißt, was du können willst. Der Weg dorthin ist bei jedem anders.",
+    "punkte": [
+      "Du weißt nicht, womit du anfangen sollst.",
+      "Ein Kurs erklärt, was du kennst, und lässt aus, was dir fehlt.",
+      "Nach ein paar Wochen ist vieles wieder weg."
+    ],
+    "kennzeichnung": "Typische Situationen, keine Messwerte.",
+    "schluss": "Statt eines Plans bekommst du ein <strong>Netz aus Karten</strong>. Du gehst hinein, wo es dich interessiert, und gehst von dort weiter."
+  },
+  "prinzip": {
+    "h2": "So lernst du mit plinyoo",
+    "lead": "Jede Karte ist ein überschaubarer Baustein: ein Gedanke, die Quelle, Fragen zum Überprüfen.",
+    "absaetze": [
+      "Die Karten verweisen aufeinander. Unter jeder Karte siehst du, wohin es weitergehen kann, und wählst selbst. Dein Weg richtet sich nach deinem Vorwissen, deinem Interesse und deinem Bedarf.",
+      "plinyoo ersetzt weder Erfahrung noch Trainer noch praktische Arbeit. Es legt die Grundlage darunter: Erfahrung wird eher zu Kompetenz, wenn Wissen dahinter steht."
+    ]
+  },
+  "karte": {
+    "label": "Beispiel: eine Karte aus dem Buch „Anarchie“",
+    "titel": "Pfeffer wurde teurer, und London gründete eine Company: von 3 auf 8 Schilling je Pfund",
+    "text": "Die Niederländer hatten ein praktisches Monopol auf den Handel mit den Gewürzinseln und hoben den Preis für Pfeffer von 3 auf 8 Schilling je Pfund. Die englische East India Company entstand laut Britannica von 1911, um mit den niederländischen Kaufleuten zu konkurrieren.",
+    "zeilen": [
+      { "k": "Quelle", "v": "East India Company, in: Encyclopaedia Britannica, 11. Auflage (1911)" },
+      { "k": "Frage", "v": "Von welchem auf welchen Preis hoben die Niederländer den Pfefferpreis je Pfund an?" },
+      { "k": "Verwandt", "v": "Das Handelsmonopol von 1600" }
+    ],
+    "kennzeichnung": "Karte von der Buchseite zu William Dalrymple: „Anarchie“."
+  },
+  "beispiel": {
+    "link": "Eine Karte ausprobieren, ohne Anmeldung",
+    "href": "/buch/dalrymple-anarchie/"
+  },
+  "faelle": {
+    "h2": "Was dich unterwegs unterstützt",
+    "items": [
+      { "titel": "Dein Ziel", "text": "Sag, was du können willst. Das ordnet die Liste der Karten." },
+      { "titel": "Themen folgen", "text": "Du findest öffentliche Themen selbst. Eine Einladung nimmst du an oder lässt sie liegen." },
+      { "titel": "Wiederholen", "text": "Falsch beantwortet: Die Frage kommt schon am nächsten Tag wieder. Richtig beantwortet: nach einem Tag, dann nach sechs Tagen, danach in immer größeren Abständen." },
+      { "titel": "Weiterlernen", "text": "Du machst dort weiter, wo du zuletzt warst. Du musst nicht suchen." },
+      { "titel": "Wolke", "text": "Alle Karten eines Themas als ein Bild. So siehst du, was es gibt und wie es zusammenhängt." },
+      { "titel": "Deine Lernsprache", "text": "Wähle eine Lernsprache. Die Karten erscheinen dort, wo es sie in dieser Sprache gibt." }
+    ]
+  },
+  "rollen": {
+    "h2": "Allein, auf Einladung oder im Team",
+    "intro": "Du entscheidest, wie du lernst. Eine Rolle in plinyoo beschreibt eine Aufgabe, keine feste Person.",
+    "items": [
+      { "rolle": "Allein", "titel": "Du suchst dir ein Thema", "text": "Du startest bei einer Karte, die dich interessiert, und gehst deinen Weg." },
+      { "rolle": "Auf Einladung", "titel": "Jemand lädt dich ein", "text": "Eine Trainer:in oder Teamleitung holt dich in ein Thema. Du gehst trotzdem selbst durch die Karten, in deinem Tempo." },
+      { "rolle": "Mit eigenem Wissen", "titel": "Du schreibst selbst Karten", "text": "Dann übernimmst du die Aufgabe der Kurator:in. Wie das aussieht, steht auf der Seite für Trainer.", "link": { "text": "Für Trainer", "href": "/fuer-trainer/" } }
+    ]
+  },
+  "abgrenzung": {
+    "h2": "Was plinyoo nicht ist",
+    "absaetze": [
+      "plinyoo ist kein Kurs mit festem Ablauf und kein Ersatz für Erfahrung oder für jemanden, der dich begleitet. Es gibt dir Wissen mit Quelle in kleinen Bausteinen, aus denen du dir deinen Weg baust. plinyoo ist im Aufbau. Was fehlt, steht offen auf der Startseite."
+    ]
+  },
+  "person": {
+    "text": "Wer hinter plinyoo steht: Foto und kurzer Text zu Heiko. Echte Person, echter Hintergrund, nichts Erfundenes. Wartet auf Freigabe (Frage 7)."
+  },
+  "faq": {
+    "h2": "Häufige Fragen von Lernenden",
+    "items": [
+      { "f": "Brauche ich ein Team, einen Trainer oder einen Betrieb?", "a": "Nein. Du kannst allein mit einem Thema anfangen. Wenn dich jemand einlädt, nimmst du die Einladung an, wenn du magst." },
+      { "f": "Kann ich plinyoo ausprobieren, ohne mich anzumelden?", "a": "Ja. Auf den Buchseiten spielst du Karten mit Quelle und Fragen ohne Anmeldung durch." },
+      { "f": "Wie funktioniert das Wiederholen?", "a": "Jede Frage, die du beantwortest, bekommt einen Termin, an dem sie wiederkommt. Falsch beantwortet: schon am nächsten Tag. Richtig beantwortet: nach einem Tag, dann nach sechs Tagen, danach in immer größeren Abständen." },
+      { "f": "Kann ich in meiner Sprache lernen?", "a": "Du kannst eine Lernsprache wählen. Die Karten erscheinen dort, wo es sie in dieser Sprache gibt. Die Oberfläche gibt es auf Deutsch und Englisch." },
+      { "f": "Was kostet plinyoo für mich?", "a": "PLATZHALTER: Preise und Bedingungen für Lernende nennt Heiko, vorher steht hier keine Zahl. Wir richten dich persönlich ein und sprechen alles mit dir ab." }
+    ]
+  },
+  "abschluss": {
+    "h2": "Fang mit einer Karte an.",
+    "absaetze": [
+      "Du brauchst keinen Kursplan. Du brauchst eine erste Karte und den Verweis, der dich zur nächsten bringt.",
+      "Frag Zugang an. Wir melden uns persönlich bei dir."
+    ],
+    "cta": "Zugang als Lernende:r anfragen",
+    "pilot": "plinyoo ist im Aufbau. Was du brauchst, bestimmt mit, was wir als Nächstes bauen."
+  }
+}
