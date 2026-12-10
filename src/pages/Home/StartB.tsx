@@ -75,10 +75,10 @@ export default function StartB() {
             ))}
           </ul>
           <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5">
-            <SprachLink to="/zugang/?rolle=learner" className="flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-6 text-[0.95rem] font-semibold text-white hover:bg-primary/90">
-              Ich will dabei sein
-            </SprachLink>
-            <a href={FUER_DICH.href} className="flex min-h-[44px] items-center text-[0.95rem] font-semibold text-accent underline-offset-4 hover:underline">{FUER_DICH.link} &rarr;</a>
+            <a href={FUER_DICH.href} className="flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-6 text-[0.95rem] font-semibold text-white hover:bg-primary/90">
+              {FUER_DICH.link}
+            </a>
+            <a href="/buch/" className="flex min-h-[44px] items-center text-[0.95rem] font-semibold text-accent underline-offset-4 hover:underline">Erst eine Karte ausprobieren &rarr;</a>
           </div>
         </div>
       </section>
