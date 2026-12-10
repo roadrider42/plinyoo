@@ -93,7 +93,10 @@
     "text": "Wer hinter plinyoo steht: Foto und kurzer Text zu Heiko. Echte Person, echter Hintergrund, nichts Erfundenes. Wartet auf Freigabe (Frage 7)."
   },
   "beratung": {
-    "text": "Beratung zur Wissensdatenbank: Platz ist vorgesehen, die Seite gibt es noch nicht und ihre Einbindung ist getrennt zu entscheiden (Frage 3). Solange nichts verlinkt wird, steht hier nichts."
+    "href": "/lokale-ki-wissensdatenbank/",
+    "h3": "Dein Wissen liegt noch in Ordnern?",
+    "text": "Bei viel Material, Scans oder Daten, die dein Haus nicht verlassen sollen, helfen wir dir beim Anfangen.",
+    "link": "Beratung für deine Wissensdatenbank ansehen"
   },
   "faq": {
     "h2": "Häufige Fragen von Teamleitungen",

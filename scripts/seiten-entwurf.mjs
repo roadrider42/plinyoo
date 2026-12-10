@@ -13,7 +13,7 @@ export const esc = (s) =>
 export const escInline = (s) => esc(s).replace(/&lt;(\/?(?:strong|em))&gt;/g, '<$1>');
 const fuelle = (s, werte) => String(s).replace(/\{(\w+)\}/g, (_, k) => werte[k] ?? '');
 
-const NAV = [['Bücher', '/buch/'], ['Für Trainer', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/']];
+const NAV = [['Bücher', '/buch/'], ['Für Trainer', '/fuer-trainer/'], ['Für Teams', '/fuer-teams/'], ['Beratung', '/lokale-ki-wissensdatenbank/']];
 
 /* ------------------------------------------------------------------ Gestaltung */
 
@@ -90,6 +90,9 @@ ul.punkte li{margin:6px 0}
 .faq details p{padding:0 0 16px}
 .platzhalter{margin:18px 0;padding:16px 18px;border:2px dashed var(--amber);border-radius:12px;background:#FFFBEB;max-width:68ch;font-size:15px}
 .platzhalter strong{background:var(--amber);color:var(--graphite);border-radius:4px;padding:0 6px;margin-right:6px;font-size:12px}
+.box-beratung{margin-top:26px;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;background:var(--surface2);max-width:68ch}
+.box-beratung h3{margin:0 0 6px;font-size:18px;color:var(--graphite)}
+.box-beratung p{margin:0 0 8px}
 .abschluss{background:var(--graphite);color:#fff;padding:56px 0}
 .abschluss h2{margin:0 0 12px;font-size:clamp(23px,4.2vw,31px);color:#fff}
 .abschluss p{margin:0 0 18px;color:#D3DEE6;max-width:68ch}
@@ -104,6 +107,7 @@ footer a{color:var(--muted);padding:12px 0}
 @media(min-width:768px){
 body{font-size:18px}
 .karten3{grid-template-columns:repeat(3,1fr)}
+.karten3.vier{grid-template-columns:repeat(2,1fr)}
 .vn{grid-template-columns:1fr 1fr}
 footer{padding-bottom:30px}
 }
@@ -313,6 +317,7 @@ export function trainerNeu(t, alle, entwurf, beispielWerte, v) {
   <h3>${esc(lk.ablauf.h3)}</h3>
   <ol class="lk-ablauf">${lk.ablauf.items.map((x) => `<li><strong>${esc(x.titel)}</strong>${esc(x.text)}</li>`).join('')}</ol>
   <p>${esc(lk.ansehen.vor)}<a data-beispiel href="${esc(lk.ansehen.href)}">${esc(lk.ansehen.link)}</a>${esc(lk.ansehen.nach)}</p>
+  ${t.beratung?.href ? `<div class="box-beratung"><h3>${esc(t.beratung.box.h3)}</h3><p>${esc(t.beratung.box.text)}</p><p><a data-beratung href="${esc(t.beratung.href)}">${esc(t.beratung.box.link)}</a></p></div>` : ''}
 </div></section>`;
 
   const schritte = `<section class="sek alt" id="so" aria-labelledby="so-h"><div class="wrap">
@@ -433,7 +438,7 @@ export function teamsNeu(t, alle, entwurf, beispielWerte, v) {
   ${absaetze(vt.absaetze)}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugang}">${esc(vt.cta)}</a></p>
   ${platzhalter(t.person.text)}
-  ${platzhalter(t.beratung.text)}
+  ${t.beratung?.href ? `<div class="box-beratung"><h3>${esc(t.beratung.h3)}</h3><p>${esc(t.beratung.text)}</p><p><a data-beratung href="${esc(t.beratung.href)}">${esc(t.beratung.link)}</a></p></div>` : platzhalter(t.beratung?.text ?? '')}
 </div></section>`;
 
   const sticky = v === 'b' ? `<div class="sticky"><a class="btn haupt" data-zugang data-inhalt="fest" href="${zugang}">${esc(h.cta)}</a></div>` : '';
@@ -451,6 +456,97 @@ ${abgrenzung}
 ${vertrauen}
 ${faqAbschnitt(q, v)}
 ${abschlussBand(a, zugang)}
+</main>
+${fussBody()}
+${sticky}
+${skript(t)}
+</body>
+</html>
+`;
+}
+
+/* ------------------------------------------------------------------ Seite "Beratung" (neu, V2) */
+
+// ENTWURF (Auftrag t_30d0c428, V2, Wunsch Heiko 10.12.2026): Beratungs-Seite aus Vault 17 in der neuen Gestaltung.
+// Alle CTA führen auf /kontakt/ (kein Zugang, Vault 17: "Kein Link auf /zugang/").
+export function beratungNeu(t, alle, entwurf, beispielWerte, v) {
+  const kontakt = '/kontakt/';
+  const h = t.hero, p = t.problem, n = t.nutzen, m = t.module, ab = t.ablauf, lo = t.lokal, zg = t.zielgruppen, ng = t.abgrenzung, q = t.faq, a = t.abschluss;
+  const schema = `<div class="vnk nach"><p class="vn-t">Schema: so sieht eine Antwort aus</p>
+      <dl><dt>Deine Frage</dt><dd>in deinen eigenen Worten</dd><dt>Die Antwort</dt><dd>passende Stellen aus deinem Bestand</dd><dt>Die Quelle</dt><dd>Datei und Seite, zum Prüfen am Original</dd></dl>
+      <p class="kennz">Schema, kein echtes Beispiel.</p></div>`;
+  const hero = `<section class="hero"><div class="wrap"><div>
+    <p class="eyebrow">${esc(h.eyebrow)}</p>
+    <h1>${esc(h.h1)}</h1>
+    <p class="lead">${escInline(h.lead)}</p>
+    <p><a class="btn haupt" data-zugang data-inhalt="hero" href="${kontakt}">${esc(h.cta)}</a></p>
+    <p class="hinweis">${esc(h.hinweis)}</p>
+  </div><div class="hero-bild">${v === 'b' ? schema : netz()}</div></div></section>`;
+
+  const problem = `<section class="sek alt" aria-labelledby="problem-h"><div class="wrap">
+  <h2 id="problem-h">${esc(p.h2)}</h2>
+  <p>${esc(p.text)}</p>
+</div></section>`;
+
+  const nutzen = `<section class="sek" aria-labelledby="nutzen-h"><div class="wrap">
+  <h2 id="nutzen-h">${esc(n.h2)}</h2>
+  <div class="karten3 vier">${n.items.map((x) => `<div class="k3"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('')}</div>
+</div></section>`;
+
+  const verweis = (x) => (x.verweis && x.verweis.href && x.verweis.vor !== undefined
+    ? `<p class="quelle">${esc(x.verweis.vor)}<a data-beispiel href="${esc(x.verweis.href)}">${esc(x.verweis.link)}</a>${esc(x.verweis.nach)}</p>` : '');
+  const module = `<section class="sek alt" aria-labelledby="module-h"><div class="wrap">
+  <h2 id="module-h">${esc(m.h2)}</h2>
+  <p class="lead">${esc(m.intro)}</p>
+  ${m.items.map((x) => (v === 'b'
+    ? `<details class="auf"><summary>${esc(x.titel)}</summary><p>${escInline(x.text)}</p>${verweis(x)}</details>`
+    : `<div class="k3" style="margin:12px 0"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p>${verweis(x)}</div>`)).join('\n  ')}
+</div></section>`;
+
+  const ablauf = `<section class="sek" aria-labelledby="ablauf-h"><div class="wrap">
+  <h2 id="ablauf-h">${esc(ab.h2)}</h2>
+  <div class="karten3 schritte">${ab.items.map((x) => `<div class="k3 schritt"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('')}</div>
+</div></section>`;
+
+  const lokal = `<section class="sek alt" aria-labelledby="lokal-h"><div class="wrap">
+  <h2 id="lokal-h">${esc(lo.h2)}</h2>
+  <p>${esc(lo.text)}</p>
+</div></section>`;
+
+  const zielgruppen = `<section class="sek" aria-labelledby="zg-h"><div class="wrap">
+  <h2 id="zg-h">${esc(zg.h2)}</h2>
+  <div class="karten3">${zg.items.map((x) => `<div class="k3"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p>${x.verweis ? `<p><a href="${esc(x.verweis.href)}">${esc(x.verweis.link)} →</a></p>` : ''}</div>`).join('')}</div>
+</div></section>`;
+
+  const abgrenzung = `<section class="sek alt" aria-labelledby="ng-h"><div class="wrap">
+  <h2 id="ng-h">${esc(ng.h2)}</h2>
+  <p>${esc(ng.vor)}<a href="${esc(ng.href)}">${esc(ng.link)}</a>${esc(ng.nach)}</p>
+  ${platzhalter(t.preis.text)}
+</div></section>`;
+
+  const abschluss = `<section class="abschluss" aria-labelledby="abschluss-h"><div class="wrap">
+  <h2 id="abschluss-h">${esc(a.h2)}</h2>
+  <p>${esc(a.text)}</p>
+  <p><a class="btn haupt" data-zugang data-inhalt="abschluss" href="${kontakt}">${esc(a.cta)}</a></p>
+  <p class="klein">${esc(a.klein)}</p>
+</div></section>`;
+
+  const sticky = v === 'b' ? `<div class="sticky"><a class="btn haupt" data-zugang data-inhalt="fest" href="${kontakt}">${esc(h.cta)}</a></div>` : '';
+  return `${kopfHead(t, alle, v === 'b' ? CSS_B : CSS_A, entwurf)}
+<body>
+${entwurf ? `<div style="background:#E3A72F;text-align:center;padding:8px;font-weight:600">${esc(t.entwurfHinweis)}</div>` : ''}
+${kopfBody(t, alle)}
+<main>
+${hero}
+${problem}
+${nutzen}
+${module}
+${ablauf}
+${lokal}
+${zielgruppen}
+${abgrenzung}
+${faqAbschnitt(q, v)}
+${abschluss}
 </main>
 ${fussBody()}
 ${sticky}

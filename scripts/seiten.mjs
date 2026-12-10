@@ -9,7 +9,7 @@ import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { trainerNeu, teamsNeu } from './seiten-entwurf.mjs';
+import { trainerNeu, teamsNeu, beratungNeu } from './seiten-entwurf.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const seitenDir = path.join(root, 'content', 'seiten');
@@ -358,6 +358,7 @@ async function beispielZahlen(slug) {
 async function main() {
   if (!(await exists(seitenDir))) return;
   const varianten = JSON.parse(await readFile(path.join(root, 'src', 'entwurf', 'variante.json'), 'utf8'));
+  const spaeterPruefen = [];
   for (const name of await readdir(seitenDir)) {
     const dir = path.join(seitenDir, name);
     const metaDatei = path.join(dir, 'seite.json');
@@ -378,18 +379,22 @@ async function main() {
       const out = path.join(distDir, ...t.pfad.split('/').filter(Boolean));
       await mkdir(out, { recursive: true });
       // ENTWURF (Auftrag t_30d0c428): deutsche Fassung in neuer Gestaltung (scripts/seiten-entwurf.mjs), andere Sprachen unverändert.
-      const neu = t.lang === 'de' && meta.entwurf ? (meta.entwurf === 'teams' ? teamsNeu : trainerNeu) : null;
+      const neu = t.lang === 'de' && meta.entwurf ? ({ teams: teamsNeu, beratung: beratungNeu }[meta.entwurf] ?? trainerNeu) : null;
       const html = neu ? neu(t, alle, !!meta.draft, werte, varianten[meta.entwurf] ?? 'a') : seite(t, alle, !!meta.draft, werte);
       await writeFile(path.join(out, 'index.html'), html, 'utf8');
       await vorschaubild(t, path.join(out, 'og.png'));
       console.log(`Seite: ${t.pfad}${meta.draft ? ' [ENTWURF]' : ''}`);
     }
     // Kein toter Link: Zeigt die Seite auf die Beratung, muss sie im Bau stehen (Reihenfolge im Bau: vorrendern, buchseiten, seiten).
+    // V2: geprüft wird erst nach allen Seiten, weil die Beratungs-Seite (l…) nach den Seiten Trainer und Teams (f…) gebaut wird.
     for (const t of alle) {
       const ziel = t.beratung?.href;
-      if (ziel && !(await exists(path.join(distDir, ...String(ziel).split('/').filter(Boolean), 'index.html')))) {
-        throw new Error(`${name}/${t.lang}.json: beratung.href "${ziel}" fehlt in dist/ — toter Link. Beratungs-Seite zuerst bauen oder href auf null setzen.`);
-      }
+      if (ziel) spaeterPruefen.push({ ziel, name, lang: t.lang });
+    }
+  }
+  for (const { ziel, name, lang } of spaeterPruefen) {
+    if (!(await exists(path.join(distDir, ...String(ziel).split('/').filter(Boolean), 'index.html')))) {
+      throw new Error(`${name}/${lang}.json: beratung.href "${ziel}" fehlt in dist/ — toter Link. Beratungs-Seite zuerst bauen oder href auf null setzen.`);
     }
   }
 }

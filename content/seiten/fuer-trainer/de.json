@@ -239,8 +239,8 @@
     "pilot": "Wir suchen Pilotpartner: ein Thema, eine Gruppe, ein überschaubarer Zeitraum."
   },
   "beratung": {
-    "href": null,
-    "hinweis": "Vorbereitet, aber aus. Solange href null ist, erscheint nichts davon. Erst setzen, wenn die Beratungs-Seite im ausgelieferten HTML erreichbar ist (Arbeitsannahme: /lokale-ki-wissensdatenbank/). Der Bau bricht ab, wenn href gesetzt ist und die Seite in dist/ fehlt.",
+    "href": "/lokale-ki-wissensdatenbank/",
+    "hinweis": "Vorbereitet in PR #62, im Entwurf V2 eingeschaltet. Der Bau bricht ab, wenn href gesetzt ist und die Seite in dist/ fehlt.",
     "box": {
       "h3": "Dein Wissen liegt noch in Ordnern?",
       "text": "Bei viel Material, Scans oder Daten, die dein Haus nicht verlassen sollen, helfen wir dir beim Anfangen.",

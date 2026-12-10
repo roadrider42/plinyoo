@@ -11,6 +11,7 @@ import { useTranslation } from 'react-i18next';
 import dalrymple from '../../../content/buecher/dalrymple-anarchie.json';
 import marshall from '../../../content/buecher/marshall-die-macht-der-geografie.json';
 import lissabon from '../../../content/buecher/lissabon-1941.json';
+import ismail from '../../../content/buecher/ismail-exponential-organizations.json';
 import { ereignis } from '@/lib/messung';
 import { anordnung, FELD, wolke, type Kante } from '@/lib/universum';
 
@@ -91,7 +92,8 @@ function buchThema(daten: unknown, label: string): Thema {
   };
 }
 
-export default function Wissensuniversum() {
+// ENTWURF (t_30d0c428, V2): Startseite zeigt das Wissensuniversum früh und kompakt. Alle Angaben optional, ohne sie bleibt alles wie bisher.
+export default function Wissensuniversum({ titel, lead, startThema, kompakt = false, className }: { titel?: string; lead?: string; startThema?: string; kompakt?: boolean; className?: string } = {}) {
   const { t, i18n } = useTranslation();
   const hasOwnText = Boolean(i18n.getResource(i18n.resolvedLanguage || i18n.language, 'translation', 'journey'));
   const raw = t('journey.cards', { returnObjects: true }) as unknown;
@@ -128,21 +130,22 @@ export default function Wissensuniversum() {
           buchThema(dalrymple, String(t('journey.topicEic'))),
           buchThema(marshall, String(t('journey.topicBorders'))),
           ...(lissabonZeigen ? [buchThema(lissabon, String(t('journey.topicLisbon')))] : []),
+          ...(startThema === 'ismail-exponential-organizations' ? [buchThema(ismail, 'Exponentielle Organisationen')] : []),
         ]
       : [hitze];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hitzeKarten.length, sprache]);
+  }, [hitzeKarten.length, sprache, startThema]);
 
-  const [aktiv, setAktiv] = useState(0);
+  const [aktiv, setAktiv] = useState(() => Math.max(0, themen.findIndex((x) => x.id === startThema)));
 
   if (!hasOwnText || hitzeKarten.length === 0) return null;
 
   return (
-    <section className="mx-auto w-full max-w-5xl px-5 py-16 sm:px-8" aria-label={String(t('journey.aria'))}>
+    <section className={className ?? 'mx-auto w-full max-w-5xl px-5 py-16 sm:px-8'} aria-label={String(t('journey.aria'))}>
       <h2 className="text-center font-sans text-2xl font-semibold tracking-tight text-main-text sm:text-3xl">
-        {t('journey.title')}
+        {titel ?? t('journey.title')}
       </h2>
-      <p className="mx-auto mt-3 max-w-2xl text-center text-text-muted">{t('journey.subtitle')}</p>
+      <p className="mx-auto mt-3 max-w-2xl text-center text-text-muted">{lead ?? t('journey.subtitle')}</p>
       {note && <p className="mx-auto mt-1 max-w-2xl text-center text-sm text-text-muted">{note}</p>}
 
       {themen.length > 1 && (
@@ -170,7 +173,7 @@ export default function Wissensuniversum() {
         {/* Beide Themen bleiben eingehängt, damit der Fortschritt beim Wechseln erhalten bleibt */}
         {themen.map((th, i) => (
           <div key={th.id} hidden={i !== aktiv}>
-            <Universum thema={th} sichtbar={i === aktiv} />
+            <Universum thema={th} sichtbar={i === aktiv} kompakt={kompakt} />
           </div>
         ))}
       </div>
@@ -178,8 +181,9 @@ export default function Wissensuniversum() {
   );
 }
 
-function Universum({ thema, sichtbar }: { thema: Thema; sichtbar: boolean }) {
+function Universum({ thema, sichtbar, kompakt = false }: { thema: Thema; sichtbar: boolean; kompakt?: boolean }) {
   const { t } = useTranslation();
+  const [listeOffen, setListeOffen] = useState(false);
   const scroller = useRef<HTMLDivElement>(null);
   const zentriert = useRef(false);
   // Auf dem Handy ist das Feld breiter als der Bildschirm: einmal auf die Mitte scrollen, sobald es sichtbar ist
@@ -212,6 +216,7 @@ function Universum({ thema, sichtbar }: { thema: Thema; sichtbar: boolean }) {
   const [offen, setOffen] = useState<number[]>([0]);
 
   const cur = weg.length ? weg[weg.length - 1] : -1;
+  const zeigeListe = !kompakt || listeOffen || weg.length > 0;
   const gekonnt = (i: number, a: Record<string, Antwort> = antworten) =>
     karten[i].fragen.every((_, j) => a[`${i}-${j}`]?.ok);
   const anzahlGekonnt = karten.filter((_, i) => gekonnt(i)).length;
@@ -353,6 +358,19 @@ function Universum({ thema, sichtbar }: { thema: Thema; sichtbar: boolean }) {
         </p>
       </div>
 
+      {/* ENTWURF (t_30d0c428, V2): auf der Startseite bleibt die Kartenliste zu, bis jemand einen Stern antippt oder sie öffnet */}
+      {!zeigeListe && (
+        <p className="mt-6 text-center">
+          <button
+            type="button"
+            onClick={() => setListeOffen(true)}
+            className="inline-flex min-h-[48px] items-center rounded-lg border border-primary px-6 text-[0.95rem] font-semibold text-primary hover:bg-surface-2"
+          >
+            {t('journey.cardsTitle')} ↓
+          </button>
+        </p>
+      )}
+      {zeigeListe && (<>
       <h3 className="mt-12 font-sans text-xl font-semibold text-main-text sm:text-2xl">{t('journey.cardsTitle')}</h3>
       <p className="mt-2 max-w-2xl text-text-muted">{t('journey.cardsLead')}</p>
       <p className="mt-4 font-semibold text-primary" aria-live="polite">
@@ -487,6 +505,7 @@ function Universum({ thema, sichtbar }: { thema: Thema; sichtbar: boolean }) {
           );
         })}
       </div>
+      </>)}
 
       {thema.buchUrl && (
         <p className="mt-6 text-text-muted">

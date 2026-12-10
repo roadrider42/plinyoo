@@ -7,8 +7,9 @@ import { SprachLink } from '@/components/SprachLink';
 import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
+import Wissensuniversum from '@/components/ui/Wissensuniversum';
 import { BeispielKarte, EntwurfKopf, Platzhalter, Wissensnetz } from '@/entwurf/bausteine';
-import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
+import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
@@ -45,6 +46,17 @@ export default function StartB() {
         </div>
       </section>
 
+      {/* V2 (Heiko 10.12.2026): Der Wissensgraph gehört auf die erste Seite. Direkt unter dem Einstieg, spielbar, Kartenliste erst auf Wunsch. */}
+      <div id="wissensgraph" className="scroll-mt-4 border-b border-border bg-white">
+        <Wissensuniversum
+          titel={UNIVERSUM.h2}
+          lead={UNIVERSUM.lead}
+          startThema={UNIVERSUM.thema}
+          kompakt
+          className="mx-auto w-full max-w-5xl px-5 py-12 sm:px-8 sm:py-16"
+        />
+      </div>
+
       {/* 2 Drei Merkmale als Streifen */}
       <section className="border-b border-border bg-main-background">
         <ol className="mx-auto grid w-full max-w-5xl gap-0 px-5 sm:px-8 md:grid-cols-3">
@@ -68,6 +80,53 @@ export default function StartB() {
       </section>
 
       <Views />
+
+      {/* V2: Anwendungsbeispiele, Schwerpunkt Gastronomie (SpoonUp) */}
+      <section className="bg-main-background" aria-labelledby="anwendungen-h">
+        <div className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
+          <h2 id="anwendungen-h" className="font-sans text-2xl font-bold text-primary sm:text-3xl">{ANWENDUNGEN.h2}</h2>
+          <p className="mt-2 max-w-2xl text-text-muted">{ANWENDUNGEN.intro}</p>
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            <a
+              href={ANWENDUNGEN.schwerpunkt.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col rounded-2xl border-2 border-highlight bg-white p-6 shadow-ci-hairline hover:shadow-ci md:col-span-2 md:flex-row md:items-center md:gap-8 md:p-8"
+            >
+              <span aria-hidden="true" className="mb-4 flex h-14 w-14 flex-none items-center justify-center rounded-full bg-amber-100 text-3xl md:mb-0">🥄</span>
+              <span className="flex-1">
+                <span className="block text-xs font-semibold uppercase tracking-wide text-soft-teal">{ANWENDUNGEN.schwerpunkt.eyebrow}</span>
+                <span className="mt-1 block font-sans text-xl font-semibold text-primary sm:text-2xl">{ANWENDUNGEN.schwerpunkt.titel}</span>
+                <span className="block text-sm text-text-muted">{ANWENDUNGEN.schwerpunkt.untertitel}</span>
+                <span className="mt-3 block leading-relaxed">{ANWENDUNGEN.schwerpunkt.text}</span>
+              </span>
+              <span className="mt-5 flex min-h-[48px] items-center justify-center rounded-xl bg-highlight px-6 text-[0.95rem] font-semibold text-primary md:mt-0 md:flex-none">
+                {ANWENDUNGEN.schwerpunkt.link} &rarr;
+              </span>
+            </a>
+            {ANWENDUNGEN.weitere.map((w) => (
+              <div key={w.titel} className="flex flex-col rounded-2xl border border-border bg-white p-6">
+                <h3 className="font-sans text-lg font-semibold text-primary">{w.titel}</h3>
+                <p className="text-sm text-text-muted">{w.untertitel}</p>
+                <p className="mt-3 flex-grow leading-relaxed">{w.text}</p>
+                <SprachLink to={w.href} className="mt-4 flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-4 text-[0.95rem] font-semibold text-white hover:bg-primary/90">
+                  {w.link}
+                </SprachLink>
+              </div>
+            ))}
+            <div className="flex flex-col rounded-2xl border border-dashed border-border-strong bg-white p-6 md:col-span-2 md:flex-row md:items-center md:justify-between md:gap-6">
+              <div>
+                <h3 className="font-sans text-lg font-semibold text-primary">{ANWENDUNGEN.eigener.titel}</h3>
+                <p className="text-sm text-text-muted">{ANWENDUNGEN.eigener.untertitel}</p>
+                <p className="mt-2 leading-relaxed">{ANWENDUNGEN.eigener.text}</p>
+              </div>
+              <SprachLink to={ANWENDUNGEN.eigener.href} className="mt-4 flex min-h-[48px] items-center justify-center rounded-lg border-2 border-primary px-6 text-[0.95rem] font-semibold text-primary hover:bg-surface-2 md:mt-0 md:flex-none">
+                {ANWENDUNGEN.eigener.link}
+              </SprachLink>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 4 Rollen als Auswahlzeilen */}
       <section className="bg-mist-green">
@@ -98,6 +157,32 @@ export default function StartB() {
           </div>
           <ZugangHinweis className="mt-3 hidden md:block" />
         </div>
+      </section>
+
+      {/* V2: Feature-Tabelle, ehrlich mit „noch nicht“ */}
+      <section className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20" aria-labelledby="features-h">
+        <h2 id="features-h" className="font-sans text-2xl font-bold text-primary sm:text-3xl">{FEATURES.h2}</h2>
+        <p className="mt-2 max-w-2xl text-text-muted">{FEATURES.intro}</p>
+        <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-white">
+          <table className="w-full border-collapse text-left">
+            <thead className="bg-surface-2 text-sm text-text-muted">
+              <tr><th scope="col" className="px-4 py-3 font-semibold sm:px-5">Funktion</th><th scope="col" className="w-32 px-4 py-3 font-semibold sm:px-5">Stand</th></tr>
+            </thead>
+            <tbody className="divide-y divide-border">
+              {FEATURES.zeilen.map((z) => (
+                <tr key={z.f}>
+                  <td className="px-4 py-3 sm:px-5">{z.f}</td>
+                  <td className="px-4 py-3 sm:px-5">
+                    <span className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-semibold ${z.s === 'heute' ? 'bg-mist-green text-primary' : 'bg-amber-100 text-primary'}`}>
+                      <span aria-hidden="true" className="mr-1.5">{z.s === 'heute' ? '✓' : '–'}</span>{z.s}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="mt-4"><Platzhalter>{FEATURES.platzhalter}</Platzhalter></div>
       </section>
 
       {/* 5 Bücher als Chips */}

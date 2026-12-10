@@ -9,7 +9,69 @@ export const NAV = [
   { label: 'Bücher', href: '/buch/' },
   { label: 'Für Trainer', href: '/fuer-trainer/' },
   { label: 'Für Teams', href: '/fuer-teams/' },
+  { label: 'Beratung', href: '/lokale-ki-wissensdatenbank/' },      // [Entwurf V2] Beratungs-Seite aus Vault 17, Adresse Arbeitsannahme
 ] as const;
+
+// V2 (Rückmeldung Heiko 10.12.2026): Wissensgraph früh auf der Startseite. Der Satz unter der Überschrift steht heute schon live (journey.subtitle).
+export const UNIVERSUM = {
+  h2: 'Der Wissensgraph: dein Weg durch die Karten',                // [Entwurf]
+  lead: 'Jeder Stern ist eine Karte, jede Linie ein Verweis. Such dir einen Stern und geh von dort, wohin es dich zieht: So erschließt du dir deinen eigenen Teil des Wissensuniversums.', // [vorhanden, Buchseite Exponentielle Organisationen]
+  thema: 'ismail-exponential-organizations',
+} as const;
+
+// V2: Anwendungsbeispiele wieder aufgenommen (standen auf der bisherigen Startseite und fehlten im Entwurf V1).
+export const ANWENDUNGEN = {
+  h2: 'Anwendungsbeispiele',                                        // [vorhanden] examples.title
+  intro: 'Drei Situationen, in denen Wissen auf Karten liegt, die aufeinander verweisen.', // [Entwurf]
+  schwerpunkt: {
+    eyebrow: 'Schwerpunkt Gastronomie',                             // [Entwurf] Heiko: Thema Gastronomie intensivieren
+    titel: 'SpoonUp für die Gastronomie',                           // [vorhanden] examples.spoonup.title
+    untertitel: 'Für Gastronomie-Teams',                            // [vorhanden] examples.spoonup.subtitle
+    text: 'Rezepte, Weine und Abläufe im Service liegen als Karten vor, die aufeinander verweisen. Dein Team baut sein Wissen selbst auf: vor der Schicht, während der Arbeit und danach.', // [Entwurf] nach spoonup.me (live) „vor der Schicht, während der Arbeit und nach der Arbeit“; vorhandener Satz „Praxisnahes Training für Service-Teams.“ entfällt, weil „Training“ plinyoo in die Kursecke stellt
+    link: 'Zu SpoonUp',                                             // [Entwurf] vorher „Mehr erfahren“
+    href: 'https://spoonup.me',                                     // [vorhanden] Examples.tsx
+  },
+  weitere: [
+    {
+      titel: 'Trainer:innen',
+      untertitel: 'Aus Unterlagen werden Karten',
+      text: 'Notizen, Folien und Skripte werden zu Karten mit Quelle und Fragen. Sie bleiben nach dem Seminar nutzbar.', // [Entwurf] nach /fuer-trainer/ (PR #62)
+      link: 'Mehr für Trainer',
+      href: '/fuer-trainer/',
+    },
+    {
+      titel: 'Betriebe mit viel Material',
+      untertitel: 'Wissen aus Ordnern und PDFs',
+      text: 'Wir holen Aussagen aus PDFs, Scans und Gesprächsmitschnitten in belegte Bausteine. Auf Wunsch bleibt alles auf deinem Rechner.', // [Entwurf] nach Vault 17
+      link: 'Zur Beratung',
+      href: '/lokale-ki-wissensdatenbank/',
+    },
+  ],
+  eigener: {
+    titel: 'Dein Use Case',                                         // [vorhanden] examples.your-use-case.title
+    untertitel: 'Deine spezifischen Anforderungen',                 // [vorhanden]
+    text: 'Du hast einen Einsatz im Kopf, der hier nicht steht? Schreib uns, worum es geht.', // [Entwurf] statt „Wir entwickeln individuelle Lösungen für deine Herausforderungen.“ (klingt nach Auftragsentwicklung, nicht belegt)
+    link: 'Kontakt aufnehmen',                                      // [vorhanden]
+    href: '/kontakt/',
+  },
+} as const;
+
+// V2: Feature-Tabelle (Vorschlag von Heiko: auch zeigen, was heute noch nicht geht, zum Beispiel Mehrsprachigkeit).
+// Jede Zeile nennt ihre Quelle. Der Stand je Zeile ist ein Entwurf und muss von Heiko bestätigt werden.
+export const FEATURES = {
+  h2: 'Was plinyoo heute kann und was noch nicht',                  // [Entwurf]
+  intro: 'Eine ehrliche Übersicht. Was fehlt, steht dabei.',        // [Entwurf]
+  zeilen: [
+    { f: 'Karten mit Quelle und Fragen', s: 'heute', q: 'Buchseiten und Lernkarten auf dieser Seite' },
+    { f: 'Wiederholen: Was sitzt, kommt später. Was wackelt, früher.', s: 'heute', q: 'FAQ der bisherigen Startseite' },
+    { f: 'Eigene Karten schreiben und verlinken', s: 'heute', q: 'FAQ der bisherigen Startseite, Bereich „Erstellen“' },
+    { f: 'Karten aus Obsidian, Dateien und Wikipedia übernehmen', s: 'heute', q: 'FAQ der bisherigen Startseite' },
+    { f: 'Oberfläche auf Deutsch und Englisch', s: 'heute', q: 'FAQ der bisherigen Startseite' },
+    { f: 'Lernsprache wählen, Karten nur dort, wo es sie gibt', s: 'heute', q: 'FAQ der bisherigen Startseite (zehn Sprachen zur Wahl)' },
+    { f: 'Oberfläche in weiteren Sprachen', s: 'noch nicht', q: 'Rückmeldung Heiko 10.12.2026 (Mehrsprachigkeit im Moment noch nicht). Die Webseite gibt es in sieben Sprachen, die App-Oberfläche nach der FAQ in zwei' },
+  ],
+  platzhalter: 'PLATZHALTER: Stand je Zeile von Heiko bestätigen. Weitere Zeilen und „geplant“ nur mit Heikos Angabe. Offen: ob die App-Ansichten „Wege und Lücken“ schon in der App laufen.',
+} as const;
 
 export const ANMELDEN = { label: 'Anmelden', hinweis: 'PLATZHALTER: Ziel klären (heute 404, Frage 8)' } as const;
 
