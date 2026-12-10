@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { SprachLink } from '@/components/SprachLink';
 import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
+import Views from '@/components/ui/Views';
 import { EntwurfKopf, Platzhalter } from '@/entwurf/bausteine';
 import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
 
@@ -83,6 +84,7 @@ export default function StartA() {
       </section>
 
       {/* 4 Zum Durchspielen */}
+      <Views />
       <section className="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-20">
         <h2 className="font-sans text-2xl font-bold text-primary sm:text-3xl">Probier es an einem Buch aus</h2>
         <p className="mt-3 max-w-2xl text-text-muted">Aus Sachbüchern entstehen Themen mit Karten, Quelle und Fragen. Du spielst sie ohne Anmeldung durch.</p>

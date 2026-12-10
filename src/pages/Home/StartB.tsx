@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { SprachLink } from '@/components/SprachLink';
 import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
+import Views from '@/components/ui/Views';
 import { BeispielKarte, EntwurfKopf, Platzhalter, Wissensnetz } from '@/entwurf/bausteine';
 import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
 
@@ -65,6 +66,8 @@ export default function StartB() {
         </div>
         <BeispielKarte />
       </section>
+
+      <Views />
 
       {/* 4 Rollen als Auswahlzeilen */}
       <section className="bg-mist-green">
