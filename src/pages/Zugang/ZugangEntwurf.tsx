@@ -2,7 +2,7 @@
 // Die Logik (Felder, Versand, Messpunkt) bleibt in ZugangPage.tsx unverändert. Hier steht nur die Darstellung.
 // Beibehalten, weil Prüfungen darauf zugreifen: input[name=name], input[name=email], ein Formular mit genau einer
 // Absendeschaltfläche, KontaktFehlerHinweis direkt darüber, die Erfolgsansicht mit forms.success.title.
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { SprachLink } from '@/components/SprachLink';
 import KontaktFehlerHinweis from '@/components/ui/KontaktFehlerHinweis';
 import { EntwurfKopf, PersonBlock } from '@/entwurf/bausteine';
@@ -107,7 +107,12 @@ export function ZugangA({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: 
 
 /** B: zwei Spalten ab 1024 px. Links ein dunkles Feld, das je nach Rolle sagt, wofür der Zugang gedacht ist. Rechts das Formular mit Auswahlfeld. */
 export function ZugangB({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: ZugangProps) {
-  const rolle = (['learner', 'curator', 'wegbereiter'] as string[]).includes(form.role) ? ROLLEN[form.role as RolleKey] : null;
+  // Das vorgerenderte HTML kennt keine Rolle aus der Adresse (?rolle=…). Damit der Text beim Übernehmen gleich bleibt
+  // (React #425, Prüfung hydration-609 Y1-Y3), stehen alle drei Rollentexte immer im Dokument. Nur das Attribut hidden
+  // wechselt, und erst nach dem Übernehmen (bereit).
+  const [bereit, setBereit] = useState(false);
+  useEffect(() => setBereit(true), []);
+  const gewaehlt: RolleKey | null = bereit && (['learner', 'curator', 'wegbereiter'] as string[]).includes(form.role) ? (form.role as RolleKey) : null;
   return (
     <div className="bg-white text-main-text">
       <EntwurfKopf dunkel />
@@ -117,15 +122,14 @@ export function ZugangB({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: 
             <h1 className="font-sans text-3xl font-bold leading-tight sm:text-4xl">{ZUGANG.h1}</h1>
             <p className="mt-3 leading-relaxed text-white/85">{ZUGANG.lead}</p>
             <div aria-live="polite" className="mt-6 rounded-xl border border-white/15 bg-white/5 p-4 leading-relaxed">
-              {rolle ? (
-                <>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-soft-teal">{rolle.rolle}</p>
-                  <p className="mt-1 font-semibold">{rolle.kaufmotiv}</p>
-                  <a href={rolle.mehrHref} className="mt-2 inline-flex min-h-[44px] items-center text-sm font-semibold text-highlight underline-offset-4 hover:underline">{rolle.mehr} &rarr;</a>
-                </>
-              ) : (
-                <p className="text-white/80">Wähle rechts deine Rolle. Hier steht dann, wofür der Zugang gedacht ist.</p>
-              )}
+              {(Object.keys(ROLLEN) as RolleKey[]).map((k) => (
+                <div key={k} hidden={gewaehlt !== k}>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-soft-teal">{ROLLEN[k].rolle}</p>
+                  <p className="mt-1 font-semibold">{ROLLEN[k].kaufmotiv}</p>
+                  <a href={ROLLEN[k].mehrHref} className="mt-2 inline-flex min-h-[44px] items-center text-sm font-semibold text-highlight underline-offset-4 hover:underline">{ROLLEN[k].mehr} &rarr;</a>
+                </div>
+              ))}
+              <p className="text-white/80" hidden={gewaehlt !== null}>Wähle rechts deine Rolle. Hier steht dann, wofür der Zugang gedacht ist.</p>
             </div>
             <div className="mt-8 hidden lg:block"><Danach dunkel /></div>
           </div>
