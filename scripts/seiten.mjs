@@ -129,12 +129,33 @@ ul.punkte li{margin:6px 0}
 .betont{font-weight:600;color:var(--graphite)}
 .faq h3{margin:26px 0 6px;font-size:18px;color:var(--graphite)}
 .faq p{margin:0;color:var(--ink)}
+.lk{border-top:1px solid var(--line)}
+.lk h3{margin:30px 0 8px;font-size:20px;color:var(--graphite)}
+.lk .quelle,.lk .kennz{font-size:14px;color:var(--muted);margin:6px 0 0}
+.lk .kennz{font-weight:600}
+.vn{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0;align-items:start}
+@media(min-width:720px){.vn{grid-template-columns:1fr 1fr}}
+.vnk{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.vnk.nach{background:var(--mist);border-color:var(--teal)}
+.vnk .vn-t{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--teal-d)}
+.vnk p{margin:0 0 8px;font-size:15.5px}
+.vnk .vn-h{font-size:17px;font-weight:700;color:var(--graphite)}
+.vnk dl{margin:10px 0 0;font-size:15px}
+.vnk dt{font-weight:600;color:var(--graphite);margin-top:6px}
+.vnk dd{margin:0;color:var(--muted)}
+.lk-ablauf{padding-left:22px;max-width:68ch}
+.lk-ablauf li{margin:10px 0}
+.lk-ablauf strong{display:block}
+.box-beratung{margin-top:30px;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;background:var(--surface2);max-width:68ch}
+.box-beratung h3{margin:0 0 6px;font-size:18px}
+.box-beratung p{margin:0 0 8px}
 .abschluss{background:var(--graphite);color:#fff;padding:52px 0}
 .abschluss h2{margin:0 0 12px;font-size:clamp(22px,4vw,28px);color:#fff}
 .abschluss p{margin:0 0 18px;color:#D3DEE6;max-width:68ch}
 .abschluss .btn.haupt{background:#fff;color:var(--graphite);border-color:#fff}
 .abschluss .btn.haupt:hover{background:#E6F0EF}
 .abschluss .klein{font-size:15px}
+.abschluss a:not(.btn){color:#fff}
 footer{padding:22px 0 30px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 14px}
 footer a{color:var(--muted)}
@@ -164,6 +185,33 @@ function seite(t, alle, entwurf, beispielWerte) {
     publisher: { '@type': 'Organization', name: 'plinyoo', url: SITE },
   };
   const h = t.hero, p = t.problem, s = t.schritte, w = t.weg, f = t.fuerwen, e = t.experte, v = t.vertrauen, b = t.beispiel, q = t.faq, a = t.abschluss;
+  // Nur deutsch (Entscheidung E7): Story-Abschnitt. Beratung: erst sichtbar, wenn href gesetzt ist (siehe beratung.hinweis).
+  const lk = t.lernkarten ?? null;
+  const br = t.beratung?.href ? t.beratung : null;
+  const brLink = (text) => `<a data-beratung href="${esc(br.href)}">${esc(text)}</a>`;
+  const lkSektion = !lk ? '' : `<section class="sek lk" id="${esc(lk.id)}" aria-labelledby="lk-h"><div class="wrap">
+  <h2 id="lk-h">${esc(lk.h2)}</h2>
+  <p class="lead">${escInline(lk.intro)}</p>
+  ${lk.bloecke.map((x) => `<h3>${esc(x.h3)}</h3>
+  <p>${escInline(x.text)}</p>${x.quelle ? `
+  <p class="quelle">${esc(x.quelle.vor)}<a href="${esc(x.quelle.href)}" rel="noopener">${esc(x.quelle.link)}</a>${esc(x.quelle.nach)}</p>` : ''}`).join('\n  ')}
+  <h3>${esc(lk.beispiel.h3)}</h3>
+  <p class="kennz">${esc(lk.beispiel.kennzeichnung)}</p>
+  <p>${esc(lk.beispiel.text)}</p>
+  <div class="vn">
+    <div class="vnk"><p class="vn-t">${esc(lk.beispiel.vorher.label)}</p><p>${esc(lk.beispiel.vorher.text)}</p></div>
+    <div class="vnk nach"><p class="vn-t">${esc(lk.beispiel.nachher.label)}</p><p class="vn-h">${esc(lk.beispiel.nachher.titel)}</p><p>${esc(lk.beispiel.nachher.text)}</p>
+      <dl>${lk.beispiel.nachher.zeilen.map((z) => `<dt>${esc(z.k)}</dt><dd>${esc(z.v)}</dd>`).join('')}</dl></div>
+  </div>
+  <h3>${esc(lk.ablauf.h3)}</h3>
+  <ol class="lk-ablauf">${lk.ablauf.items.map((x) => `<li><strong>${esc(x.titel)}</strong>${esc(x.text)}</li>`).join('')}</ol>
+  <p>${esc(lk.ansehen.vor)}<a data-beispiel href="${esc(lk.ansehen.href)}">${esc(lk.ansehen.link)}</a>${esc(lk.ansehen.nach)}</p>${br ? `
+  <div class="box-beratung"><h3>${esc(br.box.h3)}</h3><p>${esc(br.box.text)}</p><p>${brLink(br.box.link)}</p></div>` : ''}
+</div></section>
+`;
+  const faqItem = (x) => `<h3>${esc(x.f)}</h3>\n  <p>${escInline(x.a)}</p>`;
+  const faqHtml = q.items.map((x, i) => faqItem(x) + (br && i === br.faq.nach
+    ? `\n  <h3>${esc(br.faq.f)}</h3>\n  <p>${esc(br.faq.vor)}${brLink(br.faq.link)}</p>` : '')).join('\n  ');
 
   return `<!doctype html>
 <html lang="${t.lang}">
@@ -221,10 +269,10 @@ ${entwurf ? `<div class="entwurf">${esc(t.entwurfHinweis)}</div>` : ''}
   <p>${escInline(p.schluss)}</p>
 </div></section>
 
-<section class="sek" id="so" aria-labelledby="so-h"><div class="wrap">
+${lkSektion}<section class="sek" id="so" aria-labelledby="so-h"><div class="wrap">
   <h2 id="so-h">${esc(s.h2)}</h2>
   <div class="karten3 schritte">
-    ${s.items.map((x) => `<div class="k3 schritt"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('\n    ')}
+    ${s.items.map((x) => `<div class="k3 schritt"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}${x.verweis && lk ? ` ${esc(x.verweis.vor)}<a href="#${esc(lk?.id ?? '')}">${esc(x.verweis.link)}</a>${esc(x.verweis.nach)}` : ''}</p></div>`).join('\n    ')}
   </div>
 </div></section>
 
@@ -250,7 +298,8 @@ ${entwurf ? `<div class="entwurf">${esc(t.entwurfHinweis)}</div>` : ''}
 
 <section class="sek" aria-labelledby="vertrauen-h"><div class="wrap">
   <h2 id="vertrauen-h">${esc(v.h2)}</h2>
-  ${v.absaetze.map((x) => `<p>${escInline(x)}</p>`).join('\n  ')}
+  ${v.absaetze.map((x) => `<p>${escInline(x)}</p>`).join('\n  ')}${br ? `
+  <p>${esc(br.vertrauen.vor)}${brLink(br.vertrauen.link)}${esc(br.vertrauen.nach)}</p>` : ''}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugangVertrauen}">${esc(v.cta)}</a></p>
 </div></section>
 
@@ -262,14 +311,15 @@ ${entwurf ? `<div class="entwurf">${esc(t.entwurfHinweis)}</div>` : ''}
 
 <section class="sek faq" aria-labelledby="faq-h"><div class="wrap">
   <h2 id="faq-h">${esc(q.h2)}</h2>
-  ${q.items.map((x) => `<h3>${esc(x.f)}</h3>\n  <p>${escInline(x.a)}</p>`).join('\n  ')}
+  ${faqHtml}
 </div></section>
 
 <section class="abschluss" aria-labelledby="abschluss-h"><div class="wrap">
   <h2 id="abschluss-h">${esc(a.h2)}</h2>
   ${a.absaetze.map((x) => `<p>${escInline(x)}</p>`).join('\n  ')}
   <p><a class="btn haupt" data-zugang href="${zugang}">${esc(a.cta)}</a></p>
-  <p class="klein">${esc(a.pilot)}</p>
+  <p class="klein">${esc(a.pilot)}</p>${br ? `
+  <p class="klein">${esc(br.abschluss.vor)}${brLink(br.abschluss.link)}${esc(br.abschluss.nach)}</p>` : ''}
 </div></section>
 </main>
 
@@ -287,8 +337,7 @@ ${entwurf ? `<div class="entwurf">${esc(t.entwurfHinweis)}</div>` : ''}
     a.href=u.pathname+'?'+p.toString()+u.hash;
     a.addEventListener('click',function(){if(window.plausible)window.plausible('Zugang geklickt',{props:{seite:${JSON.stringify(t.kampagne)},sprache:${JSON.stringify(t.lang)},stelle:a.getAttribute('data-inhalt')||'standard'}})});
   });
-  var b=document.querySelector('[data-beispiel]');
-  if(b)b.addEventListener('click',function(){if(window.plausible)window.plausible('Beispielthema geklickt',{props:{seite:${JSON.stringify(t.kampagne)}}})});
+  document.querySelectorAll('[data-beispiel]').forEach(function(b){b.addEventListener('click',function(){if(window.plausible)window.plausible('Beispielthema geklickt',{props:{seite:${JSON.stringify(t.kampagne)}}})})});
 })();
 </script>
 </body>
@@ -329,6 +378,13 @@ async function main() {
       await writeFile(path.join(out, 'index.html'), seite(t, alle, !!meta.draft, werte), 'utf8');
       await vorschaubild(t, path.join(out, 'og.png'));
       console.log(`Seite: ${t.pfad}${meta.draft ? ' [ENTWURF]' : ''}`);
+    }
+    // Kein toter Link: Zeigt die Seite auf die Beratung, muss sie im Bau stehen (Reihenfolge im Bau: vorrendern, buchseiten, seiten).
+    for (const t of alle) {
+      const ziel = t.beratung?.href;
+      if (ziel && !(await exists(path.join(distDir, ...String(ziel).split('/').filter(Boolean), 'index.html')))) {
+        throw new Error(`${name}/${t.lang}.json: beratung.href "${ziel}" fehlt in dist/ — toter Link. Beratungs-Seite zuerst bauen oder href auf null setzen.`);
+      }
     }
   }
 }
