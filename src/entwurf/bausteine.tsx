@@ -1,13 +1,22 @@
 // src/entwurf/bausteine.tsx — ENTWURF (Auftrag t_30d0c428): gemeinsame Bausteine der neuen Start- und Zugang-Seite.
+import { useEffect, useState } from 'react';
 import { SprachLink } from '@/components/SprachLink';
 import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
 import { ANMELDEN, BEISPIEL_KARTE, NAV, PERSON } from './inhalt';
 
 /**
  * Kopf der neuen Seiten: Logo, Hauptweg (Bücher, Für Trainer, Für Teams), „Zugang anfragen“.
- * Mobil: Zugang-Schaltfläche und ein Menü (details, ohne Skript). Mitmachen und Investieren stehen im Fuß (Frage 8).
+ * Mobil: Zugang-Schaltfläche und ein Menü. Das Menü ist eine Schaltfläche mit aria-expanded (wie im Kopf der übrigen Seiten,
+ * Prüfung menue-schliessen-615): 44 x 44, X-Symbol im offenen Zustand, Escape schließt. Mitmachen und Investieren stehen im Fuß (Frage 8).
  */
 export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
+  const [offen, setOffen] = useState(false);
+  useEffect(() => {
+    if (!offen) return undefined;
+    const zu = (e: KeyboardEvent) => { if (e.key === 'Escape') setOffen(false); };
+    document.addEventListener('keydown', zu);
+    return () => document.removeEventListener('keydown', zu);
+  }, [offen]);
   const text = dunkel ? 'text-white' : 'text-primary';
   const link = dunkel ? 'text-white/85 hover:text-white' : 'text-main-text hover:text-primary';
   return (
@@ -32,21 +41,27 @@ export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
           >
             Zugang anfragen
           </SprachLink>
-          <details className="lg:hidden [&_summary::-webkit-details-marker]:hidden">
-            <summary
+          <div className="lg:hidden">
+            <button
+              type="button"
               aria-label="Menü"
-              className={`flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg border text-xl ${dunkel ? 'border-white/30 text-white' : 'border-border text-primary'}`}
+              aria-expanded={offen}
+              aria-controls="entwurf-menue"
+              onClick={() => setOffen((o) => !o)}
+              className={`relative z-30 flex h-11 w-11 items-center justify-center rounded-lg border ${dunkel ? 'border-white/30 text-white' : 'border-border text-primary'}`}
             >
-              ☰
-            </summary>
-            <div className="absolute right-5 top-[60px] z-20 w-60 rounded-xl border border-border bg-white p-3 shadow-ci-lg sm:right-8">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d={offen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16'} />
+              </svg>
+            </button>
+            <div id="entwurf-menue" hidden={!offen} className="absolute right-5 top-[60px] z-20 w-60 rounded-xl border border-border bg-white p-3 shadow-ci-lg sm:right-8">
               {NAV.map((n) => (
                 <a key={n.href} href={n.href} className="block rounded-lg px-3 py-3 text-base font-medium text-primary hover:bg-surface-2">{n.label}</a>
               ))}
               <div className="px-3 py-2"><LanguageSwitcher /></div>
               <a href={ANMELDEN.href} target="_blank" rel="noopener noreferrer" className="block rounded-lg px-3 py-3 text-sm text-text-muted hover:bg-surface-2">{ANMELDEN.label}</a>
             </div>
-          </details>
+          </div>
         </div>
       </div>
     </header>
