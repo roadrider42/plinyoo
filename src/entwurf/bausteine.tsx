@@ -2,7 +2,7 @@
 import React from 'react';
 import { SprachLink } from '@/components/SprachLink';
 import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
-import { ANMELDEN, BEISPIEL_KARTE, NAV } from './inhalt';
+import { ANMELDEN, BEISPIEL_KARTE, NAV, PERSON } from './inhalt';
 
 /** Sichtbare Markierung für alles, was noch von Heiko kommt. */
 export function Platzhalter({ children, dunkel = false }: { children: React.ReactNode; dunkel?: boolean }) {
@@ -85,6 +85,50 @@ export function Wissensnetz({ className = '', dunkel = false }: { className?: st
         <circle key={i} cx={x} cy={y} r={i === 3 ? 10 : i % 3 === 0 ? 7 : 5} fill={i === 3 ? '#E3A72F' : dunkel ? '#6FB3B8' : '#4A6FA5'} />
       ))}
     </svg>
+  );
+}
+
+/**
+ * „Wer hinter plinyoo steht“ (V5, Text und Foto von Heiko). `voll`: ganze Fassung mit Überschrift (Startseite).
+ * `kurz`: Foto, zwei Sätze und Link auf die ganze Fassung (Unterseiten, Zugang). Das Bild hat feste Maße (560 x 700).
+ */
+export function PersonBlock({ variante = 'voll', mitH2 = true, id }: { variante?: 'voll' | 'kurz'; mitH2?: boolean; id?: string }) {
+  const bild = (
+    <img
+      src={PERSON.bild.src}
+      alt={PERSON.bild.alt}
+      width={PERSON.bild.w}
+      height={PERSON.bild.h}
+      loading="lazy"
+      decoding="async"
+      className={`h-auto rounded-2xl object-cover ${variante === 'voll' ? 'w-44 sm:w-56' : 'w-24 sm:w-28'}`}
+    />
+  );
+  if (variante === 'kurz') {
+    return (
+      <div data-person="kurz" className="flex items-start gap-4">
+        <div className="shrink-0">{bild}</div>
+        <div>
+          {mitH2 && <h2 className="font-sans text-lg font-bold text-primary">{PERSON.h2}</h2>}
+          <p className="mt-1 text-sm leading-relaxed text-main-text">{PERSON.kurz}</p>
+          <a href={PERSON.href} className="mt-1 inline-flex min-h-[44px] items-center text-sm font-semibold text-accent underline-offset-4 hover:underline">{PERSON.mehr} &rarr;</a>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div data-person="voll" id={id} className="flex flex-col gap-6 sm:flex-row sm:items-start">
+      <div className="shrink-0">
+        {bild}
+        <p className="mt-2 text-sm font-semibold text-primary">{PERSON.name}</p>
+      </div>
+      <div>
+        {mitH2 && <h2 className="font-sans text-2xl font-bold text-primary">{PERSON.h2}</h2>}
+        <div className="mt-4 space-y-4 leading-relaxed text-main-text">
+          {PERSON.absaetze.map((a) => <p key={a}>{a}</p>)}
+        </div>
+      </div>
+    </div>
   );
 }
 

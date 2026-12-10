@@ -8,8 +8,8 @@ import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
 import Wissensuniversum from '@/components/ui/Wissensuniversum';
-import { BeispielKarte, EntwurfKopf, Platzhalter, Wissensnetz } from '@/entwurf/bausteine';
-import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
+import { BeispielKarte, EntwurfKopf, Platzhalter, PersonBlock, Wissensnetz } from '@/entwurf/bausteine';
+import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
@@ -238,9 +238,8 @@ export default function StartB() {
       {/* 6 Person + FAQ in Aufklappern */}
       <section className="bg-main-background">
         <div className="mx-auto grid w-full max-w-5xl gap-10 px-5 py-14 sm:px-8 sm:py-20 md:grid-cols-[1fr_1.4fr]">
-          <div>
-            <h2 className="font-sans text-2xl font-bold text-primary">{PERSON.h2}</h2>
-            <div className="mt-4"><Platzhalter>{PERSON.text}</Platzhalter></div>
+          <div id="ueber-mich" className="scroll-mt-6">
+            <PersonBlock variante="voll" />
           </div>
           <div>
             <h2 className="font-sans text-2xl font-bold text-primary">Häufige Fragen</h2>

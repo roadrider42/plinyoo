@@ -6,8 +6,8 @@ import { SprachLink } from '@/components/SprachLink';
 import HeroFaden from '@/components/ui/HeroFaden';
 import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
-import { EntwurfKopf, Platzhalter } from '@/entwurf/bausteine';
-import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, PERSON, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
+import { EntwurfKopf, PersonBlock } from '@/entwurf/bausteine';
+import { BUECHER, FAQ, GRUNDGEDANKE, KARTE_MERKMALE, ROLLEN, SCHLUSS, type RolleKey } from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
@@ -102,9 +102,8 @@ export default function StartA() {
       </section>
 
       {/* 5 Person */}
-      <section className="mx-auto w-full max-w-3xl px-5 pb-14 sm:px-8">
-        <h2 className="font-sans text-2xl font-bold text-primary">{PERSON.h2}</h2>
-        <div className="mt-4"><Platzhalter>{PERSON.text}</Platzhalter></div>
+      <section id="ueber-mich" className="mx-auto w-full max-w-3xl scroll-mt-6 px-5 pb-14 sm:px-8">
+        <PersonBlock variante="voll" />
       </section>
 
       {/* 6 FAQ */}

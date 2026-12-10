@@ -5,6 +5,7 @@
 // Welche, steht in src/entwurf/variante.json (Schlüssel trainer, teams).
 // Gegenüber der bisherigen Vorlage: kein utm_ auf internen Links (Befund F07), Hauptweg Bücher / Für Trainer / Für Teams,
 // Mitmachen und Investieren im Fuß.
+import { readFileSync } from 'node:fs';
 
 const SITE = 'https://www.plinyoo.com';
 
@@ -90,6 +91,12 @@ ul.punkte li{margin:6px 0}
 .faq details p{padding:0 0 16px}
 .platzhalter{margin:18px 0;padding:16px 18px;border:2px dashed var(--amber);border-radius:12px;background:#FFFBEB;max-width:68ch;font-size:15px}
 .platzhalter strong{background:var(--amber);color:var(--graphite);border-radius:4px;padding:0 6px;margin-right:6px;font-size:12px}
+.person-kurz{display:flex;gap:16px;align-items:flex-start;margin:26px 0 0;max-width:68ch}
+.person-kurz img{flex:none;width:96px;height:auto;border-radius:14px}
+.person-kurz h3{margin:0 0 4px;font-size:18px;color:var(--graphite)}
+.person-kurz p{margin:0 0 6px;font-size:15px}
+.person-kurz a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media(min-width:640px){.person-kurz img{width:112px}}
 .box-beratung{margin-top:26px;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;background:var(--surface2);max-width:68ch}
 .box-beratung h3{margin:0 0 6px;font-size:18px;color:var(--graphite)}
 .box-beratung p{margin:0 0 8px}
@@ -248,6 +255,9 @@ function skript(t) {
 }
 
 const platzhalter = (text) => `<div class="platzhalter" data-platzhalter><strong>PLATZHALTER</strong>${esc(text)}</div>`;
+// V5 (Heiko 10.12.2026 16:05): Kurzvorstellung mit Foto. Text und Bild kommen aus src/entwurf/person.json (gleiche Quelle wie die Startseite).
+const PERSON = JSON.parse(readFileSync(new URL('../src/entwurf/person.json', import.meta.url), 'utf8'));
+const personKurz = () => `<div class="person-kurz" data-person="kurz"><img src="${esc(PERSON.bild.src)}" alt="${esc(PERSON.bild.alt)}" width="${PERSON.bild.w}" height="${PERSON.bild.h}" loading="lazy" decoding="async"><div><h3>${esc(PERSON.h2)}</h3><p>${esc(PERSON.kurz)}</p><p><a href="${esc(PERSON.href)}">${esc(PERSON.mehr)} →</a></p></div></div>`;
 const absaetze = (arr) => arr.map((x) => `<p>${escInline(x)}</p>`).join('\n  ');
 
 function faqAbschnitt(q, v, beratungsZeile) {
@@ -349,7 +359,7 @@ export function trainerNeu(t, alle, entwurf, beispielWerte, v) {
   <h2 id="vertrauen-h">${esc(vt.h2)}</h2>
   ${absaetze(vt.absaetze)}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugang}">${esc(vt.cta)}</a></p>
-  ${platzhalter('Wer hinter plinyoo steht: Foto und kurzer Text zu Heiko. Wartet auf Freigabe (Frage 7).')}
+  ${personKurz()}
 </div></section>`;
 
   const beispiel = `<section class="sek" aria-labelledby="beispiel-h"><div class="wrap">
@@ -437,7 +447,7 @@ export function teamsNeu(t, alle, entwurf, beispielWerte, v) {
   <h2 id="vertrauen-h">${esc(vt.h2)}</h2>
   ${absaetze(vt.absaetze)}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugang}">${esc(vt.cta)}</a></p>
-  ${platzhalter(t.person.text)}
+  ${personKurz()}
   ${t.beratung?.href ? `<div class="box-beratung"><h3>${esc(t.beratung.h3)}</h3><p>${esc(t.beratung.text)}</p><p><a data-beratung href="${esc(t.beratung.href)}">${esc(t.beratung.link)}</a></p></div>` : platzhalter(t.beratung?.text ?? '')}
 </div></section>`;
 
@@ -513,7 +523,7 @@ export function lernendeNeu(t, alle, entwurf, beispielWerte, v) {
   const abgrenzung = `<section class="sek alt" aria-labelledby="ab-h"><div class="wrap">
   <h2 id="ab-h">${esc(ab.h2)}</h2>
   ${absaetze(ab.absaetze)}
-  ${platzhalter(t.person.text)}
+  ${personKurz()}
 </div></section>`;
 
   const sticky = v === 'b' ? `<div class="sticky"><a class="btn haupt" data-zugang data-inhalt="fest" href="${zugang}">${esc(h.cta)}</a></div>` : '';

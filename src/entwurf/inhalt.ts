@@ -4,6 +4,7 @@
 //   [vorhanden]  Wortlaut steht heute schon live (translation.json, Trainer-Seite) und wird nur verschoben.
 //   [Entwurf]    neu formuliert aus Leitlinie / Bestandsaufnahme (Vault 24, Abschnitt 3). Nicht freigegeben.
 //   PLATZHALTER  wartet auf Heiko. Erscheint in der Vorschau sichtbar so.
+import personJson from './person.json';
 
 export const NAV = [
   // V4 (Heiko 10.12.2026 15:46): „Bücher“ ist kein eigener Menüpunkt mehr. Die Bücher bleiben über den Abschnitt „Probier es an einem Buch aus“ und die Fußzeile erreichbar.
@@ -192,10 +193,9 @@ export const FAQ = [
   { f: 'Was kostet plinyoo?', a: 'Für Kuratoren ist ein fester Monatspreis geplant. Wen du einlädst, zahlt nichts für plinyoo. Wir richten dich persönlich ein und sprechen die Bedingungen mit dir ab.' }, // [vorhanden] gekürzt, ohne Zahl
 ] as const;
 
-export const PERSON = {
-  h2: 'Wer hinter plinyoo steht',
-  text: 'PLATZHALTER: Foto und kurzer Text zu Heiko. Echte Person, echter Hintergrund, nichts Erfundenes. Wartet auf Freigabe (Frage 7).',
-};
+// V5 (Heiko 10.12.2026 16:05, Notiz „Über mich“): Text und Foto stammen von Heiko selbst. Die Quelle ist person.json
+// (auch für die statischen Seiten). Das Foto liegt gekürzt und als WebP unter public/bilder/ (Original 1623 x 3917 px, 7,6 MB).
+export const PERSON = personJson;
 
 export const SCHLUSS = {
   h2: 'Fang mit einer Karte an.',                                // [vorhanden] cta.title
@@ -222,5 +222,4 @@ export const ZUGANG = {
       'Antwortzeit: PLATZHALTER (Heiko nennt, was er zusagen kann)',
     ],
   },
-  person: 'PLATZHALTER: Foto und zwei Sätze zu Heiko, damit klar ist, wer antwortet (Frage 7).',
 };

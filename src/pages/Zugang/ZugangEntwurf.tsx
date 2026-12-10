@@ -5,7 +5,7 @@
 import React from 'react';
 import { SprachLink } from '@/components/SprachLink';
 import KontaktFehlerHinweis from '@/components/ui/KontaktFehlerHinweis';
-import { EntwurfKopf, Platzhalter } from '@/entwurf/bausteine';
+import { EntwurfKopf, PersonBlock } from '@/entwurf/bausteine';
 import { ROLLEN, ZUGANG, type RolleKey } from '@/entwurf/inhalt';
 
 export type ZugangProps = {
@@ -97,7 +97,7 @@ export function ZugangA({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: 
         {!erfolg && (
           <div className="mt-8 grid gap-6 rounded-2xl bg-mist-green p-5 sm:grid-cols-2 sm:p-7">
             <Danach />
-            <Platzhalter>{ZUGANG.person}</Platzhalter>
+            <PersonBlock variante="kurz" mitH2={false} />
           </div>
         )}
       </main>
@@ -164,7 +164,7 @@ export function ZugangB({ form, onChange, onSubmit, laedt, erfolg, fehler, t }: 
             {!erfolg && (
               <div className="mt-8 space-y-6 lg:hidden"><Danach /></div>
             )}
-            {!erfolg && <div className="mt-8"><Platzhalter>{ZUGANG.person}</Platzhalter></div>}
+            {!erfolg && <div className="mt-8"><PersonBlock variante="kurz" mitH2={false} /></div>}
           </div>
         </section>
       </main>
