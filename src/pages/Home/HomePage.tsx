@@ -11,6 +11,10 @@
  */
 
 import React from "react";
+import { useTranslation } from "react-i18next";
+import variante from "@/entwurf/variante.json";
+import StartA from "./StartA";
+import StartB from "./StartB";
 
 import Hero from "@/components/ui/Hero";
 import HeroSection1 from "@/components/ui/HeroSection1";
@@ -30,6 +34,15 @@ import Views from "@/components/ui/Views";
 import CTA from "@/components/ui/CTA";
 
 export default function LandingPage() {
+  // ENTWURF (Auftrag t_30d0c428): Neu gestaltete Startseite, nur Deutsch (Sprachfassungen folgen nach Freigabe).
+  // Welche Variante, steht in src/entwurf/variante.json. Andere Sprachen zeigen die bisherige Startseite.
+  const { i18n } = useTranslation();
+  const sprache = (i18n.resolvedLanguage || i18n.language || '').split('-')[0];
+  if (sprache === 'de') return variante.start === 'b' ? <StartB /> : <StartA />;
+  return <BisherigeStartseite />;
+}
+
+function BisherigeStartseite() {
   const heroVariant = import.meta.env.VITE_HERO_VARIANT || 'original';
 
   const renderHero = () => {

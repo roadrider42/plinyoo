@@ -9,6 +9,7 @@ import { readdir, readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { trainerNeu, teamsNeu } from './seiten-entwurf.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const seitenDir = path.join(root, 'content', 'seiten');
@@ -356,6 +357,7 @@ async function beispielZahlen(slug) {
 
 async function main() {
   if (!(await exists(seitenDir))) return;
+  const varianten = JSON.parse(await readFile(path.join(root, 'src', 'entwurf', 'variante.json'), 'utf8'));
   for (const name of await readdir(seitenDir)) {
     const dir = path.join(seitenDir, name);
     const metaDatei = path.join(dir, 'seite.json');
@@ -375,7 +377,10 @@ async function main() {
     for (const t of alle) {
       const out = path.join(distDir, ...t.pfad.split('/').filter(Boolean));
       await mkdir(out, { recursive: true });
-      await writeFile(path.join(out, 'index.html'), seite(t, alle, !!meta.draft, werte), 'utf8');
+      // ENTWURF (Auftrag t_30d0c428): deutsche Fassung in neuer Gestaltung (scripts/seiten-entwurf.mjs), andere Sprachen unverändert.
+      const neu = t.lang === 'de' && meta.entwurf ? (meta.entwurf === 'teams' ? teamsNeu : trainerNeu) : null;
+      const html = neu ? neu(t, alle, !!meta.draft, werte, varianten[meta.entwurf] ?? 'a') : seite(t, alle, !!meta.draft, werte);
+      await writeFile(path.join(out, 'index.html'), html, 'utf8');
       await vorschaubild(t, path.join(out, 'og.png'));
       console.log(`Seite: ${t.pfad}${meta.draft ? ' [ENTWURF]' : ''}`);
     }

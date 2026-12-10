@@ -44,7 +44,7 @@ const DIST = distArg > 0 ? resolve(process.argv[distArg + 1] ?? '') : join(WURZE
 const SITE = 'https://www.plinyoo.com';
 
 const SEITEN = [
-  ['/', 'start', 1500],
+  ['/', 'start', 600],
   ['/zugang/', 'zugang', 40],
   ['/mitmachen/', 'mitmachen', 40],
   ['/investieren/', 'investieren', 40],
