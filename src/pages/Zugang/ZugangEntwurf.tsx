@@ -41,7 +41,7 @@ function Danach({ dunkel = false }: { dunkel?: boolean }) {
           <li key={s} className="flex gap-3">
             <span className={`flex h-7 w-7 flex-none items-center justify-center rounded-full text-sm font-bold ${dunkel ? 'bg-highlight text-primary' : 'bg-primary text-white'}`} aria-hidden="true">{i + 1}</span>
             <span className={`pt-0.5 text-[0.95rem] leading-snug ${dunkel ? 'text-white/90' : ''}`}>
-              {s.startsWith('Antwortzeit') ? <><span className="rounded bg-highlight px-1 text-[11px] font-bold text-primary">PLATZHALTER</span> {s.replace(': PLATZHALTER', ': noch offen')}</> : s}
+              {s}
             </span>
           </li>
         ))}

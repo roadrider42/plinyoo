@@ -41,7 +41,6 @@ header.top summary::-webkit-details-marker{display:none}
 header.top .menue{position:absolute;right:20px;top:58px;z-index:20;width:240px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(16,24,40,.18)}
 header.top .menue a{display:block;padding:12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--graphite)}
 header.top .menue a:hover{background:var(--surface2)}
-.pl{display:inline-block;background:var(--amber);color:var(--graphite);border-radius:4px;padding:0 5px;font-size:10px;font-weight:700;letter-spacing:.02em;vertical-align:middle}
 .klein-link{font-size:13.5px;color:var(--muted);padding:10px 12px;display:block}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:10px;border:2px solid var(--graphite);color:var(--graphite);font-weight:600;text-decoration:none;background:#fff;margin:0 10px 10px 0;line-height:1.3}
 .btn:hover{background:var(--mist)}
@@ -89,8 +88,6 @@ ul.punkte li{margin:6px 0}
 .faq summary::after{content:"+";font-size:22px;color:var(--blue);flex:none}
 .faq details[open] summary::after{content:"–"}
 .faq details p{padding:0 0 16px}
-.platzhalter{margin:18px 0;padding:16px 18px;border:2px dashed var(--amber);border-radius:12px;background:#FFFBEB;max-width:68ch;font-size:15px}
-.platzhalter strong{background:var(--amber);color:var(--graphite);border-radius:4px;padding:0 6px;margin-right:6px;font-size:12px}
 .person-kurz{display:flex;gap:16px;align-items:flex-start;margin:26px 0 0;max-width:68ch}
 .person-kurz img{flex:none;width:96px;height:auto;border-radius:14px}
 .person-kurz h3{margin:0 0 4px;font-size:18px;color:var(--graphite)}
@@ -221,10 +218,10 @@ function kopfBody(t, alle) {
   return `${sprachLinks}
 <header class="top"><div class="wrap">
   <a class="logo" href="/" aria-label="${esc(t.nav.startseite)}">plinyoo</a>
-  <nav class="haupt-nav" aria-label="${esc(t.nav.haupt)}">${links}<span class="klein-link" style="padding:0">Anmelden <span class="pl">PLATZHALTER</span></span></nav>
+  <nav class="haupt-nav" aria-label="${esc(t.nav.haupt)}">${links}<a class="klein-link" style="padding:0" href="https://app.plinyoo.com/login?redirect=%2Fdashboard" target="_blank" rel="noopener noreferrer">Anmelden</a></nav>
   <div class="rechts">
     <a class="btn haupt" data-zugang data-inhalt="kopf" href="/zugang/">Zugang anfragen</a>
-    <details><summary aria-label="Menü">☰</summary><div class="menue">${links}<span class="klein-link">Anmelden <span class="pl">PLATZHALTER</span><br>Ziel klären (heute 404)</span></div></details>
+    <details><summary aria-label="Menü">☰</summary><div class="menue">${links}<a class="klein-link" href="https://app.plinyoo.com/login?redirect=%2Fdashboard" target="_blank" rel="noopener noreferrer">Anmelden</a></div></details>
   </div>
 </div></header>`;
 }
@@ -254,7 +251,6 @@ function skript(t) {
 </script>`;
 }
 
-const platzhalter = (text) => `<div class="platzhalter" data-platzhalter><strong>PLATZHALTER</strong>${esc(text)}</div>`;
 // V5 (Heiko 10.12.2026 16:05): Kurzvorstellung mit Foto. Text und Bild kommen aus src/entwurf/person.json (gleiche Quelle wie die Startseite).
 const PERSON = JSON.parse(readFileSync(new URL('../src/entwurf/person.json', import.meta.url), 'utf8'));
 const personKurz = () => `<div class="person-kurz" data-person="kurz"><img src="${esc(PERSON.bild.src)}" alt="${esc(PERSON.bild.alt)}" width="${PERSON.bild.w}" height="${PERSON.bild.h}" loading="lazy" decoding="async"><div><h3>${esc(PERSON.h2)}</h3><p>${esc(PERSON.kurz)}</p><p><a href="${esc(PERSON.href)}">${esc(PERSON.mehr)} →</a></p></div></div>`;
@@ -448,7 +444,7 @@ export function teamsNeu(t, alle, entwurf, beispielWerte, v) {
   ${absaetze(vt.absaetze)}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugang}">${esc(vt.cta)}</a></p>
   ${personKurz()}
-  ${t.beratung?.href ? `<div class="box-beratung"><h3>${esc(t.beratung.h3)}</h3><p>${esc(t.beratung.text)}</p><p><a data-beratung href="${esc(t.beratung.href)}">${esc(t.beratung.link)}</a></p></div>` : platzhalter(t.beratung?.text ?? '')}
+  ${t.beratung?.href ? `<div class="box-beratung"><h3>${esc(t.beratung.h3)}</h3><p>${esc(t.beratung.text)}</p><p><a data-beratung href="${esc(t.beratung.href)}">${esc(t.beratung.link)}</a></p></div>` : ''}
 </div></section>`;
 
   const sticky = v === 'b' ? `<div class="sticky"><a class="btn haupt" data-zugang data-inhalt="fest" href="${zugang}">${esc(h.cta)}</a></div>` : '';
@@ -605,7 +601,6 @@ export function beratungNeu(t, alle, entwurf, beispielWerte, v) {
   const abgrenzung = `<section class="sek alt" aria-labelledby="ng-h"><div class="wrap">
   <h2 id="ng-h">${esc(ng.h2)}</h2>
   <p>${esc(ng.vor)}<a href="${esc(ng.href)}">${esc(ng.link)}</a>${esc(ng.nach)}</p>
-  ${platzhalter(t.preis.text)}
 </div></section>`;
 
   const abschluss = `<section class="abschluss" aria-labelledby="abschluss-h"><div class="wrap">

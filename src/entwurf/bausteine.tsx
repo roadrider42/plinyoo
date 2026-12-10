@@ -1,22 +1,7 @@
 // src/entwurf/bausteine.tsx — ENTWURF (Auftrag t_30d0c428): gemeinsame Bausteine der neuen Start- und Zugang-Seite.
-import React from 'react';
 import { SprachLink } from '@/components/SprachLink';
 import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
 import { ANMELDEN, BEISPIEL_KARTE, NAV, PERSON } from './inhalt';
-
-/** Sichtbare Markierung für alles, was noch von Heiko kommt. */
-export function Platzhalter({ children, dunkel = false }: { children: React.ReactNode; dunkel?: boolean }) {
-  return (
-    <div
-      data-platzhalter
-      className={`rounded-xl border-2 border-dashed p-5 text-sm leading-relaxed ${
-        dunkel ? 'border-highlight/70 bg-white/5 text-white' : 'border-highlight bg-amber-50 text-main-text'
-      }`}
-    >
-      {children}
-    </div>
-  );
-}
 
 /**
  * Kopf der neuen Seiten: Logo, Hauptweg (Bücher, Für Trainer, Für Teams), „Zugang anfragen“.
@@ -35,8 +20,8 @@ export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
           {NAV.map((n) => (
             <a key={n.href} href={n.href} className={`text-[0.95rem] font-medium ${link}`}>{n.label}</a>
           ))}
-          <a href="#anmelden-platzhalter" className={`text-sm ${dunkel ? 'text-white/60' : 'text-text-muted'}`} title={ANMELDEN.hinweis}>
-            {ANMELDEN.label} <span className="rounded bg-highlight px-1 text-[10px] font-bold text-primary">PLATZHALTER</span>
+          <a href={ANMELDEN.href} target="_blank" rel="noopener noreferrer" className={`text-sm ${dunkel ? 'text-white/70 hover:text-white' : 'text-text-muted hover:text-primary'}`}>
+            {ANMELDEN.label}
           </a>
         </nav>
         <div className="flex items-center gap-2">
@@ -59,10 +44,7 @@ export function EntwurfKopf({ dunkel = false }: { dunkel?: boolean }) {
                 <a key={n.href} href={n.href} className="block rounded-lg px-3 py-3 text-base font-medium text-primary hover:bg-surface-2">{n.label}</a>
               ))}
               <div className="px-3 py-2"><LanguageSwitcher /></div>
-              <p id="anmelden-platzhalter" className="px-3 py-3 text-sm text-text-muted">
-                {ANMELDEN.label} <span className="rounded bg-highlight px-1 text-[10px] font-bold text-primary">PLATZHALTER</span>
-                <span className="block text-xs">{ANMELDEN.hinweis}</span>
-              </p>
+              <a href={ANMELDEN.href} target="_blank" rel="noopener noreferrer" className="block rounded-lg px-3 py-3 text-sm text-text-muted hover:bg-surface-2">{ANMELDEN.label}</a>
             </div>
           </details>
         </div>

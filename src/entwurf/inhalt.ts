@@ -3,7 +3,7 @@
 // erst Deutsch, Sprachfassungen folgen nach Freigabe). Herkunft der Sätze steht je Eintrag.
 //   [vorhanden]  Wortlaut steht heute schon live (translation.json, Trainer-Seite) und wird nur verschoben.
 //   [Entwurf]    neu formuliert aus Leitlinie / Bestandsaufnahme (Vault 24, Abschnitt 3). Nicht freigegeben.
-//   PLATZHALTER  wartet auf Heiko. Erscheint in der Vorschau sichtbar so.
+//   Keine sichtbaren Platzhalter in der Vorschau (V7, Heiko 10.12.2026 16:25): was offen ist, steht im Vault-Protokoll, nicht auf der Seite.
 import personJson from './person.json';
 
 export const NAV = [
@@ -121,7 +121,8 @@ export const FUER_DICH = {
   href: '/fuer-lernende/',
 } as const;
 
-export const ANMELDEN = { label: 'Anmelden', hinweis: 'PLATZHALTER: Ziel klären (heute 404, Frage 8)' } as const;
+// V7 (Heiko 10.12.2026 16:25, alle Platzhalter entfernen): Ziel wie auf der Live-Seite (Kopf der Startseite), nicht neu erfunden.
+export const ANMELDEN = { label: 'Anmelden', href: 'https://app.plinyoo.com/login?redirect=%2Fdashboard' } as const;
 
 export type RolleKey = 'learner' | 'curator' | 'wegbereiter';
 
@@ -218,7 +219,6 @@ export const ZUGANG = {
     schritte: [
       'Deine Anfrage geht an uns.',
       'Wir melden uns persönlich bei dir.',
-      'Antwortzeit: PLATZHALTER (Heiko nennt, was er zusagen kann)',
     ],
   },
 };

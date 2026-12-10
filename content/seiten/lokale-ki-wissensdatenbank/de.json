@@ -86,9 +86,6 @@
       { "f": "Was haben Lernkarten damit zu tun?", "a": "Aus den Bausteinen entstehen Lernkarten: ein Gedanke je Karte, ein wörtlicher Beleg, Fragen und Verweise auf andere Karten. Eine Fachperson aus deinem Haus gibt jede Karte frei. Neue Kolleginnen und Kollegen gehen so selbstständig durch das Wissen, in ihrer Reihenfolge. Das ersetzt weder Erfahrung noch deine Fachleute, es legt die Grundlage darunter." }
     ]
   },
-  "preis": {
-    "text": "PLATZHALTER: Preis und Kosten des Erstgesprächs. Besucher fragen danach. Preise nennt nur, wer sie freigibt (Vault 17, offener Punkt 1)."
-  },
   "abschluss": {
     "h2": "Erstgespräch anfragen",
     "text": "Stell dir eine Frage: Welches Wissen würde dir fehlen, wenn eine Person bei euch morgen ausfällt? Schreib uns die Antwort in zwei, drei Sätzen. Daraus entsteht das Thema, mit dem wir gemeinsam anfangen können.",
