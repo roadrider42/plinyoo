@@ -1,0 +1,119 @@
+{
+  "lang": "de",
+  "sprachname": "Deutsch",
+  "pfad": "/fuer-teams/",
+  "ogLocale": "de_DE",
+  "entwurfHinweis": "ENTWURF — nicht veröffentlicht",
+  "_quellen": "ENTWURF (Auftrag t_30d0c428). Neue Seite, braucht Heikos Freigabe (neue Seite, Adresse /fuer-teams/ ist ein Vorschlag, Frage 3). Sätze stammen aus der Leitlinie (Positionierung, Kaufmotiv Wegbereiter:in), aus Vault 24 (Kernsatz 3) und aus der live stehenden Trainer-Seite (FAQ, Teams-Abschnitt). Szenarien im Abschnitt Problem sind Einschätzung, keine Messwerte. Nichts davon ist freigegeben.",
+  "meta": {
+    "title": "Wissen im Team verfügbar halten | plinyoo",
+    "description": "Wissen liegt als vernetzte Lernkarten mit Quelle vor. So bleibt es im Team verfügbar, und jede:r baut es selbstständig auf, im eigenen Tempo."
+  },
+  "og": {
+    "zeile": "Für Teamleitung und Betriebe",
+    "titel": "Wissen, das in deinem Team verfügbar bleibt."
+  },
+  "nav": {
+    "sprache": "Sprache",
+    "haupt": "Hauptnavigation",
+    "startseite": "plinyoo, zur Startseite"
+  },
+  "hero": {
+    "eyebrow": "Für Teamleitung und Betriebe",
+    "h1": "Wissen, das in deinem Team verfügbar bleibt.",
+    "lead": "Du führst ein Team oder organisierst das Lernen im Betrieb. In plinyoo liegt Wissen auf Lernkarten mit Quelle, die aufeinander verweisen. Deine Leute gehen ihren eigenen Weg durch dieses Wissen: wenn sie neu sind, vor einer Schulung oder wenn eine Frage auftaucht.",
+    "cta": "Zugang als Wegbereiter:in anfragen",
+    "hinweis": "Wir melden uns persönlich bei dir."
+  },
+  "problem": {
+    "h2": "Wissen steckt oft an den falschen Orten",
+    "intro": "Im Team ist vieles bekannt, aber nicht jedem zugänglich.",
+    "punkte": [
+      "Neue Kolleg:innen stellen Fragen, die im Team schon oft beantwortet wurden.",
+      "Wer eine Aufgabe wechselt oder geht, nimmt Wissen mit, das nirgends steht.",
+      "Vor Pflichtschulungen kennen manche die Grundlagen, andere nicht."
+    ],
+    "kennzeichnung": "Typische Situationen aus dem Arbeitsalltag, keine Messwerte.",
+    "schluss": "Dafür gibt es keine Kursverwaltung, sondern eine <strong>Wissensbasis</strong>, auf die sich jede:r im eigenen Tempo bezieht."
+  },
+  "prinzip": {
+    "h2": "Eine Wissensbasis statt eines Kursplans",
+    "lead": "Jede Karte ist ein überschaubarer Baustein: ein Gedanke, die Quelle, Fragen zum Überprüfen.",
+    "absaetze": [
+      "Die Karten verweisen aufeinander und bilden ein Netz. Wer eine Karte gelesen hat, sieht, wohin es weitergehen kann, und entscheidet selbst. Es gibt keine Reihenfolge, die alle abarbeiten müssen. Der Weg richtet sich nach Vorwissen, Interesse und Bedarf.",
+      "plinyoo ersetzt weder Erfahrung noch Führung noch praktische Arbeit. Es legt die Grundlage darunter: Erfahrung wird eher zu Kompetenz, wenn Wissen dahinter steht."
+    ]
+  },
+  "karte": {
+    "label": "Beispiel: eine Karte aus dem Thema „Scaling Up“",
+    "titel": "Wer, Was, Wann: die Kultur der Rechenschaft",
+    "text": "Nach Harnish lässt sich die Wirkung wöchentlicher Meetings verbessern: Am Ende bleiben ein paar Minuten, um kurz zu skizzieren, wer gesagt hat, was er wann tun wird.",
+    "zeilen": [
+      { "k": "Quelle", "v": "Verne Harnish: Scaling Up. Skalieren auch Sie! (deutsche Ausgabe, Kindle-Markierungen)" },
+      { "k": "Frage", "v": "Wofür stehen die drei W bei Harnishs WWW?" },
+      { "k": "Verwandt", "v": "Team, Quartalsziel, Rhythmus" }
+    ],
+    "kennzeichnung": "Karte von der Buchseite zu Verne Harnish, nicht aus einem Betrieb."
+  },
+  "beispiel": {
+    "link": "Das Thema „Scaling Up“ durchspielen",
+    "href": "/buch/harnish-scaling-up/"
+  },
+  "faelle": {
+    "h2": "Wofür Teams plinyoo nutzen",
+    "items": [
+      { "titel": "Neu im Team", "text": "Hol neue Mitarbeitende über ein Thema an Bord. Sie gehen ihren Weg durch die Karten, in ihrem Tempo, und finden danach alles wieder." },
+      { "titel": "Vor einer Pflichtschulung", "text": "Jede Person kann sich freiwillig vorbereiten, in ihrem eigenen Tempo und auf ihrem eigenen Weg. Wir glauben: Wer so lernt, versteht auch das Pflichtprogramm besser." },
+      { "titel": "Wissen der Fachleute sichern", "text": "Eure Fachleute bringen ihr Wissen als Karten ein, mit Quelle und Fragen. So bleibt es nutzbar und lässt sich später ergänzen." }
+    ]
+  },
+  "rollen": {
+    "h2": "So teilt ihr die Aufgaben",
+    "intro": "In plinyoo beschreiben Rollen Aufgaben. Sie müssen nicht auf verschiedene Personen verteilt sein.",
+    "items": [
+      { "rolle": "Kurator:in", "titel": "Bringt Wissen ein", "text": "Eure Fachleute oder Trainer schreiben Karten und verbinden sie zu einem Thema. Sie bleiben die Expert:innen." },
+      { "rolle": "Wegbereiter:in", "titel": "Organisiert das Lernen", "text": "Du holst Leute per Link, E-Mail oder QR-Code in ein Thema und legst fest, wer was sieht: privat, nur für Follower oder öffentlich." },
+      { "rolle": "Lernende:r", "titel": "Baut Wissen selbst auf", "text": "Jede Person liest Karten, beantwortet die Fragen und entscheidet selbst, wohin sie als Nächstes geht." }
+    ]
+  },
+  "abgrenzung": {
+    "h2": "Wo plinyoo ansetzt",
+    "absaetze": [
+      "plinyoo ergänzt eure Arbeit mit Kursen, Trainings und Führung. Erfahrung, Urteil und Begleitung bleiben bei euch. Jede Person sieht ihren eigenen Fortschritt: Jede gelernte Karte wird ein Stern in ihrem Wissensuniversum."
+    ]
+  },
+  "vertrauen": {
+    "h2": "Wenn Vertrauen und Sicherheit zählen",
+    "absaetze": [
+      "Manche Organisationen wollen genau wissen, wo ihr Wissen liegt und wer es betreibt. plinyoo ist als White-Label-Plattform angelegt, also für den Einsatz unter eigener Marke. Wie das für dich aussehen kann, besprechen wir gern mit dir."
+    ],
+    "cta": "Sprich uns an"
+  },
+  "beratung": {
+    "href": "/lokale-ki-wissensdatenbank/",
+    "h3": "Dein Wissen liegt noch in Ordnern?",
+    "text": "Bei viel Material, Scans oder Daten, die dein Haus nicht verlassen sollen, helfen wir dir beim Anfangen.",
+    "link": "Beratung für deine Wissensdatenbank ansehen"
+  },
+  "faq": {
+    "h2": "Häufige Fragen von Teamleitungen",
+    "items": [
+      { "f": "Wie passt plinyoo zu Schulungen, Erfahrung und Führung?", "a": "plinyoo ergänzt sie. Erfahrung, Urteil und Begleitung bleiben bei euch. Die Karten legen die Grundlage darunter: Wer sich vorbereiten kann und danach alles wiederfindet, baut Wissen leichter auf." },
+      { "f": "Wie kommen meine Leute in ein Thema?", "a": "Per Einladungslink, E-Mail oder QR-Code. Beim Beitritt entsteht ein Konto. plinyoo läuft im Browser, auch am Handy." },
+      { "f": "Kann ich Inhalte nur für mein Team freigeben?", "a": "Ja. Stell ein Thema auf „Nur für Follower“. Dann sehen es alle, die ihm folgen. „Privat“ ist für dich allein." },
+      { "f": "Sehe ich, was mein Team gelernt hat?", "a": "Jede Person sieht ihren eigenen Fortschritt: Jede gelernte Karte wird ein Stern in ihrem Wissensuniversum." },
+      { "f": "Kann ich plinyoo nutzen, damit sich Mitarbeitende auf Pflichtschulungen vorbereiten?", "a": "Ja. Deine Leute bereiten sich freiwillig vor, in ihrem eigenen Tempo und auf ihrem eigenen Weg durch die Karten. Wir glauben: Wer so lernt, hat bessere Chancen, eine Pflichtschulung zu bestehen." },
+      { "f": "Kann ich plinyoo unter eigener Marke einsetzen?", "a": "plinyoo ist als White-Label-Plattform angelegt, also für den Einsatz unter eigener Marke. Sprich uns an, wenn dir das wichtig ist." },
+      { "f": "Was kostet plinyoo für ein Team?", "a": "Wir legen die Preise gerade fest. Nimm bitte Kontakt auf: Wir finden gemeinsam heraus, was zu deinem Team passt." }
+    ]
+  },
+  "abschluss": {
+    "h2": "Dein erstes Thema für dein Team",
+    "absaetze": [
+      "Du richtest dein erstes Thema gemeinsam mit uns ein. Was du dabei brauchst, hören wir uns an.",
+      "Du führst ein Team und willst sehen, wie euer Wissen als Thema aussieht? Frag Zugang an. Wir melden uns persönlich bei dir."
+    ],
+    "cta": "Zugang als Wegbereiter:in anfragen",
+    "pilot": "Wir suchen Pilotpartner: ein Thema, eine Gruppe, ein überschaubarer Zeitraum."
+  }
+}

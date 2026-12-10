@@ -30,6 +30,9 @@ const RootLayout = () => {
   const { i18n } = useTranslation();
   // #609 Schritt 3: Startseite auch unter /en/, /es/ …
   const isHome = zerlege(location.pathname, SPRACHEN).rest === "/";
+  // ENTWURF (Auftrag t_30d0c428): Die deutsche Zugang-Seite bringt ihren eigenen Kopf mit (src/entwurf/bausteine.tsx).
+  const zerlegt = zerlege(location.pathname, SPRACHEN);
+  const deZugang = zerlegt.sprache === null && /^\/zugang\/?$/.test(zerlegt.rest);
 
   // Die Sprache steht im Pfad (/en/zugang/). Beim Wechsel der Seite (Sprachumschalter, Link) folgt i18next dem Pfad.
   // Impressum und Datenschutz legen keine Sprache fest: dort bleibt die des Besuchers. Die erste Zeichnung hat
@@ -45,7 +48,7 @@ const RootLayout = () => {
   }, []);
 
   return (
-    <AppLayout showHeader={!isHome} fullWidth={isHome}>
+    <AppLayout showHeader={!isHome && !deZugang} fullWidth={isHome || deZugang}>
       <ScrollToTop />
       <Outlet />
     </AppLayout>

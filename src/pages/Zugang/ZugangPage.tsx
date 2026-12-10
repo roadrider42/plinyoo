@@ -12,6 +12,8 @@ import { useContactForm } from '@/hooks/hook.useContactForm';
 import KontaktFehlerHinweis from '@/components/ui/KontaktFehlerHinweis';
 import { useToast } from '@/components/ui/use-toast';
 import { getKampagne, kampagneZeilen } from '@/lib/kampagne';
+import variante from '@/entwurf/variante.json';
+import { ZugangA, ZugangB } from './ZugangEntwurf';
 
 // Beschriftungen für den Posteingang — fest deutsch, unabhängig von der Sprache der Seite
 const ROLE_FOR_INBOX: Record<string, string> = {
@@ -65,6 +67,16 @@ export default function ZugangPage() {
   };
 
   const roleKeys = ['learner', 'curator', 'wegbereiter', 'other'] as const;
+
+  // ENTWURF (Auftrag t_30d0c428): neu gestaltete Zugang-Seite, nur Deutsch. Welche Variante, steht in src/entwurf/variante.json.
+  const sprache = (i18n.resolvedLanguage || i18n.language || '').split('-')[0];
+  if (sprache === 'de') {
+    const props = {
+      form, onChange, onSubmit, t: t as (k: string) => string,
+      laedt: contactMutation.isLoading, erfolg: contactMutation.isSuccess, fehler: contactMutation.error,
+    };
+    return variante.zugang === 'b' ? <ZugangB {...props} /> : <ZugangA {...props} />;
+  }
 
   return (
     <main className="bg-main-background text-main-text">

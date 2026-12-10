@@ -1,0 +1,100 @@
+{
+  "lang": "de",
+  "sprachname": "Deutsch",
+  "pfad": "/lokale-ki-wissensdatenbank/",
+  "ogLocale": "de_DE",
+  "entwurfHinweis": "ENTWURF — nicht veröffentlicht",
+  "_quellen": "ENTWURF (Auftrag t_30d0c428, V2). Neue Seite, braucht Heikos Freigabe (neue Seite, Adresse /lokale-ki-wissensdatenbank/ ist eine Arbeitsannahme aus Vault 20). Text unverändert aus Vault 17 (Seitentext, Stand 09.12.2026), dort als Entwurf zur Abnahme markiert. Kein Preis, kein Kundenname, keine Zahl. Offene Punkte aus Vault 17 gelten weiter (Preis Erstgespräch, Hardware, Testlauf Kartenerzeugung lokal, App-Speicherort).",
+  "meta": {
+    "title": "Deine Wissensdatenbank mit lokaler KI | plinyoo",
+    "description": "Wir holen Wissen aus PDFs, Ordnern und Köpfen in belegte Bausteine. Eine lokale KI auf deinem Rechner beantwortet Fragen daraus, mit Quelle."
+  },
+  "og": {
+    "zeile": "Beratung",
+    "titel": "Deine Wissensdatenbank mit lokaler KI: Antworten mit Quelle"
+  },
+  "nav": {
+    "sprache": "Sprache",
+    "haupt": "Hauptnavigation",
+    "startseite": "plinyoo, zur Startseite"
+  },
+  "hero": {
+    "eyebrow": "Beratung",
+    "h1": "Deine Wissensdatenbank mit lokaler KI: Antworten mit Quelle",
+    "lead": "Wir machen das Wissen deines Betriebs sichtbar, widerspruchsfrei und einfach nutzbar. Aus Köpfen, PDFs und Ordnern werden belegte Bausteine, und eine KI auf deinem Rechner beantwortet Fragen daraus.",
+    "cta": "Erstgespräch anfragen",
+    "hinweis": "Wir melden uns persönlich bei dir."
+  },
+  "problem": {
+    "h2": "Wenn Wissen in zwei, drei Köpfen steckt",
+    "text": "Dein Wissen steht in Köpfen, in alten PDFs, auf Zetteln und in Ordnern, die nur eine Person versteht. Wer es braucht, sucht nach dem richtigen Stichwort, findet es oft nicht, und wenn eine Fachkraft geht, geht ein Teil davon mit. Eine Cloud-KI zu nutzen ist bei Mandanten-, Personen- oder Betriebsdaten eine Frage, die erst geprüft werden muss, deshalb bleibt die KI in vielen Betrieben ganz aus."
+  },
+  "nutzen": {
+    "h2": "Was du davon hast",
+    "items": [
+      { "titel": "Finden nach Bedeutung, nicht nach Stichwort", "text": "Du fragst in deinen eigenen Worten und bekommst die passenden Stellen aus deinem Bestand." },
+      { "titel": "Jede Antwort nennt ihre Quelle", "text": "Zu jeder Antwort siehst du Datei und Seite. Du prüfst am Original, statt einer KI blind zu glauben." },
+      { "titel": "Deine Daten bleiben bei dir", "text": "Dokumente und Fragen bleiben auf deinem Rechner, solange du keine Cloud-Schnittstelle zuschaltest. Du entscheidest, was überhaupt aufgenommen wird." },
+      { "titel": "Dein Wissen gehört dir", "text": "Alles liegt in offenen Formaten wie Textdateien. Du kannst es kopieren, sichern und ohne uns weiter nutzen." }
+    ]
+  },
+  "module": {
+    "h2": "Fünf Bausteine der Beratung",
+    "intro": "Du kannst jeden Baustein einzeln anfragen. Sinnvoll ist die Reihenfolge von oben nach unten.",
+    "items": [
+      { "titel": "Wissensaudit", "text": "Wir sehen uns an, welches Wissen du hast, wo es liegt, wer es trägt und welche Daten den Rechner nicht verlassen sollen. Du bekommst einen Kurzbefund mit einer Empfehlung für ein Pilotthema." },
+      { "titel": "Wissen aus Unterlagen holen", "text": "Wir holen Aussagen aus PDFs, Scans, Dokumenten und Gesprächsmitschnitten und legen sie als kleine Bausteine ab (das Fachwort dafür: Wissensextraktion). Zu jedem Baustein bleibt die Fundstelle erhalten, und was nicht lesbar war, steht in einer Liste." },
+      { "titel": "Wissensdatenbank aufbauen und lokale KI einrichten", "text": "Wir legen deinen Bestand in offenen Formaten auf einem Rechner bei dir ab und richten ein Sprachmodell ein, das auch ohne Internet arbeiten kann. Es beantwortet Fragen aus deinem Bestand und nennt zu jeder Antwort die Quelle." },
+      { "titel": "Lernkarten und Fragen", "text": "Aus den Bausteinen entstehen Lernkarten: ein Gedanke je Karte, mit wörtlichem Beleg, Fragen und Verweisen auf andere Karten. Eine Fachperson aus deinem Haus gibt jede Karte frei.", "verweis": { "vor": "So sieht eine Karte mit Quelle aus: ", "link": "Lernkarten zu Büchern", "href": "/buch/", "nach": "." } },
+      { "titel": "Prozess, Betrieb und Einweisung", "text": "Wir legen mit dir fest, wer Wissen einbringt, wer prüft und wer freigibt, und halten das auf einer Seite fest. Dann übergeben wir das System, weisen dein Team ein und pflegen es auf Wunsch weiter." }
+    ]
+  },
+  "ablauf": {
+    "h2": "So läuft es ab",
+    "items": [
+      { "titel": "Erstgespräch und Analyse", "text": "Wir sprechen darüber, welches Wissen du hast, wo es liegt und welche Daten geschützt bleiben müssen. Danach sagen wir dir, ob ein Pilot sinnvoll ist und mit welchem Thema." },
+      { "titel": "Pilot mit einem Thema", "text": "Ein Thema, ein Dokumentenbündel, ein Rechner: Wir bauen es, du prüfst es mit echten Fragen aus deinem Alltag. Falsche oder fehlende Antworten zählen wir mit und zeigen sie dir." },
+      { "titel": "Umsetzung und Betrieb", "text": "Wenn der Pilot für dich taugt, richten wir das System auf deinem Rechner ein, nehmen weitere Themen auf und weisen dein Team ein. Den Betrieb übernimmst du, auf Wunsch begleiten wir ihn." }
+    ]
+  },
+  "lokal": {
+    "h2": "Warum lokal?",
+    "text": "Bei einer lokalen KI bleiben Dokumente und Fragen auf deinem Rechner, solange du keine Cloud-Schnittstelle zuschaltest. Das ersetzt keine Datenschutzprüfung, die bleibt deine Aufgabe als Verantwortlicher. Übernimmst du Karten bewusst in die plinyoo-App, gilt für diese Karten der Online-Dienst. Große Cloud-Modelle sind bei offenen, schwierigen Aufgaben meist stärker und bei öffentlichen Inhalten oft die bessere Wahl, deshalb sagen wir dir im Audit, was wir für deinen Fall empfehlen."
+  },
+  "zielgruppen": {
+    "h2": "Für wen das passt",
+    "items": [
+      { "titel": "Fach- und Ingenieurbetriebe", "text": "Dein Fachwissen aus Gutachten, Normen und Merkblättern wird auf deinem Rechner durchsuchbar, mit Fundstelle bei jeder Antwort." },
+      { "titel": "Trainer und Weiterbildungsanbieter", "text": "Dein gewachsenes Material wird zu geprüften Lernkarten mit Quelle, die du weiterverwenden kannst.", "verweis": { "link": "plinyoo für Trainer", "href": "/fuer-trainer/" } },
+      { "titel": "Kleine und mittlere Betriebe", "text": "Wie bei euch gearbeitet wird, steht nachvollziehbar auf Karten und ist abfragbar, ohne dass Betriebsdaten das Haus verlassen." }
+    ]
+  },
+  "abgrenzung": {
+    "h2": "Was die Beratung nicht ist",
+    "vor": "Wir geben keine Rechtsberatung und keine Datenschutzfreigabe, wir stellen keine Zertifikate aus und wir ersetzen keine Fachleute. Die KI macht Vorschläge mit Quelle. Entscheiden und freigeben tun Menschen bei dir. ",
+    "link": "plinyoo",
+    "href": "/",
+    "nach": " legt die Grundlage unter Erfahrung und praktische Arbeit, es tritt nicht an ihre Stelle."
+  },
+  "faq": {
+    "h2": "Häufige Fragen",
+    "items": [
+      { "f": "Was heißt „Wissen extrahieren“?", "a": "Wir holen Aussagen aus PDFs, Scans, Dokumenten und Gesprächsmitschnitten und legen sie als kleine Bausteine ab. Zu jedem Baustein bleibt die Fundstelle erhalten, also Datei und Seite. Was nicht lesbar war, steht in einer Liste. Aufgenommen wird nur, was eine Person aus deinem Haus freigibt." },
+      { "f": "Bleiben meine Dokumente auf meinem Rechner?", "a": "Dokumente und Fragen bleiben auf deinem Rechner, solange du keine Cloud-Schnittstelle zuschaltest. Im Wissensaudit klären wir vorab, welche Daten das Haus nicht verlassen sollen. Das ersetzt keine Datenschutzprüfung, die bleibt deine Aufgabe als Verantwortlicher. Übernimmst du Karten bewusst in die plinyoo-App, gilt für diese Karten der Online-Dienst." },
+      { "f": "Reicht eine lokale KI für unsere Fragen?", "a": "Auf einem klar abgegrenzten eigenen Bestand reichen lokale Modelle oft aus. Bei offenen, schwierigen Aufgaben liegen große Cloud-Modelle meist vorn. Ob es bei dir reicht, prüfen wir im Pilot mit echten Fragen aus deinem Alltag. Falsche oder fehlende Antworten zählen wir mit und zeigen sie dir." },
+      { "f": "Wie fange ich an?", "a": "Mit einem Erstgespräch: Wir klären, welches Wissen du hast, wo es liegt und welche Daten geschützt bleiben müssen. Daraus entsteht ein Pilot mit einem Thema auf einem Rechner. Du bewertest das Ergebnis und entscheidest, ob es weitergeht. Nach dem Pilot kannst du aussteigen und behältst den Bestand in offenen Formaten." },
+      { "f": "Was haben Lernkarten damit zu tun?", "a": "Aus den Bausteinen entstehen Lernkarten: ein Gedanke je Karte, ein wörtlicher Beleg, Fragen und Verweise auf andere Karten. Eine Fachperson aus deinem Haus gibt jede Karte frei. Neue Kolleginnen und Kollegen gehen so selbstständig durch das Wissen, in ihrer Reihenfolge. Das ersetzt weder Erfahrung noch deine Fachleute, es legt die Grundlage darunter." }
+    ]
+  },
+  "abschluss": {
+    "h2": "Erstgespräch anfragen",
+    "text": "Stell dir eine Frage: Welches Wissen würde dir fehlen, wenn eine Person bei euch morgen ausfällt? Schreib uns die Antwort in zwei, drei Sätzen. Daraus entsteht das Thema, mit dem wir gemeinsam anfangen können.",
+    "cta": "Erstgespräch anfragen",
+    "klein": "Du hast schon ein Thema im Kopf? Schreib es einfach in die Nachricht."
+  },
+  "footer": {
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "urheberrecht": "Urheberrecht"
+  }
+}

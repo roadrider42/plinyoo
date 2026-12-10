@@ -5,8 +5,8 @@
   "ogLocale": "de_DE",
   "entwurfHinweis": "ENTWURF — nicht veröffentlicht",
   "meta": {
-    "title": "Lernplattform für Trainer: Vor- und Nachbereitung | plinyoo",
-    "description": "Gib deinen Teilnehmenden ein Werkzeug für ihren eigenen Weg: Karten und Fragen, in eigenem Tempo, vor und nach dem Training. Zugang anfragen."
+    "title": "Lernkarten aus deinem Fachwissen | plinyoo",
+    "description": "Aus deinen Notizen, Skripten und Obsidian-Dateien werden Lernkarten mit Quelle und Fragen. Sie verweisen aufeinander. Dein Wissen bleibt nutzbar."
   },
   "og": {
     "zeile": "Für Trainer, Coaches und Teams",
@@ -37,12 +37,80 @@
     ],
     "schluss": "Dafür gibst du deinen Teilnehmenden in plinyoo ein Werkzeug an die Hand: Jede Person geht ihren Weg durch dein Thema, in ihrem Tempo, vor dem Training und danach."
   },
+  "lernkarten": {
+    "id": "lernkarten-aus-eigenem-wissen",
+    "h2": "Lernkarten aus eigenem Wissen",
+    "intro": "Du gibst Wissen weiter und hast es längst aufgeschrieben: in Notizen, in Skripten, auf Folien, vielleicht in Obsidian. Oft bleibt es dort liegen. Mit plinyoo wird daraus ein Netz aus Lernkarten. Jede Karte trägt einen Gedanken, nennt ihre Quelle und stellt Fragen. Du bleibst der Experte, und deine Unterlagen bekommen eine Form, in der andere sie nutzen können.",
+    "bloecke": [
+      {
+        "h3": "Dein Wissen liegt schon vor. Mach Lernkarten daraus.",
+        "text": "Seminarunterlagen wachsen über Jahre. Eine Notiz hier, eine Folie dort, ein Skript im Ordner „final_neu_2“. Das Wissen ist da, aber es steckt in langen Dokumenten. Wer es nutzen will, muss suchen und lesen. Wenn Teilnehmende Wochen nach dem Termin mit einer Frage kommen, blätterst du wieder in deinen Ordnern. Eine Lernkarte ordnet das. Sie enthält einen Gedanken, nennt die Quelle und stellt Fragen dazu. Aus Unterlagen, die du ohnehin hast, wird so ein Baustein, den du wiederfindest und den andere durcharbeiten können."
+      },
+      {
+        "h3": "Lernkarten selbst erstellen: Warum sich das lohnt",
+        "text": "Fertige Karten sparen Zeit. Selbst erstellte Karten haben einen eigenen Vorteil: Wer Stoff in wenige Sätze fasst, beschäftigt sich schon beim Schreiben mit ihm. Bei dir kommt etwas dazu: Du entscheidest, was auf die Karte kommt, welche Frage sie stellt und worauf sie verweist. Dein Wissen behält deine Ordnung."
+      },
+      {
+        "h3": "Aus Notizen wird ein Netz, das mit dir wächst",
+        "text": "Eine einzelne Karte ist ein Anfang. Erst Verweise machen ein Netz daraus: „Grundlagen dafür“ und „Baut darauf auf“ verbinden deine Karten. Wenn du Notizen schon verknüpfst, zum Beispiel im Zettelkasten, kennst du das Prinzip. Hier kommen Quelle, Fragen und Wiederholung dazu. Wer eine Karte gelesen hat, sieht, wohin es weitergehen kann, und entscheidet selbst. Die Fragen kommen nach einem Plan wieder: Was sitzt, später. Was wackelt, früher. Wenn dein Wissen wächst, ergänzt du Karten. Aus einzelnen Notizen wird ein Thema, das sich weiterentwickeln lässt und auch nach dem Seminar nutzbar bleibt."
+      }
+    ],
+    "beispiel": {
+      "h3": "Ein Beispiel: Aus einer Notiz wird eine Lernkarte",
+      "kennzeichnung": "Ein Gedankenspiel mit einer erfundenen Trainerin, kein Kundenfall.",
+      "text": "Mara trainiert Projektleitende. Ihre Notizen schreibt sie in Obsidian. In der Datei „Stakeholder“ stehen sieben Absätze, die über Jahre gewachsen sind. Sie holt die Datei in plinyoo und sieht vorher, was neu ist. Aus dem Entwurf macht sie vier Karten, eine pro Gedanke. Auf der ersten steht, wer Stakeholder sind. Sie schreibt eine Frage dazu, nennt ihr Skript als Quelle und verweist auf die Karte „Projektauftrag“. Dann gibt sie die Karten frei. Ihre Teilnehmenden öffnen sie am Abend vor dem Termin und gehen ihren Weg.",
+      "vorher": {
+        "label": "Vorher: Notiz in Obsidian (Auszug)",
+        "text": "Stakeholder = alle, die vom Projekt etwas haben oder etwas verlieren können. Früh fragen, nicht erst im Lenkungskreis. Liste pflegen."
+      },
+      "nachher": {
+        "label": "Nachher: Karte in plinyoo (schematisch)",
+        "titel": "Wer sind Stakeholder?",
+        "text": "Alle, die von einem Projekt etwas gewinnen oder verlieren können. Frag früh nach ihnen, nicht erst im Lenkungskreis.",
+        "zeilen": [
+          { "k": "Quelle", "v": "Seminarskript Projektleitung, Seite 14 (erfundenes Beispiel)" },
+          { "k": "Frage", "v": "Wer kann dein Projekt beeinflussen oder ist davon betroffen? Nenne zwei Beispiele aus einem Projekt, das du kennst." },
+          { "k": "Grundlagen dafür", "v": "Projektauftrag" },
+          { "k": "Baut darauf auf", "v": "Kommunikationsplan" },
+          { "k": "Status", "v": "Entwurf → freigegeben" }
+        ]
+      }
+    },
+    "ablauf": {
+      "h3": "Lernkarten aus eigenen Notizen erstellen: drei Schritte",
+      "items": [
+        {
+          "titel": "Obsidian-Notizen, Dateien oder Wikipedia-Seiten holen",
+          "text": "Du schreibst in Obsidian? Dann holst du deine Notizen als Entwurf für Lernkarten herüber. Dateien und Wikipedia-Seiten gehen auch. Vor dem Import siehst du, was neu ist und was sich ändert."
+        },
+        {
+          "titel": "Zu Karten machen",
+          "text": "Aus dem Entwurf machst du Karten: ein Gedanke pro Karte, die Quelle dabei, eine Frage dazu. Verweise setzt du selbst, oder plinyoo übernimmt das."
+        },
+        {
+          "titel": "Freigeben",
+          "text": "Neue Karten aus Obsidian kommen als Entwurf an. Lernende sehen sie erst, wenn du sie freigibst."
+        }
+      ]
+    },
+    "ansehen": {
+      "vor": "Erst ansehen, dann entscheiden? ",
+      "link": "Spiel das Thema zu Dalrymples „Anarchie“ durch.",
+      "nach": " Ohne Anmeldung. Das Thema stammt aus einem Buch, nicht aus Trainerunterlagen. Der Aufbau der Karten ist derselbe.",
+      "href": "/buch/dalrymple-anarchie/"
+    }
+  },
   "schritte": {
     "h2": "In drei Schritten zu deinem Thema",
     "items": [
       {
         "titel": "Karten erstellen",
-        "text": "Eine Karte, ein Gedanke, dazu Fragen. Du schreibst sie direkt in plinyoo oder holst Texte aus Dateien, Wikipedia-Seiten oder Obsidian. Mit Verweisen wie „Grundlagen dafür“ und „Baut darauf auf“ verbindest du die Karten zu einem Netz – oder plinyoo erledigt das für dich. Fasse Karten zu einem Thema zusammen und erstelle so ein Wissensuniversum."
+        "text": "Eine Karte, ein Gedanke, dazu Fragen. Du schreibst sie direkt in plinyoo oder holst Texte aus Dateien, Wikipedia-Seiten oder Obsidian. Mit Verweisen wie „Grundlagen dafür“ und „Baut darauf auf“ verbindest du die Karten zu einem Netz – oder plinyoo erledigt das für dich. Fasse Karten zu einem Thema zusammen und erstelle so ein Wissensuniversum.",
+        "verweis": {
+          "vor": "Wie das mit deinen Notizen aussieht, zeigt der Abschnitt ",
+          "link": "Lernkarten aus eigenem Wissen",
+          "nach": "."
+        }
       },
       {
         "titel": "Teilnehmende einladen",
@@ -125,6 +193,18 @@
         "a": "Ja, aus Dateien, Wikipedia-Seiten und Obsidian. Vor dem Import siehst du, was neu ist und was sich ändert. Neue Karten aus Obsidian kommen als Entwurf an; Lernende sehen sie erst, wenn du sie freigibst. Bilder übernimmt der Import aus Obsidian noch nicht."
       },
       {
+        "f": "Muss ich meine Notizen erst umschreiben?",
+        "a": "Nein. Du holst den Text so, wie er ist. Vor dem Import siehst du, was neu ist und was sich ändert. Die Karten kommen als Entwurf an, und du bearbeitest sie, bevor andere sie sehen. Bilder übernimmt der Import aus Obsidian noch nicht."
+      },
+      {
+        "f": "Kann ich Lernkarten aus eigenen Notizen auch nur für mich erstellen?",
+        "a": "Ja. Stell dein Thema auf „Privat“, dann ist es für dich allein. So lernst du mit deinen eigenen Notizen: Du beantwortest die Fragen und bekommst sie nach Plan wieder. Falsch beantwortete schon am nächsten Tag, richtig beantwortete nach einem Tag, dann nach sechs Tagen und danach in größeren Abständen. Das heißt Abstandswiederholung, englisch Spaced Repetition."
+      },
+      {
+        "f": "Ersetzen Lernkarten mein Seminar oder meine Erfahrung?",
+        "a": "Nein. Erfahrung, Urteil und Begleitung bleiben bei dir. Die Karten legen die Grundlage darunter: Teilnehmende können sich vorbereiten und finden danach alles wieder. Was du in einem Termin erklärst, zeigst und beurteilst, ersetzt keine Karte."
+      },
+      {
         "f": "Kann ich Inhalte nur für meine Gruppe freigeben?",
         "a": "Ja. Stell dein Thema auf „Nur für Follower“. Dann sehen es alle, die ihm folgen, mit den Karten, die auf „Nur für Follower“ oder „Öffentlich“ stehen. „Privat“ ist für dich allein."
       },
@@ -145,11 +225,37 @@
   "abschluss": {
     "h2": "Dein erstes Thema",
     "absaetze": [
+      "Du hast Unterlagen, die mehr verdienen als einen Ordner? Zeig uns dein erstes Thema.",
       "plinyoo ist im Aufbau. Du richtest dein erstes Thema gemeinsam mit uns ein, und was du dabei brauchst, bestimmt mit, was wir als Nächstes bauen.",
       "Du führst Gruppen, Seminare oder ein Team und willst sehen, wie dein Wissen als Thema aussieht? Frag Zugang an. Wir melden uns persönlich bei dir und laden dich aus der App ein."
     ],
     "cta": "Ich will dabei sein",
     "pilot": "Wir suchen Pilotpartner: ein Thema, eine Gruppe, ein überschaubarer Zeitraum."
+  },
+  "beratung": {
+    "href": "/lokale-ki-wissensdatenbank/",
+    "hinweis": "Vorbereitet in PR #62, im Entwurf V2 eingeschaltet. Der Bau bricht ab, wenn href gesetzt ist und die Seite in dist/ fehlt.",
+    "box": {
+      "h3": "Dein Wissen liegt noch in Ordnern?",
+      "text": "Bei viel Material, Scans oder Daten, die dein Haus nicht verlassen sollen, helfen wir dir beim Anfangen.",
+      "link": "Beratung für deine Wissensdatenbank ansehen"
+    },
+    "vertrauen": {
+      "vor": "Du willst, dass dein Material auf deinem eigenen Rechner bleibt? Dann zeigt dir die ",
+      "link": "Beratung zur lokalen KI-Wissensdatenbank",
+      "nach": ", wie das geht."
+    },
+    "faq": {
+      "nach": 7,
+      "f": "Kann ich mein Material auch von euch aufbereiten lassen?",
+      "vor": "Ja, als Beratung. Wir holen die Aussagen aus deinen PDFs, Folien und Mitschnitten und legen sie als Karten mit Quelle ab. Du gibst jede Karte frei, bevor andere sie sehen. ",
+      "link": "Mehr zur Beratung"
+    },
+    "abschluss": {
+      "vor": "Du hast mehr Material als Zeit? Sprich mit uns über die ",
+      "link": "Beratung zu deinem Wissensbestand",
+      "nach": "."
+    }
   },
   "footer": {
     "impressum": "Impressum",
