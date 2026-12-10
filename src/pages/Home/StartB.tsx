@@ -166,7 +166,7 @@ export default function StartB() {
         <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-white">
           <table className="w-full border-collapse text-left">
             <thead className="bg-surface-2 text-sm text-text-muted">
-              <tr><th scope="col" className="px-4 py-3 font-semibold sm:px-5">Funktion</th><th scope="col" className="w-32 px-4 py-3 font-semibold sm:px-5">Stand</th></tr>
+              <tr><th scope="col" className="px-4 py-3 font-semibold sm:px-5">Funktion</th><th scope="col" className="w-40 px-4 py-3 font-semibold sm:px-5">Stand</th></tr>
             </thead>
             <tbody className="divide-y divide-border">
               {FEATURES.zeilen.map((z) => (
