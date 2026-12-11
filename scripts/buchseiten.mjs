@@ -29,6 +29,9 @@ const mitEntwuerfen = process.env.BUCHSEITEN_DRAFT === '1';
 // content/seiten/fuer-trainer/de.json. Geprüft im gebauten HTML: tests/fuss-trainer-609.mjs.
 const TRAINER_HREF = '/fuer-trainer/';
 const TRAINER_TEXT = 'Für Trainer';
+// Einstieg im Fuß (t_01065eaa): die übrigen Punkte des Kopf-Menüs, Über uns und Kontakt. „Für Trainer“ bleibt der einzige Link
+// auf die Trainer-Seite (tests/fuss-trainer-609.mjs), darum steht „Für Kurator:innen“ hier nicht noch einmal.
+const FUSS_EINSTIEG = '<a href="/fuer-lernende/">Für Lernende</a><a href="/fuer-teams/">Für Teams</a><a href="/lokale-ki-wissensdatenbank/">Beratung</a><a href="/#ueber-mich">Über uns</a><a href="/kontakt/">Kontakt</a>';
 
 const esc = (s) =>
   String(s ?? '')
@@ -653,7 +656,7 @@ ${CSS}
 </div></section>
 </main>
 <footer><div class="wrap">
-  <a href="/">Startseite</a><a href="${TRAINER_HREF}">${TRAINER_TEXT}</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a>
+  <a href="/">Startseite</a><a href="${TRAINER_HREF}">${TRAINER_TEXT}</a>${FUSS_EINSTIEG}<a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a>
 </div></footer>
 </body>
 </html>
@@ -820,7 +823,7 @@ a.sozial{white-space:nowrap}
 @media(min-width:720px){.mehr-karte .mn-platz{display:inline-block;visibility:hidden}.mehr-karte .mn-platz::before{content:"Neu"}.mehr-liste{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.mehr-karte{flex-direction:column}.mehr-karte .mc{width:96px;height:144px}.mehr-karte .mc img,.mehr-karte .ohne{width:auto;max-width:96px;max-height:144px;object-fit:contain}.mehr-karte .ohne{width:96px}}
 footer{padding:22px 0 30px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 14px}
-footer a{color:var(--muted)}
+footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:768px){
 body{font-size:18px}
 .meta{font-size:16px}
@@ -1004,7 +1007,7 @@ ${weiterAbschnitt(b, sichtbar, alleSlugs, covers)}
 </main>
 
 <footer><div class="wrap">
-  <a href="/">plinyoo.com</a><a href="${TRAINER_HREF}">${TRAINER_TEXT}</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a><a class="sozial" href="${INSTA}" rel="noopener me" target="_blank" aria-label="Instagram: @plinyoo_path">${ICO_INSTA}Instagram</a><a class="sozial" href="${TWITTER}" rel="noopener me" target="_blank" aria-label="X (Twitter): @plinyoo_path">${ICO_X}X (Twitter)</a>
+  <a href="/">plinyoo.com</a><a href="${TRAINER_HREF}">${TRAINER_TEXT}</a>${FUSS_EINSTIEG}<a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a><a class="sozial" href="${INSTA}" rel="noopener me" target="_blank" aria-label="Instagram: @plinyoo_path">${ICO_INSTA}Instagram</a><a class="sozial" href="${TWITTER}" rel="noopener me" target="_blank" aria-label="X (Twitter): @plinyoo_path">${ICO_X}X (Twitter)</a>
 </div></footer>
 
 <script>
