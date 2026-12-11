@@ -117,3 +117,7 @@ jobs:
         env:
           PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
         run: npm run pruefung:menue-schliessen
+      - name: pruefung:karten-block-schliessen
+        env:
+          PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
+        run: npm run pruefung:karten-block-schliessen

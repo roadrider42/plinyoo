@@ -113,6 +113,9 @@ const NUR_DEUTSCH = [
   ['journey.ownTranslation', [NUR_DE_THEMEN, NUR_DE_HITZE, [WU, '{f.belegDe && (']]],
   // Wissensuniversum.tsx:491 -- Buchhinweis nur bei thema.buchUrl; buchUrl setzt nur buchThema (Z. 79)
   ...['journey.bookNote', 'journey.bookLink'].map((k) => [k, [NUR_DE_THEMEN, NUR_DE_HITZE, [WU, '{thema.buchUrl && ('], [WU, 'buchUrl: `/buch/']]]),
+  // Karten-Block mit Ausweg (Variante B, Notiz 30): Kopfleiste und Abschlusszeile stehen nur bei kompakt; kompakt setzt nur StartB,
+  // und HomePage.tsx zeigt StartB nur bei sprache === 'de'.
+  ...['journey.closeCards', 'journey.barAria', 'journey.barCount', 'journey.done'].map((k) => [k, [[WU, '{kompakt && ('], ['src/pages/Home/StartB.tsx', 'kompakt'], ['src/pages/Home/HomePage.tsx', "if (sprache === 'de') return variante.start === 'b' ? <StartB />"]]]),
 ];
 const ohneBeleg = [];
 for (const [k, belege] of NUR_DEUTSCH) {

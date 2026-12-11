@@ -5,7 +5,7 @@
 // content/buecher/*.json — nur Deutsch). Dieselbe Idee wie auf der Buchseite (scripts/buchseiten.mjs).
 // Texte kommen aus den Übersetzungen (journey.*). Sprachen ohne Karten zeigen den Abschnitt nicht.
 
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import dalrymple from '../../../content/buecher/dalrymple-anarchie.json';
@@ -215,8 +215,38 @@ function Universum({ thema, sichtbar, kompakt = false }: { thema: Thema; sichtba
   const [antworten, setAntworten] = useState<Record<string, Antwort>>({});
   const [offen, setOffen] = useState<number[]>([0]);
 
+  // Kartenliste auf der Startseite (kompakt): aufklappbarer Abschnitt mit Ausweg (Entscheidungsnotiz 30, Variante B).
+  // Weg und Antworten bleiben beim Schließen erhalten; ein Stern-Tipp öffnet die Liste wieder.
+  const listeId = useId();
+  const ueberschriftId = `${listeId}-titel`;
+  const ausloeser = useRef<HTMLButtonElement>(null);
+  const ueberschrift = useRef<HTMLHeadingElement>(null);
+  const fokusZiel = useRef<'liste' | 'ausloeser' | null>(null);
+
   const cur = weg.length ? weg[weg.length - 1] : -1;
-  const zeigeListe = !kompakt || listeOffen || weg.length > 0;
+  const zeigeListe = !kompakt || listeOffen;
+  const oeffneListe = () => {
+    if (kompakt && !listeOffen) {
+      fokusZiel.current = 'liste';
+      setListeOffen(true);
+    }
+  };
+  const schliesseListe = (quelle: 'kopf' | 'ende' | 'esc') => {
+    fokusZiel.current = 'ausloeser';
+    setListeOffen(false);
+    ereignis('Karten geschlossen', { quelle });
+  };
+  // Nach dem Umschalten: Fokus und Sicht auf die Schaltfläche (zu) bzw. die Überschrift der Liste (auf, nur per Schaltfläche).
+  useEffect(() => {
+    const ziel = fokusZiel.current;
+    fokusZiel.current = null;
+    if (ziel === 'ausloeser' && !zeigeListe && ausloeser.current) {
+      ausloeser.current.focus({ preventScroll: true });
+      ausloeser.current.scrollIntoView({ block: 'center', behavior: 'auto' });
+    } else if (ziel === 'liste' && zeigeListe && ueberschrift.current) {
+      ueberschrift.current.focus({ preventScroll: true });
+    }
+  }, [zeigeListe]);
   const gekonnt = (i: number, a: Record<string, Antwort> = antworten) =>
     karten[i].fragen.every((_, j) => a[`${i}-${j}`]?.ok);
   const anzahlGekonnt = karten.filter((_, i) => gekonnt(i)).length;
@@ -233,6 +263,7 @@ function Universum({ thema, sichtbar, kompakt = false }: { thema: Thema; sichtba
     }
     setHinweis(null);
     setWeg(neu);
+    if (kompakt) setListeOffen(true);
     setOffen((o) => (o.includes(i) ? o : [...o, i]));
     if (!gemeldet) {
       setGemeldet(true);
@@ -358,20 +389,57 @@ function Universum({ thema, sichtbar, kompakt = false }: { thema: Thema; sichtba
         </p>
       </div>
 
-      {/* ENTWURF (t_30d0c428, V2): auf der Startseite bleibt die Kartenliste zu, bis jemand einen Stern antippt oder sie öffnet */}
+      {/* Startseite (kompakt): Die Kartenliste bleibt zu, bis jemand einen Stern antippt oder sie öffnet; sie hat einen Ausweg (Kopfleiste, Abschlusszeile, Escape). */}
       {!zeigeListe && (
         <p className="mt-6 text-center">
           <button
+            ref={ausloeser}
             type="button"
-            onClick={() => setListeOffen(true)}
+            aria-expanded={false}
+            aria-controls={listeId}
+            onClick={oeffneListe}
             className="inline-flex min-h-[48px] items-center rounded-lg border border-primary px-6 text-[0.95rem] font-semibold text-primary hover:bg-surface-2"
           >
             {t('journey.cardsTitle')} ↓
           </button>
         </p>
       )}
-      {zeigeListe && (<>
-      <h3 className="mt-12 font-sans text-xl font-semibold text-main-text sm:text-2xl">{t('journey.cardsTitle')}</h3>
+      {zeigeListe && (
+      <section
+        id={listeId}
+        aria-labelledby={ueberschriftId}
+        onKeyDown={(e) => {
+          if (kompakt && e.key === 'Escape') {
+            e.stopPropagation();
+            schliesseListe('esc');
+          }
+        }}
+      >
+      {kompakt && (
+        <div
+          role="group"
+          aria-label={String(t('journey.barAria'))}
+          className="sticky top-0 z-30 mt-10 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-b border-border bg-white/95 px-1 py-1 backdrop-blur"
+        >
+          <button
+            type="button"
+            onClick={() => schliesseListe('kopf')}
+            className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-lg px-3 font-semibold text-primary hover:bg-surface-2"
+          >
+            <span aria-hidden="true">✕</span>
+            {t('journey.closeCards')}
+          </button>
+          <span className="pr-2 text-sm text-text-muted">{t('journey.barCount', { n: anzahlGekonnt, total: n })}</span>
+        </div>
+      )}
+      <h3
+        id={ueberschriftId}
+        ref={ueberschrift}
+        tabIndex={-1}
+        className={`${kompakt ? 'mt-6' : 'mt-12'} font-sans text-xl font-semibold text-main-text outline-none sm:text-2xl`}
+      >
+        {t('journey.cardsTitle')}
+      </h3>
       <p className="mt-2 max-w-2xl text-text-muted">{t('journey.cardsLead')}</p>
       <p className="mt-4 font-semibold text-primary" aria-live="polite">
         {anzahlGekonnt === n
@@ -505,7 +573,20 @@ function Universum({ thema, sichtbar, kompakt = false }: { thema: Thema; sichtba
           );
         })}
       </div>
-      </>)}
+
+      {kompakt && (
+        <p className="mt-6 text-center">
+          <button
+            type="button"
+            onClick={() => schliesseListe('ende')}
+            className="inline-flex min-h-[48px] items-center rounded-lg border border-primary px-6 text-[0.95rem] font-semibold text-primary hover:bg-surface-2"
+          >
+            {t('journey.done')} ↑
+          </button>
+        </p>
+      )}
+      </section>
+      )}
 
       {thema.buchUrl && (
         <p className="mt-6 text-text-muted">
