@@ -183,7 +183,13 @@ function pruefe(id, bedingungen) {
   console.log(`${rot.length ? 'ROT  ' : 'GRUEN'} ${id}${rot.length ? ' -- ' + rot.join('; ') : ''}`);
 }
 
+// TEIL=<i>/<n>: nur jeder n-te Fall ab dem i-ten, damit die CI die Fälle auf n Jobs verteilen kann.
+const TEIL = (process.env.TEIL ?? '').match(/^(\d+)\/(\d+)$/)?.slice(1).map(Number) ?? null;
+if (process.env.TEIL && (!TEIL || TEIL[0] < 1 || TEIL[0] > TEIL[1])) nichtMessbar(`TEIL=${process.env.TEIL} ist keine Angabe der Form i/n mit 1 <= i <= n`);
+let fallNr = 0;
 async function fall(seite, ausgang) {
+  const nr = fallNr++;
+  if (TEIL && nr % TEIL[1] !== TEIL[0] - 1) return;
   // Ein Browser je Fall: in der Agentenschale laeuft Chromium nur mit
   // --single-process, und dann traegt ein Prozess verlaesslich nur eine Seite.
   const browser = await chromium.launch({ args: ['--single-process'] });

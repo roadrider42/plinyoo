@@ -93,27 +93,103 @@ jobs:
         env:
           KONTAKT_OHNE_SPOONUP: "1"
         run: npm run pruefung:kontakt-grenze
-      - name: Playwright und Chromium
-        run: |
-          npm install --no-save playwright@1.58.2
-          npx playwright install --with-deps chromium
-      - name: pruefung:kontaktformular
-        env:
-          PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
-        run: npm run pruefung:kontaktformular
       - name: pruefung:impressum-hrb
         run: npm run pruefung:impressum-hrb
       - name: pruefung:sitemap
         run: npm run pruefung:sitemap
-      - name: Bau (fuer pruefung:hydration)
+
+
+  # Schneller (Heiko 10.12.2026: "runter von den 35 Minuten"). Gemessen im Lauf 48590203395 (alles in einer Kette,
+  # 34 Min 4 s): kontaktformular 13 Min 40 s, Bau 34 s, hydration 19 Min 13 s, menue-schliessen 1 Min 48 s.
+  # Die Fälle der beiden langen Prüfungen sind voneinander unabhängig (je Fall ein eigener Browser) und laufen hier
+  # verteilt auf mehrere Jobs: TEIL=<i>/<n> (tests/hydration-609.mjs, tests/kontaktformular-483.mjs). Alle Teile zusammen
+  # sind genau alle Fälle. Kein Fall und keine Schwelle ist gelockert.
+  # Der Zweig main ist nicht geschützt (gh api .../protection: 404), kein Pflicht-Check heißt "kontakt".
+  kontaktformular:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: [1, 2, 3, 4]
+    name: kontaktformular ${{ matrix.teil }}/4
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "npm"
+      - name: Install dependencies
+        run: npm ci
+      - name: Playwright und Chromium
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: pruefung:kontaktformular (Teil ${{ matrix.teil }} von 4)
+        env:
+          PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
+          TEIL: ${{ matrix.teil }}/4
+        run: npm run pruefung:kontaktformular
+
+  menue:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Der Bau rechnet lastmod der Sitemap aus git log.
+          fetch-depth: 0
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "npm"
+      - name: Install dependencies
+        run: npm ci
+      - name: Playwright und Chromium
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Bau (fuer menue-schliessen)
         env:
           VITE_BASE: /
         run: npm run build
-      - name: pruefung:hydration
-        env:
-          PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
-        run: npm run pruefung:hydration
       - name: pruefung:menue-schliessen
         env:
           PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
         run: npm run pruefung:menue-schliessen
+
+  hydration:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: [1, 2, 3, 4, 5, 6]
+    name: hydration ${{ matrix.teil }}/6
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Der Bau rechnet lastmod der Sitemap aus git log.
+          fetch-depth: 0
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "npm"
+      - name: Install dependencies
+        run: npm ci
+      - name: Playwright und Chromium
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Bau (fuer pruefung:hydration)
+        env:
+          VITE_BASE: /
+        run: npm run build
+      - name: pruefung:hydration (Teil ${{ matrix.teil }} von 6)
+        env:
+          PLAYWRIGHT_MODUL: ${{ github.workspace }}/node_modules/playwright
+          TEIL: ${{ matrix.teil }}/6
+        run: npm run pruefung:hydration

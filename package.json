@@ -79,7 +79,8 @@
     "pruefung:faden-nur-deutsch": "node tests/faden-nur-deutsch-609.mjs",
     "pruefung:ansichten-en": "node tests/ansichten-en-609.mjs",
     "pruefung:zugang-hinweis": "node tests/zugang-hinweis-609.mjs",
-    "pruefung:menue-schliessen": "node tests/menue-schliessen-615.mjs"
+    "pruefung:menue-schliessen": "node tests/menue-schliessen-615.mjs",
+    "pruefungen:lokal": "bash scripts/pruefungen-lokal.sh"
   },
   "eslintConfig": {
     "extends": [
