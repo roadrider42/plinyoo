@@ -227,8 +227,10 @@ function kopfBody(t, alle) {
 }
 
 function fussBody() {
+  // Einstieg im Fuß (t_01065eaa): dieselben Punkte wie im Kopf, dazu „Über uns“ (Anker auf der Startseite) und Zugang.
+  const einstieg = NAV.map(([n, h]) => `<a href="${h}">${n}</a>`).join('') + '<a href="/#ueber-mich">Über uns</a><a href="/zugang/">Zugang anfragen</a>';
   return `<footer><div class="wrap">
-  <a href="/">plinyoo.com</a><a href="/mitmachen/">Mitmachen</a><a href="/investieren/">Investieren</a><a href="/kontakt/">Kontakt</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a>
+  ${einstieg}<a href="/">plinyoo.com</a><a href="/mitmachen/">Mitmachen</a><a href="/investieren/">Investieren</a><a href="/kontakt/">Kontakt</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/urheberrecht/">Urheberrecht</a>
 </div></footer>`;
 }
 

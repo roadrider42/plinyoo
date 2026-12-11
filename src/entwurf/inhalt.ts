@@ -14,6 +14,15 @@ export const NAV = [
   { label: 'Beratung', href: '/lokale-ki-wissensdatenbank/' },      // [Entwurf V2] Beratungs-Seite aus Vault 17, Adresse Arbeitsannahme
 ] as const;
 
+// Einstieg im Fuß (t_01065eaa): die Punkte des Kopf-Menüs plus „Über uns“ (Anker auf der Startseite) und Zugang. Nur Deutsch,
+// darum hier und nicht in translation.json (sonst melden die Sprachseiten deutsche Reste). Zweite Quelle: scripts/seiten-entwurf.mjs.
+export const FUSS_EINSTIEG = {
+  aria: 'Einstieg',
+  titel: 'Einstieg',
+  ueberUns: { label: 'Über uns', href: '/#ueber-mich' },
+  zugang: { label: 'Zugang anfragen', href: '/zugang/' },
+} as const;
+
 // V2 (Rückmeldung Heiko 10.12.2026): Wissensgraph früh auf der Startseite. Der Satz unter der Überschrift steht heute schon live (journey.subtitle).
 export const UNIVERSUM = {
   h2: 'Der Wissensgraph: dein Weg durch die Karten',                // [Entwurf]
