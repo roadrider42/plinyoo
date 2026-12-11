@@ -38,8 +38,8 @@ export const ANWENDUNGEN = {
       titel: 'Trainer:innen und Fachleute',                      // [Entwurf V4] auch Führungskräfte, die Wissen weitergeben
       untertitel: 'Aus Unterlagen werden Karten',
       text: 'Notizen, Folien und Skripte werden zu Karten mit Quelle und Fragen. Sie bleiben nach dem Seminar nutzbar.', // [Entwurf] nach /fuer-trainer/ (PR #62)
-      link: 'Mehr für Kurator:innen',
-      href: '/fuer-trainer/',
+      link: 'Wie aus Notizen Karten werden',
+      href: '/fuer-trainer/#lernkarten-aus-eigenem-wissen',
     },
     {
       titel: 'Betriebe mit viel Material',

@@ -65,7 +65,7 @@
     "h2": "Für wen das passt",
     "items": [
       { "titel": "Fach- und Ingenieurbetriebe", "text": "Dein Fachwissen aus Gutachten, Normen und Merkblättern wird auf deinem Rechner durchsuchbar, mit Fundstelle bei jeder Antwort." },
-      { "titel": "Trainer und Weiterbildungsanbieter", "text": "Dein gewachsenes Material wird zu geprüften Lernkarten mit Quelle, die du weiterverwenden kannst.", "verweis": { "link": "plinyoo für Trainer", "href": "/fuer-trainer/" } },
+      { "titel": "Trainer und Weiterbildungsanbieter", "text": "Dein gewachsenes Material wird zu geprüften Lernkarten mit Quelle, die du weiterverwenden kannst.", "verweis": { "link": "Wie aus Notizen Lernkarten werden", "href": "/fuer-trainer/#lernkarten-aus-eigenem-wissen" } },
       { "titel": "Kleine und mittlere Betriebe", "text": "Wie bei euch gearbeitet wird, steht nachvollziehbar auf Karten und ist abfragbar, ohne dass Betriebsdaten das Haus verlassen." }
     ]
   },

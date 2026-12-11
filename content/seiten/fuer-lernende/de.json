@@ -76,7 +76,7 @@
     "items": [
       { "rolle": "Allein", "titel": "Du suchst dir ein Thema", "text": "Du startest bei einer Karte, die dich interessiert, und gehst deinen Weg." },
       { "rolle": "Auf Einladung", "titel": "Jemand lädt dich ein", "text": "Eine Trainer:in oder Teamleitung holt dich in ein Thema. Du gehst trotzdem selbst durch die Karten, in deinem Tempo." },
-      { "rolle": "Mit eigenem Wissen", "titel": "Du schreibst selbst Karten", "text": "Dann übernimmst du die Aufgabe der Kurator:in. Wie das aussieht, steht auf der Seite für Kurator:innen.", "link": { "text": "Für Kurator:innen", "href": "/fuer-trainer/" } }
+      { "rolle": "Mit eigenem Wissen", "titel": "Du schreibst selbst Karten", "text": "Dann übernimmst du die Aufgabe der Kurator:in. Wie das aussieht, steht auf der Seite für Kurator:innen.", "link": { "text": "Wie aus Notizen Karten werden", "href": "/fuer-trainer/#lernkarten-aus-eigenem-wissen" } }
     ]
   },
   "abgrenzung": {
