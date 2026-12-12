@@ -49,6 +49,7 @@ export const ANWENDUNGEN = {
       text: 'Notizen, Folien und Skripte werden zu Karten mit Quelle und Fragen. Sie bleiben nach dem Seminar nutzbar.', // [Entwurf] nach /fuer-trainer/ (PR #62)
       link: 'Wie aus Notizen Karten werden',
       href: '/fuer-trainer/#lernkarten-aus-eigenem-wissen',
+      statisch: true,                                              // statische Seite außerhalb der App: einfacher Link, kein Router-Link (sonst leitet die Route * auf / um; Karte t_38b84890)
     },
     {
       titel: 'Betriebe mit viel Material',
@@ -56,6 +57,7 @@ export const ANWENDUNGEN = {
       text: 'Wir holen Aussagen aus PDFs, Scans und Gesprächsmitschnitten in belegte Bausteine. Auf Wunsch bleibt alles auf deinem Rechner.', // [Entwurf] nach Vault 17
       link: 'Zur Beratung',
       href: '/lokale-ki-wissensdatenbank/',
+      statisch: true,                                              // wie oben (Karte t_38b84890)
     },
     {
       titel: 'Neu im Team?',                                       // [Entwurf] Wortlaut aus Vault 02-marketing/32, 6.2; Linktext wie auf /fuer-teams/ (6.1)
