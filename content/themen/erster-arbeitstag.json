@@ -1,0 +1,263 @@
+{
+  "_quellen": "Entwurf aus Vault 02-marketing/32-anwendungsthema-a-der-erste-tag-ausarbeitung.md (Kanban t_3f1ed759, Heiko 12.12.2026: „Wir nehmen der erste Tag. Bitte als Beispiel auf eine eigene Unterseite ausarbeiten.“). Alle Belege am 12.12.2026 am Original geprüft (IHK-PDFs, gesetze-im-internet.de). NICHT freigegeben: Rechte an den IHK-Unterlagen (Frage 1), rechtliche Prüfung der Karten 4 bis 6 (Frage 2). Darum draft: true.",
+  "slug": "erster-arbeitstag",
+  "draft": true,
+  "pfad": "/thema/erster-arbeitstag/",
+  "stand": "2026-12-12",
+  "meta": {
+    "title": "Erster Arbeitstag: Was du wissen musst | plinyoo",
+    "description": "Krank melden, Pausen, Ansprechperson: zehn Lernkarten zum ersten Arbeitstag, jede mit Quelle und Frage. Geh deinen Weg durch das Thema."
+  },
+  "og": {
+    "zeile": "Anwendungsthema · Neu im Team",
+    "titel": "Was muss ich an meinem ersten Tag wissen?"
+  },
+  "hero": {
+    "eyebrow": "Anwendungsthema · Neu im Team",
+    "h1": "Was muss ich an meinem ersten Tag wissen?",
+    "lead": "Am Montag fängt jemand an. Wo finde ich was? Wen frage ich? Wie melde ich mich krank? Wie viel Pause steht mir zu? Hier liegen zehn Karten dazu. Jede nennt ihre Quelle und stellt eine Frage. Du spielst sie in deiner Reihenfolge durch.",
+    "kennzeichnung": "Das ist ein Beispiel für ein Thema in plinyoo. Die Karten fassen öffentliche Unterlagen in eigenen Worten zusammen. Sie ersetzen weder das Gespräch am ersten Tag noch eine Rechtsberatung. Die IHK zu Berlin ist an plinyoo nicht beteiligt."
+  },
+  "szenario": {
+    "h2": "Ein Montag, kurz vor neun",
+    "kennzeichnung": "Ein Gedankenspiel, keine echte Person und kein Kunde.",
+    "schritte": [
+      { "titel": "Vorher", "text": "Eine Teamleitung weiß: Heute fängt jemand an. Sie sieht die zehn Karten durch und überlegt, was bei euch anders gilt. An wen geht die Krankmeldung? Wann ist Pause? Wo liegt der Erste-Hilfe-Kasten?" },
+      { "titel": "Einladung", "text": "Die neue Kollegin bekommt vorab einen Link. Oder am Arbeitsplatz hängt ein QR-Code." },
+      { "titel": "Tag eins", "text": "Die Teamleitung begrüßt sie persönlich und zeigt ihr die Räume. Das ersetzt keine Karte. Danach liest die Neue in ihrer Reihenfolge, zum Beispiel „Wen frage ich?“, dann „Zugänge“, dann „Krank melden“. Bei jeder Karte beantwortet sie eine Frage." },
+      { "titel": "Woche eins", "text": "Sie fragt etwas, das es noch nicht gibt: „Wo parke ich?“ Die Teamleitung hält die Antwort als neue Karte fest." },
+      { "titel": "Nächstes Mal", "text": "Die nächste neue Person findet die ergänzten Karten vor. Die persönliche Begrüßung bleibt bei der Teamleitung." }
+    ],
+    "schluss": "Du brauchst kein Branchenwissen, um das zu verstehen. Jeder Betrieb hat neue Leute und stellt dieselben Grundfragen."
+  },
+  "netz": {
+    "h2": "So hängen die Karten zusammen",
+    "lead": "Jeder Stern ist eine Karte, jede Linie ein Verweis. Es gibt keine feste Reihenfolge. Die Teamleitung beginnt vielleicht bei „Krank melden“, die Neue bei „Wen frage ich?“. Tipp einen Stern an und geh von dort weiter.",
+    "titelSvg": "Netz aus zehn Karten zum ersten Arbeitstag"
+  },
+  "karten": {
+    "h2": "Probier es an den Karten aus",
+    "lead": "Öffne eine Karte hier oder tippe oben einen Stern an. Beantworte die Frage. Wer sie richtig beantwortet, lässt den Stern leuchten."
+  },
+  "eigene": {
+    "h2": "Bei euch gilt oft etwas anderes",
+    "text": "Das Gesetz sagt nicht, an wen du dich krankmeldest und auf welchem Weg. Das muss im Team stehen. So könnte eine eigene Karte von euch aussehen:",
+    "skizze": {
+      "label": "Skizze, keine echte Karte",
+      "titel": "Bei uns gilt: Krank melden",
+      "text": "[Wen rufst du an? Bis wann? Wo steht die Nummer? Was sagst du zu deinem Team?]",
+      "quelle": "[Eure Regel, zum Beispiel „Teamabsprache vom …“]"
+    },
+    "schluss": "Die Karten oben bleiben dieselben. Eure Karte kommt dazu und verweist auf „Krank melden“ und „Wen frage ich?“."
+  },
+  "warum": {
+    "h2": "Was das mit plinyoo zu tun hat",
+    "absaetze": [
+      "Hier siehst du, wie plinyoo Wissen ordnet: in kleine Bausteine, jeder mit Quelle und Frage, verknüpft zu einem Netz. Es gibt keinen Kurs, den alle in derselben Reihenfolge durcharbeiten. Wer neu ist, geht seinen eigenen Weg.",
+      "plinyoo ersetzt weder Führung noch Einarbeitung noch das Gespräch am ersten Tag. Es legt die Grundlage darunter: Was im Team gilt, steht an einer Stelle und bleibt nutzbar, auch für die nächste neue Person."
+    ]
+  },
+  "faq": [
+    { "f": "Ist das eine Vorlage zum Herunterladen?", "a": "Nein. Du bekommst keine Checkliste zum Abhaken, sondern Karten mit Quelle und Frage. Wer eine Vorlage sucht, findet sie bei der IHK zu Berlin, die wir als Quelle nennen." },
+    { "f": "Gilt das auch in Österreich oder der Schweiz?", "a": "Nein. Die Karten „Krank melden“, „Pausen“ und „Sicherheit“ beziehen sich auf deutsche Gesetze. Wir haben den Gesetzestext am 12.12.2026 abgerufen. Ob er später noch gilt, prüfst du am besten an der verlinkten Quelle." },
+    { "f": "Ist das Rechtsberatung?", "a": "Nein. Die Karten geben wieder, was im Gesetz steht. Für deinen Einzelfall frag eine Fachperson." },
+    { "f": "Woher stammen die Karten?", "a": "Aus öffentlichen Quellen: der Checkliste „Der erste Arbeitstag“ und dem Plan „Die ersten 14, 30 und 90 Tage“ der IHK zu Berlin sowie drei Gesetzen auf gesetze-im-internet.de. Jede Karte nennt ihre Quelle. Wir schreiben sie in eigenen Worten und zitieren nur kurze Sätze als Beleg." }
+  ],
+  "abschluss": {
+    "h2": "Du leitest ein Team und willst es für dein Thema?",
+    "text": "Dann bau mit uns dein eigenes Thema: Wissen, das bei euch gilt, als Karten mit Quelle und Frage. Wir melden uns persönlich bei dir.",
+    "cta": "Zugang als Wegbereiter:in anfragen"
+  },
+  "quellenListe": [
+    { "id": "ihk-checkliste", "text": "IHK zu Berlin: Onboarding-Checkliste „Der erste Arbeitstag“ (PDF, Stand 21. September 2026)", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+    { "id": "ihk-plan", "text": "IHK zu Berlin: Onboarding-Plan „Die ersten 14, 30 und 90 Tage“ (PDF, Stand 21. September 2026)", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211538/ee57470557df82f75a802dc5c0b16e64/-3-onboardingplan-data.pdf" },
+    { "id": "entgfg", "text": "§ 5 Entgeltfortzahlungsgesetz, Bundesministerium der Justiz, gesetze-im-internet.de", "url": "https://www.gesetze-im-internet.de/entgfg/__5.html" },
+    { "id": "arbzg", "text": "§ 4 Arbeitszeitgesetz, Bundesministerium der Justiz, gesetze-im-internet.de", "url": "https://www.gesetze-im-internet.de/arbzg/__4.html" },
+    { "id": "arbschg", "text": "§ 12 Arbeitsschutzgesetz, Bundesministerium der Justiz, gesetze-im-internet.de", "url": "https://www.gesetze-im-internet.de/arbschg/__12.html" }
+  ],
+  "kartenvoll": [
+    {
+      "slug": "ziel-erster-tag",
+      "kurz": "Was am Ende klar sein sollte",
+      "titel": "Was am Ende des ersten Tages klar sein sollte",
+      "karte": "Am ersten Tag muss niemand alles wissen. Drei Dinge sollten am Ende aber klar sein: Was ist meine Aufgabe? Was ist zunächst besonders wichtig? An wen wende ich mich, wenn ich nicht weiterweiß? Die IHK zu Berlin nennt das einen ersten sicheren Rahmen.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitt 7", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Welche drei Fragen sollte eine neue Person nach dem ersten Gespräch ungefähr beantworten können?",
+          "optionen": [
+            { "text": "Was ist meine Aufgabe? Was ist zunächst wichtig? An wen wende ich mich?", "ok": true, "fb": "Richtig. Das sind die drei Orientierungsfragen der Checkliste." },
+            { "text": "Wie ist die Firma entstanden? Wer sind die Gründer? Wie hoch ist der Umsatz?", "ok": false, "fb": "Das gehört nicht zu den drei Orientierungsfragen." },
+            { "text": "Wie wird man befördert? Wie hoch ist mein Bonus? Wann ist das nächste Fest?", "ok": false, "fb": "Auch das steht nicht unter den drei Fragen." }
+          ],
+          "beleg": "einen ersten sicheren Rahmen zu schaffen" }
+      ]
+    },
+    {
+      "slug": "nicht-alles-auf-einmal",
+      "kurz": "Nicht alles auf einmal",
+      "titel": "Nicht alles auf einmal",
+      "karte": "Am ersten Tag ist fast alles neu: Menschen, Räume, Abläufe. Wer zu viel erklärt, dem bleibt wenig hängen. Eine Frage hilft bei jeder Information: Braucht die neue Person das heute, oder reicht es nächste Woche? Wichtige Regeln gibt es zusätzlich schriftlich, damit man sie später nachlesen kann.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitte 3 und 6", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Welche Frage hilft zu entscheiden, was am ersten Tag erklärt wird?",
+          "optionen": [
+            { "text": "Braucht die Person das heute, oder reicht es nächste Woche?", "ok": true, "fb": "Richtig." },
+            { "text": "Was steht in unserer Liste noch offen?", "ok": false, "fb": "Nicht die Liste ist der Maßstab, sondern was die Person heute braucht." },
+            { "text": "Was hat die letzte neue Person alles gefragt?", "ok": false, "fb": "Die Checkliste fragt nach dem Bedarf von heute." }
+          ],
+          "beleg": "Braucht die neue Person das heute – oder reicht nächste Woche?" }
+      ]
+    },
+    {
+      "slug": "wen-frage-ich",
+      "kurz": "Wen frage ich?",
+      "titel": "Wen frage ich?",
+      "karte": "Viele neue Namen auf einmal bleiben selten hängen. Besser ist ein Satz dazu, wofür man die Person fragen kann. Außerdem braucht jede neue Person eine feste Ansprechperson, zum Beispiel eine Patin oder einen Paten. In größeren Teams hilft eine kleine Übersicht mit Name, Aufgabe und Zuständigkeit.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitt 4", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Was hilft einer neuen Person bei der Vorstellung des Teams am meisten?",
+          "optionen": [
+            { "text": "Zu jedem Namen sagen, wofür man die Person fragen kann.", "ok": true, "fb": "Richtig. So bekommt der Name einen Zusammenhang." },
+            { "text": "Alle Namen und Titel einmal vorlesen.", "ok": false, "fb": "Viele Namen auf einmal bleiben selten hängen." },
+            { "text": "Die Person selbst herausfinden lassen, wer wofür da ist.", "ok": false, "fb": "Die Checkliste sieht eine feste Ansprechperson vor." }
+          ],
+          "beleg": "Viele neue Namen auf einmal bleiben selten hängen." }
+      ]
+    },
+    {
+      "slug": "zugaenge-und-technik",
+      "kurz": "Zugänge und Technik",
+      "titel": "Zugänge und Technik: nur das Nötige",
+      "karte": "Anmeldung, E-Mail, Kalender und die wichtigsten Ablagen sollten am ersten Tag laufen. Es muss aber keine Software-Schulung sein. Zeig zuerst nur die Programme, die für die ersten Aufgaben nötig sind. Und sag, an wen man sich bei IT-Problemen wendet.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitt 5", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Was gehört zur Technik am ersten Tag?",
+          "optionen": [
+            { "text": "Anmeldung, E-Mail und die Programme für die ersten Aufgaben.", "ok": true, "fb": "Richtig." },
+            { "text": "Alle Programme des Hauses in einer Schulung.", "ok": false, "fb": "Der erste Tag muss keine komplette Software-Schulung sein." },
+            { "text": "Nichts, das klärt sich von selbst.", "ok": false, "fb": "Die Checkliste sieht vor, Anmeldung und Zugänge gemeinsam zu prüfen." }
+          ],
+          "beleg": "Der erste Tag muss keine komplette Software-Schulung sein." }
+      ]
+    },
+    {
+      "slug": "krank-melden",
+      "kurz": "Krank melden",
+      "titel": "Krank melden: Was gilt? (Deutschland)",
+      "karte": "Wer krank wird, muss dem Arbeitgeber unverzüglich Bescheid geben: dass er nicht arbeiten kann und wie lange es voraussichtlich dauert. Dauert die Krankheit länger als drei Kalendertage, braucht es eine ärztliche Bescheinigung, spätestens am nächsten Arbeitstag. Der Arbeitgeber darf sie auch früher verlangen. Für gesetzlich Versicherte regelt Absatz 1a das etwas anders: Sie müssen die Krankheit zu denselben Zeitpunkten ärztlich feststellen lassen. Der Gesetzestext nennt keinen Weg (Anruf, Nachricht) und keine Person. Wie und bei wem du dich meldest, muss im Team geklärt sein.",
+      "hinweis": "Gesetzestext abgerufen am 12.12.2026. Die Karte nennt nur den Kern, der Paragraf hat Sonderfälle (zum Beispiel Auslandsaufenthalt). Keine Rechtsberatung.",
+      "quelle": { "id": "entgfg", "kurz": "§ 5 Entgeltfortzahlungsgesetz", "titel": "§ 5 Entgeltfortzahlungsgesetz (Anzeige- und Nachweispflichten)", "herausgeber": "Bundesministerium der Justiz, gesetze-im-internet.de", "abgerufen": "12.12.2026", "url": "https://www.gesetze-im-internet.de/entgfg/__5.html" },
+      "fragen": [
+        { "frage": "Wie schnell muss eine Krankmeldung beim Arbeitgeber sein?",
+          "optionen": [
+            { "text": "Unverzüglich, mit der voraussichtlichen Dauer.", "ok": true, "fb": "Richtig." },
+            { "text": "Erst nach drei Tagen, zusammen mit dem Attest.", "ok": false, "fb": "Die Bescheinigung kommt erst bei mehr als drei Kalendertagen. Mitteilen musst du sofort." },
+            { "text": "Am Ende der Woche.", "ok": false, "fb": "Das Gesetz sagt „unverzüglich“." }
+          ],
+          "beleg": "unverzüglich mitzuteilen" },
+        { "frage": "Ab wann braucht es eine ärztliche Bescheinigung?",
+          "optionen": [
+            { "text": "Wenn die Krankheit länger als drei Kalendertage dauert. Der Arbeitgeber darf sie früher verlangen.", "ok": true, "fb": "Richtig." },
+            { "text": "Immer ab dem ersten Tag.", "ok": false, "fb": "Das Gesetz nennt die Grenze „länger als drei Kalendertage“, erlaubt dem Arbeitgeber aber, früher zu fragen." },
+            { "text": "Nie, wenn man angerufen hat.", "ok": false, "fb": "Der Anruf ersetzt die Bescheinigung nicht." }
+          ],
+          "beleg": "länger als drei Kalendertage" }
+      ]
+    },
+    {
+      "slug": "pausen",
+      "kurz": "Pausen",
+      "titel": "Pausen: Wie viel mindestens?",
+      "karte": "Das Arbeitszeitgesetz verlangt Pausen, die vorher feststehen: mindestens 30 Minuten bei mehr als sechs bis zu neun Stunden Arbeit, mindestens 45 Minuten bei mehr als neun Stunden. Man darf sie in Stücke von mindestens 15 Minuten teilen. Länger als sechs Stunden am Stück ohne Pause arbeiten ist nicht erlaubt. Die Karte gilt für Erwachsene. Für Jugendliche unter 18 gilt ein anderes Gesetz, das hier nicht behandelt wird.",
+      "hinweis": "Gesetzestext abgerufen am 12.12.2026. Keine Rechtsberatung.",
+      "quelle": { "id": "arbzg", "kurz": "§ 4 Arbeitszeitgesetz", "titel": "§ 4 Arbeitszeitgesetz (Ruhepausen)", "herausgeber": "Bundesministerium der Justiz, gesetze-im-internet.de", "abgerufen": "12.12.2026", "url": "https://www.gesetze-im-internet.de/arbzg/__4.html" },
+      "fragen": [
+        { "frage": "Wie viel Pause steht dir bei einem Arbeitstag von acht Stunden mindestens zu?",
+          "optionen": [
+            { "text": "30 Minuten, auch in zwei Teilen zu je 15 Minuten.", "ok": true, "fb": "Richtig." },
+            { "text": "15 Minuten.", "ok": false, "fb": "15 Minuten ist die kleinste Teilung, nicht die Mindestdauer." },
+            { "text": "45 Minuten.", "ok": false, "fb": "45 Minuten gelten erst bei mehr als neun Stunden." }
+          ],
+          "beleg": "mindestens 30 Minuten bei einer Arbeitszeit von mehr als sechs bis zu neun Stunden" }
+      ]
+    },
+    {
+      "slug": "sicherheit-vor-der-ersten-arbeit",
+      "kurz": "Sicherheit zuerst",
+      "titel": "Sicherheit: Was vor der ersten Arbeit besprochen wird",
+      "karte": "Bevor jemand mit der Arbeit beginnt, muss der Arbeitgeber ihn über Sicherheit und Gesundheitsschutz unterweisen, in der Arbeitszeit und bezogen auf den konkreten Arbeitsplatz. Das Gesetz nennt das Unterweisung. Am ersten Tag gehört dazu auch, Erste-Hilfe-Material und Notausgänge zu zeigen. Was bei euch genau gilt, ist Sache eures Betriebs.",
+      "hinweis": "Gesetzestext abgerufen am 12.12.2026. Keine Rechtsberatung.",
+      "quelle": { "id": "arbschg", "kurz": "§ 12 Arbeitsschutzgesetz", "titel": "§ 12 Arbeitsschutzgesetz (Unterweisung)", "herausgeber": "Bundesministerium der Justiz, gesetze-im-internet.de", "abgerufen": "12.12.2026", "url": "https://www.gesetze-im-internet.de/arbschg/__12.html" },
+      "fragen": [
+        { "frage": "Wann muss die Unterweisung bei einer Neueinstellung stattfinden?",
+          "optionen": [
+            { "text": "Bei der Einstellung, bevor die Person mit der Tätigkeit beginnt.", "ok": true, "fb": "Richtig." },
+            { "text": "Im ersten Jahr, wenn Zeit ist.", "ok": false, "fb": "Das Gesetz verlangt sie vor Aufnahme der Tätigkeit." },
+            { "text": "Nur wenn die Person danach fragt.", "ok": false, "fb": "Der Arbeitgeber muss unterweisen." }
+          ],
+          "beleg": "vor Aufnahme der Tätigkeit der Beschäftigten" }
+      ]
+    },
+    {
+      "slug": "erste-aufgabe",
+      "kurz": "Die erste Aufgabe",
+      "titel": "Die erste Aufgabe",
+      "karte": "Nur zuhören und Informationen aufnehmen ist anstrengend. Eine kleine, konkrete Aufgabe hilft, selbst ins Tun zu kommen. Eine gute erste Aufgabe ist überschaubar, sinnvoll, ohne großes Vorwissen lösbar und nah an der späteren Tätigkeit. Sie muss nichts beweisen und soll keine reine Beschäftigung sein. Dazu gehören: Das Ziel ist erklärt, die Infos liegen bereit, jemand ist für Rückfragen da, und es ist genug Zeit eingeplant.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitt 8", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Was macht eine gute erste Aufgabe aus?",
+          "optionen": [
+            { "text": "Sie ist überschaubar, sinnvoll und ohne großes Vorwissen lösbar.", "ok": true, "fb": "Richtig." },
+            { "text": "Sie ist schwer genug, um zu zeigen, was die Person kann.", "ok": false, "fb": "Die erste Aufgabe muss nichts beweisen." },
+            { "text": "Hauptsache, die Person ist beschäftigt.", "ok": false, "fb": "Sie soll kein Beschäftigungsauftrag sein." }
+          ],
+          "beleg": "überschaubar, sinnvoll, ohne großes Vorwissen lösbar und nah an der zukünftigen Tätigkeit" }
+      ]
+    },
+    {
+      "slug": "ende-des-ersten-tages",
+      "kurz": "Der Abschluss des Tages",
+      "titel": "Der erste Tag endet nicht mit „Bis morgen“",
+      "karte": "Plant am Ende des ersten Tages 10 bis 15 Minuten ein. Drei Fragen reichen: Wie war dein erster Tag? Was ist noch unklar oder hat dir gefehlt? Was brauchst du für morgen? So merkt ihr früh, was fehlt, und die neue Person sieht: Rückfragen sind erwünscht.",
+      "quelle": { "id": "ihk-checkliste", "kurz": "Checkliste „Der erste Arbeitstag“ (IHK zu Berlin)", "titel": "Onboarding-Checkliste „Der erste Arbeitstag“, Abschnitt 11", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211534/3eb14d50de12795c6a8136eaa88de98d/-2-checkliste-erster-arbeitstag-data.pdf" },
+      "fragen": [
+        { "frage": "Wie lang sollte der kurze Austausch am Ende des ersten Tages sein?",
+          "optionen": [
+            { "text": "Etwa 10 bis 15 Minuten.", "ok": true, "fb": "Richtig." },
+            { "text": "Gar nicht, der Tag endet mit Feierabend.", "ok": false, "fb": "Die Checkliste empfiehlt einen kurzen Austausch." },
+            { "text": "Eine Stunde mit Präsentation.", "ok": false, "fb": "Es soll ein kurzer Austausch sein." }
+          ],
+          "beleg": "Reservieren Sie etwa 10 bis 15 Minuten für einen kurzen Austausch." }
+      ]
+    },
+    {
+      "slug": "erste-14-30-90-tage",
+      "kurz": "Die ersten 14, 30, 90 Tage",
+      "titel": "Die ersten 14, 30 und 90 Tage",
+      "karte": "Der erste Tag ist der Anfang der Einarbeitung, nicht das Ende. Die IHK zu Berlin schlägt drei Zwischenstände vor. Nach 14 Tagen: Ist die Person gut angekommen und hat sie alles, was sie braucht? Nach 30 Tagen: Wird sie sicherer und übernimmt erste Aufgaben selbstständig? Nach 90 Tagen: Wie lief die Einarbeitung, und was sind die nächsten Ziele? Tipp: Die Termine gleich zu Beginn in den Kalender eintragen.",
+      "quelle": { "id": "ihk-plan", "kurz": "Onboarding-Plan (IHK zu Berlin)", "titel": "Onboarding-Plan „Die ersten 14, 30 und 90 Tage“", "herausgeber": "IHK zu Berlin", "abgerufen": "12.12.2026", "url": "https://www.ihk.de/blueprint/servlet/resource/blob/7211538/ee57470557df82f75a802dc5c0b16e64/-3-onboardingplan-data.pdf" },
+      "fragen": [
+        { "frage": "Was wird beim Zwischenstand nach 30 Tagen gefragt?",
+          "optionen": [
+            { "text": "Wird die Person sicherer und übernimmt erste Aufgaben selbstständig?", "ok": true, "fb": "Richtig." },
+            { "text": "Ist die Person gut angekommen und hat alles, was sie braucht?", "ok": false, "fb": "Das ist die Frage nach 14 Tagen." },
+            { "text": "Wie ist die Einarbeitung insgesamt verlaufen?", "ok": false, "fb": "Das ist die Frage nach 90 Tagen." }
+          ],
+          "beleg": "Nach 30 Tagen: Wird sie zunehmend sicherer und kann erste Aufgaben selbstständig übernehmen?" }
+      ]
+    }
+  ],
+  "kanten": [
+    [0, 1, "Aus „drei Fragen“ folgt: nicht alles auf einmal"],
+    [0, 2, "„An wen wende ich mich?“ führt zu den Ansprechpersonen"],
+    [1, 3, "Nur das Nötige gilt auch für die Technik"],
+    [1, 4, "Was heute doch sein muss: die Krankmeldung"],
+    [1, 6, "Und die Sicherheit vor der ersten Arbeit"],
+    [2, 3, "Bei IT-Problemen: wen frage ich?"],
+    [3, 7, "Zugänge laufen, dann kommt die erste Aufgabe"],
+    [4, 5, "Zur Arbeitszeit gehören Krankmeldung und Pausen"],
+    [6, 7, "Erst die Sicherheit, dann die Aufgabe"],
+    [7, 8, "Nach der Aufgabe: das Gespräch zum Tagesende"],
+    [8, 9, "Vom ersten Tag zu den Zwischenständen"]
+  ]
+}
