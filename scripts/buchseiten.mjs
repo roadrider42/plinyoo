@@ -782,7 +782,8 @@ ol.karten li{margin:4px 0}
 .stand{font-weight:600;color:var(--graphite);margin:0 0 14px}
 #kartenliste{display:grid;gap:10px}
 .app-weiter-satz{margin:20px 0 0}
-.app-weiter{margin:10px 0 0}
+.app-weiter-satz a{padding:12px 2px;text-decoration:underline;text-underline-offset:2px}
+.app-weiter{margin:16px 0 0}
 details.kartek,details.kartek:first-of-type{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px}
 details.kartek[open]{padding-bottom:10px}
 details.kartek.gewaehlt{border-left:4px solid var(--amber)}
