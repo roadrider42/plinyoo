@@ -33,7 +33,7 @@ export const UNIVERSUM = {
 // V2: Anwendungsbeispiele wieder aufgenommen (standen auf der bisherigen Startseite und fehlten im Entwurf V1).
 export const ANWENDUNGEN = {
   h2: 'Anwendungsbeispiele',                                        // [vorhanden] examples.title
-  intro: 'Drei Situationen, in denen Wissen auf Karten liegt, die aufeinander verweisen.', // [Entwurf]
+  intro: 'Vier Situationen, in denen Wissen auf Karten liegt, die aufeinander verweisen.', // [Entwurf]
   schwerpunkt: {
     eyebrow: 'Schwerpunkt Gastronomie',                             // [Entwurf] Heiko: Thema Gastronomie intensivieren
     titel: 'SpoonUp für die Gastronomie',                           // [vorhanden] examples.spoonup.title
@@ -56,6 +56,14 @@ export const ANWENDUNGEN = {
       text: 'Wir holen Aussagen aus PDFs, Scans und Gesprächsmitschnitten in belegte Bausteine. Auf Wunsch bleibt alles auf deinem Rechner.', // [Entwurf] nach Vault 17
       link: 'Zur Beratung',
       href: '/lokale-ki-wissensdatenbank/',
+    },
+    {
+      titel: 'Neu im Team?',                                       // [Entwurf] Wortlaut aus Vault 02-marketing/32, 6.2; Linktext wie auf /fuer-teams/ (6.1)
+      untertitel: '',                                              // Datei 32 sieht keinen Untertitel vor
+      text: 'Am ersten Tag ist vieles offen: Wo finde ich was, wen frage ich, was gilt hier? Zehn Karten, jede mit Quelle.',
+      link: 'Die Karten durchspielen',
+      href: '/thema/erster-arbeitstag/',                          // eigene Adresse, kein Anker. ACHTUNG: Thema steht auf draft (404). Kachel erst zusammen mit dem Thema live (Karte t_3d90a173).
+      statisch: true,                                              // statische Seite außerhalb der App: einfacher Link, kein Router-Link
     },
   ],
   eigener: {

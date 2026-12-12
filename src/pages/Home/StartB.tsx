@@ -130,16 +130,25 @@ export default function StartB() {
                 {ANWENDUNGEN.schwerpunkt.link} &rarr;
               </span>
             </a>
-            {ANWENDUNGEN.weitere.map((w) => (
-              <div key={w.titel} className="flex flex-col rounded-2xl border border-border bg-white p-6">
-                <h3 className="font-sans text-lg font-semibold text-primary">{w.titel}</h3>
-                <p className="text-sm text-text-muted">{w.untertitel}</p>
-                <p className="mt-3 flex-grow leading-relaxed">{w.text}</p>
-                <SprachLink to={w.href} className="mt-4 flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-4 text-[0.95rem] font-semibold text-white hover:bg-primary/90">
-                  {w.link}
-                </SprachLink>
-              </div>
-            ))}
+            {ANWENDUNGEN.weitere.map((w, i) => {
+              // Bei ungerader Zahl füllt die letzte Kachel die Zeile, damit im Raster keine Lücke bleibt.
+              const breit = i === ANWENDUNGEN.weitere.length - 1 && ANWENDUNGEN.weitere.length % 2 === 1;
+              const knopf = `mt-4 flex min-h-[48px] items-center justify-center rounded-lg bg-primary px-4 text-[0.95rem] font-semibold text-white hover:bg-primary/90${breit ? ' md:mt-0 md:flex-none md:px-6' : ''}`;
+              return (
+                <div key={w.titel} className={`flex flex-col rounded-2xl border border-border bg-white p-6${breit ? ' md:col-span-2 md:flex-row md:items-center md:justify-between md:gap-6' : ''}`}>
+                  <div className="flex flex-grow flex-col">
+                    <h3 className="font-sans text-lg font-semibold text-primary">{w.titel}</h3>
+                    {w.untertitel ? <p className="text-sm text-text-muted">{w.untertitel}</p> : null}
+                    <p className="mt-3 flex-grow leading-relaxed">{w.text}</p>
+                  </div>
+                  {'statisch' in w && w.statisch ? (
+                    <a href={w.href} className={knopf}>{w.link}</a>
+                  ) : (
+                    <SprachLink to={w.href} className={knopf}>{w.link}</SprachLink>
+                  )}
+                </div>
+              );
+            })}
             <div className="flex flex-col rounded-2xl border border-dashed border-border-strong bg-white p-6 md:col-span-2 md:flex-row md:items-center md:justify-between md:gap-6">
               <div>
                 <h3 className="font-sans text-lg font-semibold text-primary">{ANWENDUNGEN.eigener.titel}</h3>

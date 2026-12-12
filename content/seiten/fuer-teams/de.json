@@ -67,6 +67,19 @@
       { "titel": "Wissen der Fachleute sichern", "text": "Eure Fachleute bringen ihr Wissen als Karten ein, mit Quelle und Fragen. So bleibt es nutzbar und lässt sich später ergänzen." }
     ]
   },
+  "ersterTag": {
+    "_quelle": "Wortlaut unverändert aus Vault 02-marketing/32, Abschnitt 6.1. Das Thema steht auf draft (content/themen/erster-arbeitstag.json): Dieser Abschnitt darf erst zusammen mit dem Thema live gehen (Karte t_3d90a173).",
+    "h2": "Neu im Team? Probier den ersten Tag aus.",
+    "intro": "Am ersten Tag ist vieles offen. Wo finde ich was? Wen frage ich? Was gilt hier? Wir haben zehn Karten dazu gebaut. Spiel sie durch und sieh, wie dein eigenes Thema aussehen kann.",
+    "punkte": [
+      "Jede Karte hat eine Quelle und eine Frage.",
+      "Die Karten verweisen aufeinander. Wer neu ist, geht seinen eigenen Weg.",
+      "Bei euch gilt oft etwas anderes. Das schreibst du als eigene Karte dazu."
+    ],
+    "kennzeichnung": "Die zehn Karten beruhen auf öffentlichen Quellen, nicht auf einem Betrieb. Sie ersetzen weder ein Gespräch am ersten Tag noch eine Rechtsberatung.",
+    "cta": "Die Karten durchspielen",
+    "href": "/thema/erster-arbeitstag/"
+  },
   "rollen": {
     "h2": "So teilt ihr die Aufgaben",
     "intro": "In plinyoo beschreiben Rollen Aufgaben. Sie müssen nicht auf verschiedene Personen verteilt sein.",
