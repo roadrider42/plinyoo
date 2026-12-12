@@ -1,0 +1,1845 @@
+{
+  "slug": "brown-das-merk-ich-mir",
+  "draft": false,
+  "nr": 20,
+  "kachelTitel": "Das merk ich mir! — Abrufen, Abstand, Wechsel",
+  "kachelText": "zu den Lernstrategien, die die Autoren beschreiben: Abrufen, Üben mit Abstand und abwechselnd üben, mit Wissensgraph und interaktiven Fragen.",
+  "symbol": "🧠",
+  "autor": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel",
+  "titel": "Das merk ich mir!",
+  "untertitel": "Erfolgreich lernen und für immer behalten mit der Make-it-stick-Methode",
+  "uebersetzer": "Imke Brodersen",
+  "verlag": "Goldmann",
+  "erschienen": "2019",
+  "isbn": "978-3-442-17850-6",
+  "leitfrage": "Welche Lernstrategien beschreiben die Autoren, und wie hängen sie zusammen?",
+  "einordnung": "",
+  "kartenIntro": "Alle 16 kannst du unten durchspielen.",
+  "karten": [
+    "Drei Grundgedanken",
+    "Mühe statt Sand",
+    "Geläufig, nicht gekonnt",
+    "Wiederlesen und Pauken",
+    "70 Prozent vergessen",
+    "Abrufen statt Wiederlesen",
+    "Zwei Vorteile des Abrufens",
+    "Schulquiz: 79 gegen 92",
+    "Tests mit eigener Antwort",
+    "Verzögertes Feedback",
+    "Üben mit Abstand",
+    "Die Lernkartei",
+    "Abwechselnd üben",
+    "Elaboration",
+    "Mentales Modell",
+    "Beispiel Dooley"
+  ],
+  "kartenStatus": "Jede Karte nennt ihre Quelle und hat drei Fragen.",
+  "verlagUrl": "https://www.penguin.de/buecher/peter-c-brown-das-merk-ich-mir-/taschenbuch/9783442178506",
+  "leseprobeUrl": "",
+  "amazonUrl": "",
+  "cover": "cover.jpg",
+  "coverCredit": "Cover: Goldmann Verlag",
+  "liveSeit": "2026-12-12",
+  "naechsteWoche": "",
+  "probeTitel": "Probier es an den Karten aus",
+  "graphTitel": "Der Wissensgraph zu den Lernstrategien",
+  "knoten": [
+    {
+      "slug": "lernen-drei-grundsaetze",
+      "titel": "Drei Grundgedanken"
+    },
+    {
+      "slug": "muehe-statt-sand",
+      "titel": "Mühe statt Sand"
+    },
+    {
+      "slug": "gefuehl-taeuscht-ueber-koennen",
+      "titel": "Geläufig, nicht gekonnt"
+    },
+    {
+      "slug": "wiederlesen-und-pauken",
+      "titel": "Wiederlesen und Pauken"
+    },
+    {
+      "slug": "vergessen-70-prozent",
+      "titel": "70 Prozent vergessen"
+    },
+    {
+      "slug": "abrufen-statt-wiederlesen",
+      "titel": "Abrufen statt Wiederlesen"
+    },
+    {
+      "slug": "abrufen-zwei-vorteile",
+      "titel": "Zwei Vorteile des Abrufens"
+    },
+    {
+      "slug": "quiz-sozialkunde-biologie",
+      "titel": "Schulquiz: 79 gegen 92"
+    },
+    {
+      "slug": "antwort-abverlangen",
+      "titel": "Tests mit eigener Antwort"
+    },
+    {
+      "slug": "verzoegertes-feedback",
+      "titel": "Verzögertes Feedback"
+    },
+    {
+      "slug": "verteiltes-ueben-intervall",
+      "titel": "Üben mit Abstand"
+    },
+    {
+      "slug": "leitner-lernkartei",
+      "titel": "Die Lernkartei"
+    },
+    {
+      "slug": "abwechselnd-ueben",
+      "titel": "Abwechselnd üben"
+    },
+    {
+      "slug": "elaboration-eigene-worte",
+      "titel": "Elaboration"
+    },
+    {
+      "slug": "mentales-modell-kernpunkte",
+      "titel": "Mentales Modell"
+    },
+    {
+      "slug": "dooley-playbook",
+      "titel": "Beispiel Dooley"
+    }
+  ],
+  "kanten": [
+    [
+      0,
+      1,
+      "verwandt"
+    ],
+    [
+      0,
+      2,
+      "verwandt"
+    ],
+    [
+      0,
+      3,
+      "verwandt"
+    ],
+    [
+      1,
+      6,
+      "verwandt"
+    ],
+    [
+      1,
+      12,
+      "verwandt"
+    ],
+    [
+      2,
+      3,
+      "verwandt"
+    ],
+    [
+      2,
+      12,
+      "verwandt"
+    ],
+    [
+      3,
+      4,
+      "verwandt"
+    ],
+    [
+      4,
+      5,
+      "verwandt"
+    ],
+    [
+      4,
+      10,
+      "verwandt"
+    ],
+    [
+      5,
+      6,
+      "verwandt"
+    ],
+    [
+      5,
+      7,
+      "verwandt"
+    ],
+    [
+      5,
+      8,
+      "verwandt"
+    ],
+    [
+      5,
+      10,
+      "verwandt"
+    ],
+    [
+      5,
+      15,
+      "verwandt"
+    ],
+    [
+      6,
+      8,
+      "verwandt"
+    ],
+    [
+      7,
+      8,
+      "verwandt"
+    ],
+    [
+      8,
+      9,
+      "verwandt"
+    ],
+    [
+      8,
+      11,
+      "verwandt"
+    ],
+    [
+      10,
+      11,
+      "verwandt"
+    ],
+    [
+      10,
+      12,
+      "verwandt"
+    ],
+    [
+      10,
+      15,
+      "verwandt"
+    ],
+    [
+      12,
+      15,
+      "verwandt"
+    ],
+    [
+      13,
+      14,
+      "verwandt"
+    ],
+    [
+      13,
+      15,
+      "verwandt"
+    ],
+    [
+      14,
+      15,
+      "verwandt"
+    ]
+  ],
+  "beitrag": {
+    "etikett": "",
+    "titel": "Noch einmal lesen oder sich abfragen? Was die Autoren über Lernstrategien schreiben",
+    "anreisser": "Laut Brown, Roediger und McDaniel zählen wiederholtes Lesen und intensives Trainieren zu den bevorzugten Lernstrategien. Die Karten stellen daneben, was die Autoren über Abrufen, Üben mit Abstand und Themenwechsel schreiben.",
+    "absaetze": [
+      "Der Autor Peter C. Brown (aus St. Paul, Minnesota) hat „Das merk ich mir!“ gemeinsam mit Henry L. Roediger III und Mark A. McDaniel geschrieben, zwei US-amerikanischen Gedächtnisforschern und Professoren für Psychologie an der Washington University in St. Louis. Die Karten dieser Seite stammen aus den Markierungen eines Lesers in der deutschen Ausgabe.",
+      "Nach den Autoren beruht ihr Buch auf drei Gedanken: Lernen ist nur von Nutzen, wenn das Gelernte bei Bedarf abrufbar ist; wir müssen unser Leben lang weiterlernen und uns erinnern; und Lernen ist eine erworbene Fähigkeit, deren optimale Strategien vielfach kontraintuitiv sind. Nach den Autoren verläuft der Lernprozess gründlicher und nachhaltiger, wenn er Mühe macht. Müheloses Lernen vergleichen sie mit dem Schreiben in den Sand: Heute ist es da, morgen verschwunden.",
+      "Wiederholtes Lesen und intensives Trainieren zählen nach den Autoren zu den bevorzugten Lernstrategien, sind aber ausgesprochen unproduktiv. Wer etwas immer wieder liest und übt, dem erscheine der Stoff bald geläufig, und das werde leicht mit Können verwechselt. Binnen kurzem sind nach den Autoren rund 70 Prozent von dem, was man kurz zuvor gehört oder gelesen hat, wieder vergessen; um besser zu lernen, komme es in erster Linie darauf an, den Vergessensprozess zu unterbrechen.",
+      "Schon ein einziges einfaches Lernquiz nach dem Lesen eines Textes verstärkt laut den Autoren den Lernerfolg mehr, als den Text noch einmal zu lesen. Als Beispiel schildern sie eine Schulstudie: Im Biologieunterricht der Stufe Acht wussten die Schüler in der Prüfung vom Stoff ohne Quiz im Durchschnitt 79 Prozent, vom Stoff mit Quiz 92 Prozent. Aktiver Zugriff auf Lerninhalte hat nach den Autoren zwei Vorteile: Man stellt fest, was man tatsächlich weiß, und das Gehirn festigt das Gedächtnis beim Abrufen. Tests, die eine eigene Antwort abverlangen, scheinen ihnen zufolge effektiver zu sein als simples Wiedererkennen; ein leicht verzögertes Feedback bleibe womöglich langfristig besser hängen als eine sofortige Rückmeldung.",
+      "Üben ist nach den Autoren deutlich effektiver, wenn zwischen den Trainingseinheiten ein zeitlicher Abstand liegt. Es muss so viel Zeit vergehen, dass das Vergessen bereits einsetzt, doch man darf noch nicht so viel vergessen haben, dass man praktisch von vorne anfangen muss. Als Beispiel nennen sie die Lernkartei des Publizisten Sebastian Leitner (1919 bis 1989) mit vier Fächern: Je besser man etwas kann, desto seltener muss man es üben. Themenwechsel lässt das Lernen laut den Autoren langsamer erscheinen als das wiederholte Üben derselben Sache und erzielt langfristig bessere Ergebnisse.",
+      "Elaboration bedeutet nach den Autoren, neuem Stoff Bedeutung zuzuweisen, indem man ihn mit eigenen Worten ausdrückt und mit dem verknüpft, was man bereits weiß. Menschen, die aus den Kernpunkten ein mentales Modell erstellen und es mit vorhandenem Wissen verknüpfen, meistern nach den Autoren komplexe Themen leichter. Mentale Modelle sind auch ein Thema im [[buch:der-almanach-von-naval-ravikant|„Almanach von Naval Ravikant“]] (zusammengestellt von Eric Jorgenson); dort sind sie kompakte Möglichkeiten, sich an das eigene Wissen zu erinnern. Das Beispiel von Vince Dooley (1932 bis 2022), Football-Trainer am College der University of Georgia, fassen die Autoren so zusammen, dass sein Team bewusstes Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration einbeziehe.",
+      "Unsere Einordnung: Die Karten stellen die Lernstrategien, die die Autoren beschreiben, in fünf Gruppen nebeneinander: Grundgedanken, Wiederlesen und Vergessen, Abrufen und Feedback, Abstände und Wechsel sowie Verknüpfen und Anwenden.",
+      "Wer die Karten durchspielt, kann erkunden, wie Abrufen, Abstand und Wechsel beim Lernen zusammenhängen."
+    ],
+    "autor": "Heiko Miertzsch",
+    "grundlage": "Aus den Markierungen eines Lesers in der deutschen Ausgabe des Buchs „Das merk ich mir!“; die Belege stehen im Wortlaut der Markierungen."
+  },
+  "kartenvoll": [
+    {
+      "slug": "lernen-drei-grundsaetze",
+      "kurz": "Drei Grundgedanken",
+      "titel": "Drei Grundgedanken zum Lernen",
+      "karte": "Nach den Autoren Peter C. Brown (Autor aus St. Paul, Minnesota), Henry L. Roediger III und Mark A. McDaniel (US-amerikanische Gedächtnisforscher, Professoren für Psychologie an der Washington University in St. Louis) beruht ihr Buch auf drei Gedanken. Erstens ist Lernen nur von Nutzen, wenn das Gelernte so gespeichert ist, dass es bei Bedarf abrufbar ist. Zweitens müssen wir unser Leben lang weiterlernen und uns erinnern. Drittens ist Lernen eine erworbene Fähigkeit, und die optimalen Lernstrategien sind vielfach kontraintuitiv, also dem ersten Eindruck entgegengesetzt.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was muss mit dem Gelernten geschehen, damit Lernen laut den Autoren von Nutzen ist?",
+          "beleg": "Erstens ist Lernen nur von Nutzen, wenn wir das Gelernte so abspeichern, dass es bei Bedarf abrufbar ist.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Es muss so abgespeichert sein, dass man es bei Bedarf abrufen kann",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist Lernen nur von Nutzen, wenn das Gelernte so gespeichert ist, dass es bei Bedarf abrufbar ist."
+            },
+            {
+              "text": "Es muss in einem Zug vollständig auswendig gelernt und danach abgehakt sein",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen nur von Nutzen, wenn das Gelernte so gespeichert ist, dass es bei Bedarf abrufbar ist."
+            },
+            {
+              "text": "Es muss durch häufiges Wiederlesen so vertraut sein, dass man es erkennt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen nur von Nutzen, wenn das Gelernte so gespeichert ist, dass es bei Bedarf abrufbar ist."
+            },
+            {
+              "text": "Es muss in einer Prüfung nachgewiesen worden sein, damit es dauerhaft gilt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen nur von Nutzen, wenn das Gelernte so gespeichert ist, dass es bei Bedarf abrufbar ist."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Jemand hält Lernen mit dem Ende der Schulzeit für abgeschlossen. Was sagen die Autoren?",
+          "beleg": "Zweitens müssen wir unser Leben lang weiterlernen und uns erinnern.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wir müssen unser Leben lang weiterlernen und uns erinnern",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren müssen wir unser Leben lang weiterlernen und uns erinnern."
+            },
+            {
+              "text": "Im Erwachsenenalter lernt man Neues erst nach einer langen Pause wieder gut",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren müssen wir unser Leben lang weiterlernen und uns erinnern."
+            },
+            {
+              "text": "Nach dem Berufseinstieg genügt die gesammelte Erfahrung, um sich zu erinnern",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren müssen wir unser Leben lang weiterlernen und uns erinnern."
+            },
+            {
+              "text": "Mit dem Abschluss von Ausbildung und Studium ist das Lernen weitgehend beendet",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren müssen wir unser Leben lang weiterlernen und uns erinnern."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Warum sind die besten Lernstrategien laut den Autoren nicht leicht zu erkennen?",
+          "beleg": "Und drittens ist Lernen eine erworbene Fähigkeit, und die optimalen Lernstrategien sind vielfach kontraintuitiv.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie setzen ein angeborenes Talent voraus, das viele Lernende nicht mitbringen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen eine erworbene Fähigkeit, und die optimalen Strategien sind vielfach kontraintuitiv."
+            },
+            {
+              "text": "Sie sind in der Fachliteratur so verstreut beschrieben, dass sie kaum auffallen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen eine erworbene Fähigkeit, und die optimalen Strategien sind vielfach kontraintuitiv."
+            },
+            {
+              "text": "Sie sind vielfach kontraintuitiv, also dem ersten Eindruck entgegengesetzt",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist Lernen eine erworbene Fähigkeit, und die optimalen Strategien sind vielfach kontraintuitiv."
+            },
+            {
+              "text": "Sie unterscheiden sich von Fach zu Fach so stark, dass keine Regel erkennbar ist",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Lernen eine erworbene Fähigkeit, und die optimalen Strategien sind vielfach kontraintuitiv."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "muehe-statt-sand",
+      "kurz": "Mühe statt Sand",
+      "titel": "Mühe beim Lernen: nicht in den Sand schreiben",
+      "karte": "Nach den Autoren verläuft der Lernprozess gründlicher und nachhaltiger, wenn er Mühe macht. Müheloses Lernen vergleichen sie mit dem Schreiben in den Sand: Heute ist es da, morgen verschwunden. Je mehr man um das neue Wissen ringt, desto länger und fester bleibt es im Gedächtnis. Selbsttests erscheinen den Autoren zufolge wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen; je mühsamer der Abruf, desto besser der Lernerfolg.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Womit vergleichen die Autoren müheloses Lernen?",
+          "beleg": "Müheloses Lernen ist, wie in den Sand zu schreiben – heute ist es da, morgen verschwunden.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Mit dem Schreiben in den Sand: heute ist es da, morgen verschwunden",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist müheloses Lernen wie das Schreiben in den Sand: heute ist es da, morgen verschwunden."
+            },
+            {
+              "text": "Mit einem Eintrag im Notizbuch: sorgfältig angelegt, aber später kaum gelesen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist müheloses Lernen wie das Schreiben in den Sand: heute ist es da, morgen verschwunden."
+            },
+            {
+              "text": "Mit einem Gespräch am Strand: leicht geführt und am nächsten Tag vergessen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist müheloses Lernen wie das Schreiben in den Sand: heute ist es da, morgen verschwunden."
+            },
+            {
+              "text": "Mit Wasser auf einem heißen Stein: es verdunstet, noch ehe man es spürt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist müheloses Lernen wie das Schreiben in den Sand: heute ist es da, morgen verschwunden."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was gilt für Wissen, um das man lange gerungen hat?",
+          "beleg": "Je mehr wir um das neue Wissen ringen, desto länger und fester bleibt es im Gedächtnis.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Es hängt nach kurzer Zeit kaum noch mit anderem Wissen zusammen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bleibt Wissen länger und fester im Gedächtnis, je mehr man darum ringt."
+            },
+            {
+              "text": "Es bleibt zwar länger, lässt sich aber schwerer wieder abrufen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bleibt Wissen länger und fester im Gedächtnis, je mehr man darum ringt."
+            },
+            {
+              "text": "Es bleibt länger und fester im Gedächtnis",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren bleibt Wissen länger und fester im Gedächtnis, je mehr man darum ringt."
+            },
+            {
+              "text": "Es wird schneller verstanden, aber nicht länger gespeichert",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bleibt Wissen länger und fester im Gedächtnis, je mehr man darum ringt."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Warum erscheinen Selbsttests laut den Autoren wenig verlockend?",
+          "beleg": "Selbsttests erscheinen wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen, aber wie gesagt: Je mühsamer der Abruf, desto besser der Lernerfolg.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie erfordern mehr Aufwand als nochmaliges Lesen",
+              "ok": true,
+              "fb": "Richtig: Selbsttests erscheinen den Autoren zufolge wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen."
+            },
+            {
+              "text": "Sie wirken in der Wiederholung schwächer als das gewohnte Durchlesen",
+              "ok": false,
+              "fb": "Falsch: Selbsttests erscheinen den Autoren zufolge wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen."
+            },
+            {
+              "text": "Sie verlangen Hilfsmittel, die nicht jedem Lernenden zur Verfügung stehen",
+              "ok": false,
+              "fb": "Falsch: Selbsttests erscheinen den Autoren zufolge wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen."
+            },
+            {
+              "text": "Sie setzen Vorwissen voraus, das Anfänger noch nicht mitbringen",
+              "ok": false,
+              "fb": "Falsch: Selbsttests erscheinen den Autoren zufolge wenig verlockend, weil sie mehr Aufwand erfordern als nochmaliges Lesen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gefuehl-taeuscht-ueber-koennen",
+      "kurz": "Geläufig, nicht gekonnt",
+      "titel": "Geläufig wirkt wie gekonnt: das eigene Lernen einschätzen",
+      "karte": "Nach den Autoren können wir schlecht beurteilen, wann wir gut lernen und wann nicht. Wer etwas immer wieder liest und übt, dem erscheint der Stoff bald geläufig, und das wird leicht mit Können verwechselt. Wissenschaftler bezeichnen die Leistungssteigerung beim Einüben einer neuen Fertigkeit als »momentane Stärke« und stellen ihr die »grundsätzliche Gewohnheitsstärke« gegenüber. Die Techniken, auf denen Letztere beruht, verlangsamen die erkennbaren Fortschritte.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was können wir laut den Autoren schlecht beurteilen?",
+          "beleg": "Wir können schlecht beurteilen, wann wir gut lernen und wann nicht.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wie viel Zeit wir insgesamt für das Lernen tatsächlich aufgewendet haben",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können wir schlecht beurteilen, wann wir gut lernen und wann nicht."
+            },
+            {
+              "text": "Ob andere Lernende bei gleichem Stoff schneller vorankommen als wir selbst",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können wir schlecht beurteilen, wann wir gut lernen und wann nicht."
+            },
+            {
+              "text": "Wann wir gut lernen und wann nicht",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren können wir schlecht beurteilen, wann wir gut lernen und wann nicht."
+            },
+            {
+              "text": "Welche Inhalte eines Fachs für spätere Prüfungen besonders wichtig sind",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können wir schlecht beurteilen, wann wir gut lernen und wann nicht."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was wird laut den Autoren leicht mit Können verwechselt?",
+          "beleg": "Wenn man etwas immer wieder liest und übt, erscheint einem der Stoff bald geläufig, und das wird leicht mit Können verwechselt.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Dass man dem Stoff beim ersten Lesen mit großer Mühe folgen konnte",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wird leicht mit Können verwechselt, dass der Stoff nach wiederholtem Lesen und Üben geläufig erscheint."
+            },
+            {
+              "text": "Dass einem der Stoff nach wiederholtem Lesen und Üben geläufig erscheint",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren wird leicht mit Können verwechselt, dass der Stoff nach wiederholtem Lesen und Üben geläufig erscheint."
+            },
+            {
+              "text": "Dass man den Stoff nach einer längeren Pause nur noch bruchstückhaft kennt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wird leicht mit Können verwechselt, dass der Stoff nach wiederholtem Lesen und Üben geläufig erscheint."
+            },
+            {
+              "text": "Dass man den Stoff verständlich erklären kann, aber Einzelheiten vergessen hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wird leicht mit Können verwechselt, dass der Stoff nach wiederholtem Lesen und Üben geläufig erscheint."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie wirken die Techniken der Gewohnheitsstärke auf die erkennbaren Fortschritte?",
+          "beleg": "Die Techniken, auf denen die Gewohnheitsstärke fußt – zeitlich versetztes, abwechslungsreiches Training zu unterschiedlichen Themen –, verlangsamen die erkennbaren Fortschritte",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie lassen die erkennbaren Fortschritte unverändert und stärken die Motivation",
+              "ok": false,
+              "fb": "Falsch: Die Techniken der Gewohnheitsstärke verlangsamen nach den Autoren die erkennbaren Fortschritte."
+            },
+            {
+              "text": "Sie verlangsamen die erkennbaren Fortschritte beim Üben",
+              "ok": true,
+              "fb": "Richtig: Die Techniken der Gewohnheitsstärke verlangsamen nach den Autoren die erkennbaren Fortschritte."
+            },
+            {
+              "text": "Sie beschleunigen die erkennbaren Fortschritte, bremsen aber das Langzeitgedächtnis",
+              "ok": false,
+              "fb": "Falsch: Die Techniken der Gewohnheitsstärke verlangsamen nach den Autoren die erkennbaren Fortschritte."
+            },
+            {
+              "text": "Sie machen die Fortschritte erst nach Monaten erkennbar und senken die Übungszeit",
+              "ok": false,
+              "fb": "Falsch: Die Techniken der Gewohnheitsstärke verlangsamen nach den Autoren die erkennbaren Fortschritte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wiederlesen-und-pauken",
+      "kurz": "Wiederlesen und Pauken",
+      "titel": "Wiederlesen, Markieren, Pauken: beliebt, aber unproduktiv",
+      "karte": "Nach den Autoren zählen wiederholtes Lesen und intensives Trainieren bei Lernenden aller Couleur zu den bevorzugten Lernstrategien, sind aber ausgesprochen unproduktiv. Unterstreichungen, farbiges Hervorheben und ausgiebiges Brüten über Aufzeichnungen gehören zu den bei weitem häufigsten Strategien. Das erneute Lesen eines Textes ist erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist; mehrfaches Lesen in rascher Folge nennen sie Zeitverschwendung, weil sinnvollere Strategien bei weniger Zeitaufwand rascher voranbrächten.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Lernstrategien sind laut den Autoren bei weitem die häufigsten?",
+          "beleg": "Unterstreichungen, farbiges Hervorheben und ausgiebiges Brüten über Aufzeichnungen und Texten zählen zu den bei weitem häufigsten Lernstrategien.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Karteikarten schreiben, Lerngruppen bilden und Inhalte mündlich erklären",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren zählen Unterstreichen, farbiges Hervorheben und Brüten über Aufzeichnungen zu den bei weitem häufigsten Strategien."
+            },
+            {
+              "text": "Unterstreichen, farbiges Hervorheben und Brüten über Aufzeichnungen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren zählen Unterstreichen, farbiges Hervorheben und Brüten über Aufzeichnungen zu den bei weitem häufigsten Strategien."
+            },
+            {
+              "text": "Sich selbst abfragen, Lückentexte ausfüllen und Aufgaben abwechselnd üben",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren zählen Unterstreichen, farbiges Hervorheben und Brüten über Aufzeichnungen zu den bei weitem häufigsten Strategien."
+            },
+            {
+              "text": "Zusammenfassungen schreiben, Lernpläne erstellen und Prüfungen durchspielen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren zählen Unterstreichen, farbiges Hervorheben und Brüten über Aufzeichnungen zu den bei weitem häufigsten Strategien."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wann ist das erneute Lesen eines Textes laut den Autoren sinnvoll?",
+          "beleg": "Das erneute Lesen eines Textes ist erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wenn man beim ersten Lesen viele Stellen unterstrichen und markiert hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist das erneute Lesen erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist."
+            },
+            {
+              "text": "Wenn die Lektüre besonders lang ist und viele neue Fachbegriffe enthält",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist das erneute Lesen erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist."
+            },
+            {
+              "text": "Wenn man gleich nach dem ersten Lesen noch einmal überfliegt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist das erneute Lesen erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist."
+            },
+            {
+              "text": "Wenn seit dem ersten Lesen eine längere Pause verstrichen ist",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist das erneute Lesen erst sinnvoll, wenn seit dem ersten Lesen eine längere Pause verstrichen ist."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Warum ist mehrfaches Lesen in rascher Folge laut den Autoren Zeitverschwendung?",
+          "beleg": "Mehrfaches Lesen in rascher Folge hingegen ist Zeitverschwendung, weil man mit sinnvolleren Strategien bei weniger Zeitaufwand rascher vorankäme.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Mehrfaches Lesen verlängert die Lernzeit so stark, dass Pausen entfallen müssen",
+              "ok": false,
+              "fb": "Falsch: Mehrfaches Lesen in rascher Folge nennen die Autoren Zeitverschwendung, weil sinnvollere Strategien bei weniger Aufwand rascher voranbringen."
+            },
+            {
+              "text": "Mit sinnvolleren Strategien käme man bei weniger Zeitaufwand rascher voran",
+              "ok": true,
+              "fb": "Richtig: Mehrfaches Lesen in rascher Folge nennen die Autoren Zeitverschwendung, weil sinnvollere Strategien bei weniger Aufwand rascher voranbringen."
+            },
+            {
+              "text": "Beim zweiten Lesen fällt dem Gehirn kaum noch auf, was inhaltlich neu ist",
+              "ok": false,
+              "fb": "Falsch: Mehrfaches Lesen in rascher Folge nennen die Autoren Zeitverschwendung, weil sinnvollere Strategien bei weniger Aufwand rascher voranbringen."
+            },
+            {
+              "text": "Der Stoff prägt sich beim schnellen Wiederholen schlechter ein als beim ersten Lesen",
+              "ok": false,
+              "fb": "Falsch: Mehrfaches Lesen in rascher Folge nennen die Autoren Zeitverschwendung, weil sinnvollere Strategien bei weniger Aufwand rascher voranbringen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vergessen-70-prozent",
+      "kurz": "70 Prozent vergessen",
+      "titel": "Rund 70 Prozent sind binnen kurzem vergessen",
+      "karte": "Nach den Autoren sind binnen kurzem rund 70 Prozent von dem, was wir kurz zuvor gehört oder gelesen haben, wieder vergessen. Danach verlangsamt sich die Kurve und fällt für die verbliebenen 30 Prozent weniger rasant. Das Fazit der Autoren: Um besser zu lernen, kommt es in erster Linie darauf an, den Vergessensprozess zu unterbrechen. Bewusstes Abrufen unterstützt dabei das Gedächtnis und unterbricht das Vergessen.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welcher Anteil des kurz zuvor Gehörten oder Gelesenen ist binnen kurzem wieder vergessen?",
+          "beleg": "Binnen kurzem sind rund 70 Prozent von dem, was wir kurz zuvor gehört oder gelesen haben, wieder vergessen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Rund 70 Prozent",
+              "ok": true,
+              "fb": "Richtig: Binnen kurzem sind nach den Autoren rund 70 Prozent des kurz zuvor Gehörten oder Gelesenen wieder vergessen."
+            },
+            {
+              "text": "Rund 30 Prozent",
+              "ok": false,
+              "fb": "Falsch: Binnen kurzem sind nach den Autoren rund 70 Prozent des kurz zuvor Gehörten oder Gelesenen wieder vergessen."
+            },
+            {
+              "text": "Rund 50 Prozent",
+              "ok": false,
+              "fb": "Falsch: Binnen kurzem sind nach den Autoren rund 70 Prozent des kurz zuvor Gehörten oder Gelesenen wieder vergessen."
+            },
+            {
+              "text": "Rund 90 Prozent",
+              "ok": false,
+              "fb": "Falsch: Binnen kurzem sind nach den Autoren rund 70 Prozent des kurz zuvor Gehörten oder Gelesenen wieder vergessen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Worauf kommt es beim besseren Lernen laut den Autoren in erster Linie an?",
+          "beleg": "Um besser zu lernen, kommt es in erster Linie darauf an, den Vergessensprozess zu unterbrechen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Den Vergessensprozess zu unterbrechen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren kommt es beim besseren Lernen in erster Linie darauf an, den Vergessensprozess zu unterbrechen."
+            },
+            {
+              "text": "Den Stoff schon beim ersten Mal vollständig zu verstehen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kommt es beim besseren Lernen in erster Linie darauf an, den Vergessensprozess zu unterbrechen."
+            },
+            {
+              "text": "Möglichst viel Stoff in kurzer Zeit aufzunehmen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kommt es beim besseren Lernen in erster Linie darauf an, den Vergessensprozess zu unterbrechen."
+            },
+            {
+              "text": "Die tägliche Lernzeit so weit wie möglich auszudehnen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kommt es beim besseren Lernen in erster Linie darauf an, den Vergessensprozess zu unterbrechen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was unterbricht laut den Autoren das Vergessen?",
+          "beleg": "Bewusstes Abrufen unterstützt das Gedächtnis und unterbricht das Vergessen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Bewusstes Abrufen",
+              "ok": true,
+              "fb": "Richtig: Bewusstes Abrufen unterstützt nach den Autoren das Gedächtnis und unterbricht das Vergessen."
+            },
+            {
+              "text": "Eine möglichst lange Lernpause unmittelbar nach dem Lesen",
+              "ok": false,
+              "fb": "Falsch: Bewusstes Abrufen unterstützt nach den Autoren das Gedächtnis und unterbricht das Vergessen."
+            },
+            {
+              "text": "Häufiges Unterstreichen der wichtigsten Textstellen",
+              "ok": false,
+              "fb": "Falsch: Bewusstes Abrufen unterstützt nach den Autoren das Gedächtnis und unterbricht das Vergessen."
+            },
+            {
+              "text": "Das aufmerksame Anhören eines Vortrags ohne eigene Notizen",
+              "ok": false,
+              "fb": "Falsch: Bewusstes Abrufen unterstützt nach den Autoren das Gedächtnis und unterbricht das Vergessen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abrufen-statt-wiederlesen",
+      "kurz": "Abrufen statt Wiederlesen",
+      "titel": "Abrufen statt Wiederlesen: Tests als Lernmethode",
+      "karte": "Nach den Autoren verstärkt schon ein einziges einfaches Lernquiz nach dem Lesen eines Textes oder dem Anhören eines Vortrags den Lernerfolg und die Erinnerung mehr, als den Text noch einmal zu lesen oder die eigenen Notizen durchzugehen. Betrachtet man Prüfungen nicht mehr nur als Messinstrument für das Gelernte, können Tests eine Lernmethode darstellen. Studien kamen laut den Autoren zu dem Ergebnis, dass aktives Erinnern das Gedächtnis stärkt und man umso mehr profitiert, je mehr man sich anstrengt.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was verstärkt den Lernerfolg laut den Autoren mehr, als einen Text noch einmal zu lesen?",
+          "beleg": "Schon ein einziges einfaches Lernquiz nach dem Lesen eines Textes oder dem Anhören eines Vortrags verstärkt den Lernerfolg und die Erinnerung mehr, als den Text noch einmal zu lesen oder die eigenen Notizen durchzugehen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Schon ein einziges einfaches Lernquiz nach dem Lesen des Textes",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren verstärkt schon ein einziges einfaches Lernquiz den Lernerfolg mehr als erneutes Lesen oder das Durchgehen der Notizen."
+            },
+            {
+              "text": "Eine zweite, besonders aufmerksame Lektüre mit farbigen Markierungen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verstärkt schon ein einziges einfaches Lernquiz den Lernerfolg mehr als erneutes Lesen oder das Durchgehen der Notizen."
+            },
+            {
+              "text": "Ein Vortrag zum selben Inhalt, den man sich ein zweites Mal anhört",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verstärkt schon ein einziges einfaches Lernquiz den Lernerfolg mehr als erneutes Lesen oder das Durchgehen der Notizen."
+            },
+            {
+              "text": "Eine gründliche Durchsicht der eigenen Notizen am folgenden Tag",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verstärkt schon ein einziges einfaches Lernquiz den Lernerfolg mehr als erneutes Lesen oder das Durchgehen der Notizen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche neue Möglichkeit eröffnet sich laut den Autoren, wenn Prüfungen nicht nur messen?",
+          "beleg": "stehen uns neue Möglichkeiten offen: Tests können eine Lernmethode darstellen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Tests können selbst als Lernmethode dienen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren können Tests eine Lernmethode darstellen, sobald man sie nicht mehr nur als Messinstrument betrachtet."
+            },
+            {
+              "text": "Tests können Zeugnisnoten ersetzen und von Lehrkräften seltener ausgewertet werden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können Tests eine Lernmethode darstellen, sobald man sie nicht mehr nur als Messinstrument betrachtet."
+            },
+            {
+              "text": "Tests lassen sich gemeinsam in Gruppen lösen und festigen den Stoff dadurch",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können Tests eine Lernmethode darstellen, sobald man sie nicht mehr nur als Messinstrument betrachtet."
+            },
+            {
+              "text": "Tests können den Unterricht verkürzen, da weniger Stoff erklärt werden muss",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können Tests eine Lernmethode darstellen, sobald man sie nicht mehr nur als Messinstrument betrachtet."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie hängt die Anstrengung beim aktiven Erinnern mit dem Nutzen zusammen?",
+          "beleg": "Studien kamen zu dem verblüffenden Ergebnis, dass aktives Erinnern (durch Prüfungen) tatsächlich das Gedächtnis stärkt, und je mehr man sich dabei anstrengt, desto mehr profitiert man davon.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Anstrengung spielt keine Rolle, entscheidend ist die Zahl der Abrufe",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren profitiert man vom aktiven Erinnern umso mehr, je mehr man sich dabei anstrengt."
+            },
+            {
+              "text": "Der Nutzen steigt bei geringer Anstrengung, bei hoher Anstrengung sinkt er",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren profitiert man vom aktiven Erinnern umso mehr, je mehr man sich dabei anstrengt."
+            },
+            {
+              "text": "Je mehr man sich dabei anstrengt, desto mehr profitiert man davon",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren profitiert man vom aktiven Erinnern umso mehr, je mehr man sich dabei anstrengt."
+            },
+            {
+              "text": "Je weniger man sich dabei anstrengt, desto sicherer bleibt das Gedächtnis gestärkt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren profitiert man vom aktiven Erinnern umso mehr, je mehr man sich dabei anstrengt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abrufen-zwei-vorteile",
+      "kurz": "Zwei Vorteile des Abrufens",
+      "titel": "Zwei Vorteile des aktiven Abrufens",
+      "karte": "Nach den Autoren hat aktiver Zugriff auf Lerninhalte zwei große Vorteile. Erstens stellt man dabei fest, was man tatsächlich weiß und was nicht, und kann an den Schwächen gezielter arbeiten. Zweitens konsolidiert, also festigt, das Gehirn das Gedächtnis, wenn wir das Gelernte abrufen; das stärkt die Verbindungen zu vorhandenem Wissen. Wer lernen möchte, sollte sich den Autoren zufolge regelmäßig selbst abfragen. Häufige, weniger relevante Lernkontrollen helfen zudem gegen Prüfungsangst, weil ihre Folgen über eine viel größere Spanne verteilt sind.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welchen ersten Vorteil hat der aktive Zugriff auf Lerninhalte laut den Autoren?",
+          "beleg": "Erstens stellen Sie dabei fest, was Sie tatsächlich wissen und was nicht. Damit wissen Sie, wo Ihre Schwächen liegen, und können an diesen Punkten gezielter arbeiten.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Man erkennt, welche Textstellen in der Prüfung wahrscheinlich abgefragt werden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stellt man beim aktiven Zugriff fest, was man tatsächlich weiß und was nicht, und kann gezielter an Schwächen arbeiten."
+            },
+            {
+              "text": "Man bemerkt, welche Lernzeiten am Tag für das eigene Gedächtnis günstig sind",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stellt man beim aktiven Zugriff fest, was man tatsächlich weiß und was nicht, und kann gezielter an Schwächen arbeiten."
+            },
+            {
+              "text": "Man erfährt, wie schnell andere Lernende denselben Stoff durcharbeiten können",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stellt man beim aktiven Zugriff fest, was man tatsächlich weiß und was nicht, und kann gezielter an Schwächen arbeiten."
+            },
+            {
+              "text": "Man stellt fest, was man tatsächlich weiß, und kann gezielter an Schwächen arbeiten",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren stellt man beim aktiven Zugriff fest, was man tatsächlich weiß und was nicht, und kann gezielter an Schwächen arbeiten."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was geschieht laut den Autoren im Gehirn, wenn wir Gelerntes abrufen?",
+          "beleg": "Zweitens konsolidiert das Gehirn das Gedächtnis, wenn wir das Gelernte abrufen. Das wiederum stärkt die Verbindungen zu vorhandenem Wissen und erleichtert uns die spätere Erinnerung.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Das Gehirn schaltet in einen Ruhezustand, in dem das Gedächtnis kaum arbeitet",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren konsolidiert das Gehirn das Gedächtnis, wenn wir Gelerntes abrufen, und stärkt damit die Verbindungen zu vorhandenem Wissen."
+            },
+            {
+              "text": "Das Gehirn löscht ungenutzte Verbindungen, damit neuer Stoff mehr Platz hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren konsolidiert das Gehirn das Gedächtnis, wenn wir Gelerntes abrufen, und stärkt damit die Verbindungen zu vorhandenem Wissen."
+            },
+            {
+              "text": "Das Gehirn legt eine zweite Kopie des Gelernten an, die später ausgelesen wird",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren konsolidiert das Gehirn das Gedächtnis, wenn wir Gelerntes abrufen, und stärkt damit die Verbindungen zu vorhandenem Wissen."
+            },
+            {
+              "text": "Das Gehirn konsolidiert, also festigt, das Gedächtnis",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren konsolidiert das Gehirn das Gedächtnis, wenn wir Gelerntes abrufen, und stärkt damit die Verbindungen zu vorhandenem Wissen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Warum helfen häufige, weniger relevante Lernkontrollen laut den Autoren gegen Prüfungsangst?",
+          "beleg": "Häufige, weniger relevante Lernkontrollen helfen zudem gegen Prüfungsangst, weil die Folgen über eine viel größere Spanne verteilt sind",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Aufgaben sind meist leichter, sodass Ängste gar nicht erst entstehen",
+              "ok": false,
+              "fb": "Falsch: Häufige, weniger relevante Lernkontrollen helfen nach den Autoren gegen Prüfungsangst, weil ihre Folgen über eine viel größere Spanne verteilt sind."
+            },
+            {
+              "text": "Die Folgen sind über eine viel größere Spanne verteilt",
+              "ok": true,
+              "fb": "Richtig: Häufige, weniger relevante Lernkontrollen helfen nach den Autoren gegen Prüfungsangst, weil ihre Folgen über eine viel größere Spanne verteilt sind."
+            },
+            {
+              "text": "Die Ergebnisse werden den Lernenden erst nach Wochen mitgeteilt",
+              "ok": false,
+              "fb": "Falsch: Häufige, weniger relevante Lernkontrollen helfen nach den Autoren gegen Prüfungsangst, weil ihre Folgen über eine viel größere Spanne verteilt sind."
+            },
+            {
+              "text": "Die Lehrkräfte bewerten solche Kontrollen grundsätzlich großzügiger",
+              "ok": false,
+              "fb": "Falsch: Häufige, weniger relevante Lernkontrollen helfen nach den Autoren gegen Prüfungsangst, weil ihre Folgen über eine viel größere Spanne verteilt sind."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "quiz-sozialkunde-biologie",
+      "kurz": "Schulquiz: 79 gegen 92",
+      "titel": "Kurze Quizze im Unterricht: 79 gegen 92 Prozent",
+      "karte": "Nach den Autoren lief ab 2006 eine Studie an einer Schule: Die Sozialkundelehrerin Patrice Bain zeigte sich aufgeschlossen, und Pooja Agarwal entwarf Tests mit Quizfragen, die etwa ein Drittel des Unterrichtsstoffs abfragen sollten. Bei den Quizeinheiten stand nichts auf dem Spiel, das Ergebnis hatte keinen Einfluss auf die Note. 2007 wurde die Studie auf den Biologieunterricht der Stufe Acht ausgeweitet. In der Prüfung wussten die Achtklässler vom Stoff ohne Quiz im Durchschnitt 79 Prozent (Note C+), vom Stoff mit Quiz 92 Prozent (Note A-). Der Testing-Effekt, also die Wirkung des Abfragens auf das Behalten, hielt bis zur Prüfung am Jahresende an, acht Monate später.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie viel Prozent des Stoffs mit Quiz wussten die Achtklässler im Durchschnitt?",
+          "beleg": "von dem Stoff mit Quiz hingegen 92 Prozent (Note A-).",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "79 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Achtklässler wussten nach den Autoren vom Stoff mit Quiz im Durchschnitt 92 Prozent, vom Stoff ohne Quiz 79 Prozent."
+            },
+            {
+              "text": "92 Prozent",
+              "ok": true,
+              "fb": "Richtig: Die Achtklässler wussten nach den Autoren vom Stoff mit Quiz im Durchschnitt 92 Prozent, vom Stoff ohne Quiz 79 Prozent."
+            },
+            {
+              "text": "97 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Achtklässler wussten nach den Autoren vom Stoff mit Quiz im Durchschnitt 92 Prozent, vom Stoff ohne Quiz 79 Prozent."
+            },
+            {
+              "text": "85 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die Achtklässler wussten nach den Autoren vom Stoff mit Quiz im Durchschnitt 92 Prozent, vom Stoff ohne Quiz 79 Prozent."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welchen Einfluss hatte das Ergebnis der Quizeinheiten auf die Note?",
+          "beleg": "Bei diesen Quizeinheiten stand nichts auf dem Spiel; das Ergebnis hatte keinen Einfluss auf die Note.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Keinen, denn bei den Quizeinheiten stand nichts auf dem Spiel",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren stand bei den Quizeinheiten nichts auf dem Spiel; das Ergebnis hatte keinen Einfluss auf die Note."
+            },
+            {
+              "text": "Es ging als Bonus in die Halbjahresnote ein, wenn es gut ausfiel",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stand bei den Quizeinheiten nichts auf dem Spiel; das Ergebnis hatte keinen Einfluss auf die Note."
+            },
+            {
+              "text": "Es zählte zu einem Drittel zur Note, damit die Schüler gerne mitmachten",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stand bei den Quizeinheiten nichts auf dem Spiel; das Ergebnis hatte keinen Einfluss auf die Note."
+            },
+            {
+              "text": "Es wurde der Lehrerin mitgeteilt, die danach die Note anpasste",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren stand bei den Quizeinheiten nichts auf dem Spiel; das Ergebnis hatte keinen Einfluss auf die Note."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie lange hielt der Effekt der Quizeinheiten laut den Autoren an?",
+          "beleg": "Der Testing-Effekt hielt bis zur Prüfung am Jahresende an (acht Monate später!)",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Bis zur Wiederholung des Quiz im folgenden Monat",
+              "ok": false,
+              "fb": "Falsch: Der Effekt der Quizeinheiten hielt nach den Autoren bis zur Prüfung am Jahresende an, acht Monate später."
+            },
+            {
+              "text": "Bis zur Klassenarbeit am Ende des jeweiligen Halbjahres",
+              "ok": false,
+              "fb": "Falsch: Der Effekt der Quizeinheiten hielt nach den Autoren bis zur Prüfung am Jahresende an, acht Monate später."
+            },
+            {
+              "text": "Bis zur Prüfung am Jahresende, acht Monate später",
+              "ok": true,
+              "fb": "Richtig: Der Effekt der Quizeinheiten hielt nach den Autoren bis zur Prüfung am Jahresende an, acht Monate später."
+            },
+            {
+              "text": "Bis zum Beginn des nächsten Schuljahres, drei Monate später",
+              "ok": false,
+              "fb": "Falsch: Der Effekt der Quizeinheiten hielt nach den Autoren bis zur Prüfung am Jahresende an, acht Monate später."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "antwort-abverlangen",
+      "kurz": "Tests mit eigener Antwort",
+      "titel": "Tests mit eigener Antwort und das Beispiel Schuh",
+      "karte": "Nach den Autoren scheinen Tests, die den Lernenden eine Antwort abverlangen, effektiver zu sein als simples Wiedererkennen. Genannt werden ein selbst formulierter Text, frei beantwortbare Fragen und das Üben mit Karteikarten; Wiedererkennen findet in Multiple-Choice- oder Richtig/Falsch-Aufgaben statt. Doch auch Multiple-Choice-Tests können laut den Autoren sehr hilfreich sein. In einem Beispiel verankert schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, das gewünschte Wort (Schuh) länger im Gedächtnis.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Art von Test scheint effektiver zu sein als simples Wiedererkennen?",
+          "beleg": "Tests, die den Lernenden eine Antwort abverlangen – ein selbst formulierter Text, frei beantwortbare Fragen oder auch das Üben mit Karteikarten –, scheinen effektiver zu sein als simples Wiedererkennen",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Tests mit vorgegebenen Antworten, die sich schnell und einheitlich auswerten lassen",
+              "ok": false,
+              "fb": "Falsch: Tests, die eine Antwort abverlangen, scheinen den Autoren zufolge effektiver zu sein als simples Wiedererkennen."
+            },
+            {
+              "text": "Tests, die den Lernenden eine eigene Antwort abverlangen",
+              "ok": true,
+              "fb": "Richtig: Tests, die eine Antwort abverlangen, scheinen den Autoren zufolge effektiver zu sein als simples Wiedererkennen."
+            },
+            {
+              "text": "Tests, die den Stoff in klarer Gliederung noch einmal vollständig vorlegen",
+              "ok": false,
+              "fb": "Falsch: Tests, die eine Antwort abverlangen, scheinen den Autoren zufolge effektiver zu sein als simples Wiedererkennen."
+            },
+            {
+              "text": "Tests mit Ankreuzfeldern, die nach dem Muster richtig oder falsch aufgebaut sind",
+              "ok": false,
+              "fb": "Falsch: Tests, die eine Antwort abverlangen, scheinen den Autoren zufolge effektiver zu sein als simples Wiedererkennen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was verankert ein gesuchtes Wort laut den Autoren länger im Gedächtnis?",
+          "beleg": "Schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, während man die Wortpaare betrachtet, verankert das gewünschte Wort (Schuh) länger im Gedächtnis.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren verankert schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, das gewünschte Wort länger im Gedächtnis."
+            },
+            {
+              "text": "Das mehrfache Abschreiben des Wortes, bevor man das Wortpaar abdeckt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verankert schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, das gewünschte Wort länger im Gedächtnis."
+            },
+            {
+              "text": "Das laute Vorlesen der fertigen Wortpaare in gleichmäßigem Tempo",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verankert schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, das gewünschte Wort länger im Gedächtnis."
+            },
+            {
+              "text": "Eine Eselsbrücke, die der Lehrende zu jedem Wortpaar vorgibt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren verankert schon die bescheidene Anstrengung, die angedeutete Antwort herzuleiten, das gewünschte Wort länger im Gedächtnis."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie beurteilen die Autoren Multiple-Choice-Tests?",
+          "beleg": "Doch selbst Multiple-Choice-Tests wie jene aus der Columbia Middle School können sehr hilfreich sein.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie sind ihnen zufolge für Prüfungen geeignet, aber nicht zum Lernen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können selbst Multiple-Choice-Tests sehr hilfreich sein."
+            },
+            {
+              "text": "Sie wirken ihrer Einschätzung nach erst nach mehreren Wiederholungen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können selbst Multiple-Choice-Tests sehr hilfreich sein."
+            },
+            {
+              "text": "Sie gelten ihnen gegenüber Tests mit eigener Antwort als wirkungslos",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren können selbst Multiple-Choice-Tests sehr hilfreich sein."
+            },
+            {
+              "text": "Auch Multiple-Choice-Tests können sehr hilfreich sein",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren können selbst Multiple-Choice-Tests sehr hilfreich sein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verzoegertes-feedback",
+      "kurz": "Verzögertes Feedback",
+      "titel": "Feedback zu Testfragen: leicht verzögert hängt es besser",
+      "karte": "Nach den Autoren kann Feedback zu falschen Antworten auf Testfragen das Langzeitgedächtnis laut Studien besser festigen als das Testen allein. Es gibt Hinweise darauf, dass ein leicht verzögertes Feedback langfristig besser hängenbleibt als eine sofortige Rückmeldung. Das klingt kontraintuitiv, entspricht jedoch Erkenntnissen zum Erlernen motorischer Aufgaben. Auch im Unterricht fördere verzögertes Feedback das langfristige Lernen besser als unmittelbare Rückmeldung.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was kann das Langzeitgedächtnis laut Studien besser festigen als das Testen allein?",
+          "beleg": "Studien zufolge kann Feedback das Langzeitgedächtnis besser festigen als das Testen allein",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Das gemeinsame Besprechen der Ergebnisse in der Lerngruppe",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann Feedback zu falschen Antworten auf Testfragen das Langzeitgedächtnis besser festigen als das Testen allein."
+            },
+            {
+              "text": "Feedback zu falschen Antworten auf Testfragen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren kann Feedback zu falschen Antworten auf Testfragen das Langzeitgedächtnis besser festigen als das Testen allein."
+            },
+            {
+              "text": "Das zusätzliche Lesen des Lehrbuchkapitels vor dem Testen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann Feedback zu falschen Antworten auf Testfragen das Langzeitgedächtnis besser festigen als das Testen allein."
+            },
+            {
+              "text": "Eine Erweiterung des Tests um weitere Fragen im selben Stil",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren kann Feedback zu falschen Antworten auf Testfragen das Langzeitgedächtnis besser festigen als das Testen allein."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Rückmeldung bleibt laut den Autoren womöglich langfristig besser hängen?",
+          "beleg": "ein leicht verzögertes Feedback langfristig besser hängenbleibt als eine sofortige Rückmeldung.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Eine sofortige Rückmeldung unmittelbar nach der Antwort",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gibt es Hinweise, dass leicht verzögertes Feedback langfristig besser hängenbleibt als sofortige Rückmeldung."
+            },
+            {
+              "text": "Eine Rückmeldung, die Mitlernende statt Lehrkräfte geben",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gibt es Hinweise, dass leicht verzögertes Feedback langfristig besser hängenbleibt als sofortige Rückmeldung."
+            },
+            {
+              "text": "Eine knappe Rückmeldung, die ohne Begründung auskommt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gibt es Hinweise, dass leicht verzögertes Feedback langfristig besser hängenbleibt als sofortige Rückmeldung."
+            },
+            {
+              "text": "Eine leicht verzögerte Rückmeldung",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren gibt es Hinweise, dass leicht verzögertes Feedback langfristig besser hängenbleibt als sofortige Rückmeldung."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Mit welchen Erkenntnissen vergleichen die Autoren das Ergebnis zum verzögerten Feedback?",
+          "beleg": "Das klingt kontraintuitiv, entspricht jedoch Erkenntnissen zum Erlernen motorischer Aufgaben",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Mit Erkenntnissen zur Aufmerksamkeit bei langen Vorträgen im Hörsaal",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren entspricht das Ergebnis zum verzögerten Feedback Erkenntnissen zum Erlernen motorischer Aufgaben."
+            },
+            {
+              "text": "Mit Erkenntnissen zur Gedächtnisleistung beim Auswendiglernen von Gedichten",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren entspricht das Ergebnis zum verzögerten Feedback Erkenntnissen zum Erlernen motorischer Aufgaben."
+            },
+            {
+              "text": "Mit Erkenntnissen zum Fremdsprachenerwerb in den ersten Lebensjahren",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren entspricht das Ergebnis zum verzögerten Feedback Erkenntnissen zum Erlernen motorischer Aufgaben."
+            },
+            {
+              "text": "Mit Erkenntnissen zum Erlernen motorischer Aufgaben",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren entspricht das Ergebnis zum verzögerten Feedback Erkenntnissen zum Erlernen motorischer Aufgaben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verteiltes-ueben-intervall",
+      "kurz": "Üben mit Abstand",
+      "titel": "Üben mit Abstand: wie lang soll die Pause sein?",
+      "karte": "Nach den Autoren ist Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt. Als Grund nennen sie, dass das Gehirn offenbar eine Konsolidierungsphase braucht, in der sich Erinnerungsspuren festigen. Das Intervall soll so lang sein, dass das Üben nicht zur gedankenlosen Wiederholung wird: Es muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt. Man darf aber noch nicht so viel vergessen haben, dass man praktisch noch einmal von vorne anfangen muss.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wann ist Üben laut den Autoren deutlich effektiver?",
+          "beleg": "andererseits ist das Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wenn dieselben Inhalte in jeder Einheit in gleicher Reihenfolge geübt werden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt."
+            },
+            {
+              "text": "Wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt."
+            },
+            {
+              "text": "Wenn die Trainingseinheiten ohne Pause unmittelbar hintereinander stattfinden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt."
+            },
+            {
+              "text": "Wenn man die Einheiten vor einer Prüfung an einem einzigen Tag zusammenzieht",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Üben deutlich effektiver, wenn zwischen den Trainingseinheiten ein gewisser zeitlicher Abstand liegt."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was braucht das Gehirn laut den Autoren offenbar, damit sich Erinnerungsspuren festigen?",
+          "beleg": "benötigt das Gehirn offenbar eine Konsolidierungsphase, in der sich Erinnerungsspuren (mit denen das Gehirn neues Wissen abbildet) festigen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Eine Ablenkungsphase, in der das Gehirn mit anderen Inhalten beschäftigt ist",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren benötigt das Gehirn offenbar eine Konsolidierungsphase, in der sich Erinnerungsspuren festigen."
+            },
+            {
+              "text": "Eine Aktivierungsphase, in der möglichst viel neuer Stoff aufgenommen wird",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren benötigt das Gehirn offenbar eine Konsolidierungsphase, in der sich Erinnerungsspuren festigen."
+            },
+            {
+              "text": "Eine Kontrollphase, in der das Gelernte ohne Pause laufend überprüft wird",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren benötigt das Gehirn offenbar eine Konsolidierungsphase, in der sich Erinnerungsspuren festigen."
+            },
+            {
+              "text": "Eine Konsolidierungsphase, in der sich die Erinnerungsspuren festigen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren benötigt das Gehirn offenbar eine Konsolidierungsphase, in der sich Erinnerungsspuren festigen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie lang soll das Intervall zwischen den Übungseinheiten mindestens sein?",
+          "beleg": "Es muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "So lang, dass das Vergessen bereits einsetzt",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt."
+            },
+            {
+              "text": "So lang, dass man den Stoff gerade noch ganz frisch im Kopf hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt."
+            },
+            {
+              "text": "So lang, dass man den Stoff gründlich vergessen hat und neu beginnt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt."
+            },
+            {
+              "text": "So lang, dass man am nächsten Tag zum ersten Mal wiederholt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren muss mindestens so viel Zeit vergehen, dass das Vergessen bereits einsetzt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leitner-lernkartei",
+      "kurz": "Die Lernkartei",
+      "titel": "Die Lernkartei: je besser, desto seltener üben",
+      "karte": "Nach den Autoren sind Karteikarten ein gutes Beispiel für zeitlich versetztes Üben, weil man zwischen den Wiederholungen einer Karte viele andere durcharbeitet. Der Publizist Sebastian Leitner (1919 bis 1989) entwickelte dafür das System der klassischen Lernkartei mit einem Karteikasten mit vier Fächern. Karten, die man ziemlich gut beherrscht, kommen in ein Fach, das seltener geübt wird. Wird eine Frage nicht richtig beantwortet, wandert sie in das nächste, häufiger geübte Fach zurück. Die schlichte Regel lautet: Je besser du etwas kannst, desto seltener musst du es üben.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Warum sind Karteikarten laut den Autoren ein Beispiel für zeitlich versetztes Üben?",
+          "beleg": "Karteikarten sind ein gutes Beispiel für zeitlich versetztes Üben. Zwischen den Wiederholungen der einzelnen Karte arbeitet man viele andere durch.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Karten werden in einem festen Rhythmus vom Lehrenden ausgeteilt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren arbeitet man bei Karteikarten zwischen den Wiederholungen einer Karte viele andere durch."
+            },
+            {
+              "text": "Auf jeder Karte steht ein Datum, zu dem sie wieder geübt werden soll",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren arbeitet man bei Karteikarten zwischen den Wiederholungen einer Karte viele andere durch."
+            },
+            {
+              "text": "Zwischen den Wiederholungen einer Karte arbeitet man viele andere durch",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren arbeitet man bei Karteikarten zwischen den Wiederholungen einer Karte viele andere durch."
+            },
+            {
+              "text": "Jede Karte wird nach dem ersten Durchgang für mehrere Wochen weggelegt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren arbeitet man bei Karteikarten zwischen den Wiederholungen einer Karte viele andere durch."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was geschieht in der Lernkartei mit einer Karte, die man nicht richtig beantwortet hat?",
+          "beleg": "Wenn man eine Frage falsch beantwortet, eine Tonfolge nicht mehr beherrscht oder den falschen Pass wählt, wandert dieser Teil in das nächste, häufiger geübte Fach zurück.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie wandert in das letzte Fach, damit sie später in Ruhe wiederholt wird",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wandert eine nicht richtig beantwortete Karte in das nächste, häufiger geübte Fach zurück."
+            },
+            {
+              "text": "Sie wird aussortiert und erst nach einem Monat wieder in den Kasten gelegt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wandert eine nicht richtig beantwortete Karte in das nächste, häufiger geübte Fach zurück."
+            },
+            {
+              "text": "Sie bleibt im aktuellen Fach und wird dort am Ende der Woche kontrolliert",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren wandert eine nicht richtig beantwortete Karte in das nächste, häufiger geübte Fach zurück."
+            },
+            {
+              "text": "Sie wandert in das nächste, häufiger geübte Fach zurück",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren wandert eine nicht richtig beantwortete Karte in das nächste, häufiger geübte Fach zurück."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welche schlichte Regel steckt laut den Autoren hinter dem System der vier Fächer?",
+          "beleg": "Dahinter steckt die schlichte Regel: Je besser du etwas kannst, desto seltener musst du es üben.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Je besser man etwas kann, desto seltener muss man es üben",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren lautet die schlichte Regel hinter der Lernkartei: Je besser man etwas kann, desto seltener muss man es üben."
+            },
+            {
+              "text": "Je schwieriger ein Inhalt ist, desto seltener sollte man ihn wiederholen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lautet die schlichte Regel hinter der Lernkartei: Je besser man etwas kann, desto seltener muss man es üben."
+            },
+            {
+              "text": "Je älter eine Karte ist, desto häufiger muss man sie erneut durchgehen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lautet die schlichte Regel hinter der Lernkartei: Je besser man etwas kann, desto seltener muss man es üben."
+            },
+            {
+              "text": "Je mehr Karten im ersten Fach liegen, desto größer wird der Abstand",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lautet die schlichte Regel hinter der Lernkartei: Je besser man etwas kann, desto seltener muss man es üben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abwechselnd-ueben",
+      "kurz": "Abwechselnd üben",
+      "titel": "Abwechselnd üben: langsamer erscheinend, langfristig besser",
+      "karte": "Nach den Autoren lässt Themenwechsel beim Lernen das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache; Lehrer wie Schüler spüren den Unterschied. Das Mischen der Aufgabenstellungen beeinträchtigte in einem Beispiel zunächst die Leistung, erbrachte am Ende aber eine um 215 Prozent bessere. Laut den Autoren erzielt Themenwechsel in der Übungsphase langfristig bessere Ergebnisse als gründliches Einüben gleich zu Beginn. Im Eimerwurf-Beispiel schnitten Werfer, die an verschieden weit entfernten Eimern geübt hatten, beim Wurf auf den Eimer in 90 Zentimeter Abstand deutlich besser ab, obwohl sie dort nie geübt hatten.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie erscheint das Lernen mit Themenwechsel im Vergleich zum Üben derselben Sache?",
+          "beleg": "Themenwechsel beim Lernen lässt das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Es erscheint nach kurzer Eingewöhnung gleich schnell wie das Üben derselben Sache",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt Themenwechsel das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache."
+            },
+            {
+              "text": "Es erscheint langsamer als das wiederholte Üben derselben Sache",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren lässt Themenwechsel das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache."
+            },
+            {
+              "text": "Es erscheint durch das Verweilen bei keinem Thema leichter als das Üben derselben Sache",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt Themenwechsel das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache."
+            },
+            {
+              "text": "Es erscheint durch die Abwechslung schneller als das wiederholte Üben derselben Sache",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt Themenwechsel das Lernen langsamer erscheinen als das wiederholte Üben ein- und derselben Sache."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie schnitten Werfer ab, die an verschieden weiten Eimern, nie aber auf 90 Zentimeter, geübt hatten?",
+          "beleg": "Dabei schnitten diejenigen deutlich besser ab, die an den unterschiedlich weit entfernten Eimern geübt hatten und nie an dem mit 90-Zentimeter-Abstand.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Etwas schlechter, weil ihnen die Übung auf den Eimer in 90 Zentimeter Abstand fehlte",
+              "ok": false,
+              "fb": "Falsch: Nach zwölf Wochen schnitten laut den Autoren die Werfer deutlich besser ab, die an unterschiedlich weit entfernten Eimern, aber nie auf 90 Zentimeter geübt hatten."
+            },
+            {
+              "text": "Gleich gut wie die übrigen Werfer, weil die Entfernung für den Wurf keine Rolle spielte",
+              "ok": false,
+              "fb": "Falsch: Nach zwölf Wochen schnitten laut den Autoren die Werfer deutlich besser ab, die an unterschiedlich weit entfernten Eimern, aber nie auf 90 Zentimeter geübt hatten."
+            },
+            {
+              "text": "Deutlich schlechter, weil sie nie auf den Eimer in 90 Zentimeter Abstand geübt hatten",
+              "ok": false,
+              "fb": "Falsch: Nach zwölf Wochen schnitten laut den Autoren die Werfer deutlich besser ab, die an unterschiedlich weit entfernten Eimern, aber nie auf 90 Zentimeter geübt hatten."
+            },
+            {
+              "text": "Deutlich besser, obwohl sie nie auf den Eimer in 90 Zentimeter Abstand geübt hatten",
+              "ok": true,
+              "fb": "Richtig: Nach zwölf Wochen schnitten laut den Autoren die Werfer deutlich besser ab, die an unterschiedlich weit entfernten Eimern, aber nie auf 90 Zentimeter geübt hatten."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie wirkte sich das Mischen der Aufgabenstellungen anfangs und am Ende aus?",
+          "beleg": "Tatsächlich hatte das Mischen der Aufgabenstellungen – das am Ende eine um 215 Prozent bessere Leistung erbrachte – während der anfänglichen Arbeitsphase die Leistung beeinträchtigt.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Anfangs verbesserte es die Leistung, am Ende war sie um 215 Prozent schlechter",
+              "ok": false,
+              "fb": "Falsch: Das Mischen der Aufgabenstellungen beeinträchtigte nach den Autoren anfangs die Leistung und erbrachte am Ende eine um 215 Prozent bessere."
+            },
+            {
+              "text": "Anfangs blieb die Leistung unverändert, am Ende war sie um 215 Prozent niedriger",
+              "ok": false,
+              "fb": "Falsch: Das Mischen der Aufgabenstellungen beeinträchtigte nach den Autoren anfangs die Leistung und erbrachte am Ende eine um 215 Prozent bessere."
+            },
+            {
+              "text": "Anfangs beeinträchtigte es die Leistung, am Ende war sie um 215 Prozent besser",
+              "ok": true,
+              "fb": "Richtig: Das Mischen der Aufgabenstellungen beeinträchtigte nach den Autoren anfangs die Leistung und erbrachte am Ende eine um 215 Prozent bessere."
+            },
+            {
+              "text": "Anfangs beeinträchtigte es die Leistung, am Ende war sie um 15 Prozent besser",
+              "ok": false,
+              "fb": "Falsch: Das Mischen der Aufgabenstellungen beeinträchtigte nach den Autoren anfangs die Leistung und erbrachte am Ende eine um 215 Prozent bessere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elaboration-eigene-worte",
+      "kurz": "Elaboration",
+      "titel": "Elaboration: neuen Stoff mit eigenen Worten verknüpfen",
+      "karte": "Nach den Autoren gibt es für das Lernen mit der Methode der Elaboration praktisch kein Limit. Elaboration bedeutet, dass man neuem Stoff Bedeutung zuweist, indem man ihn mit eigenen Worten ausdrückt und mit dem verknüpft, was man bereits weiß. Je besser man den Zusammenhang zwischen neu Gelerntem und vorhandenem Wissen erklären kann, desto klarer begreift man den Stoff; je mehr Querverbindungen man erkennt, desto leichter erinnert man sich später. Als Beispiel nennen sie, dass warme Luft mehr Feuchtigkeit aufnehmen kann als kalte, und verknüpfen das mit dem Wasser, das aus einer Klimaanlage tropft.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was bedeutet Elaboration laut den Autoren?",
+          "beleg": "Elaboration bedeutet, dass man neuem Stoff Bedeutung zuweist, indem man ihn mit eigenen Worten ausdrückt und mit dem verknüpft, was man bereits weiß.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Neuen Stoff mit Farben und Symbolen gliedern, bis er auf einer Seite Platz findet",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bedeutet Elaboration, neuem Stoff Bedeutung zuzuweisen, indem man ihn mit eigenen Worten ausdrückt und mit vorhandenem Wissen verknüpft."
+            },
+            {
+              "text": "Neuem Stoff Bedeutung geben und ihn mit eigenen Worten an vorhandenes Wissen knüpfen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren bedeutet Elaboration, neuem Stoff Bedeutung zuzuweisen, indem man ihn mit eigenen Worten ausdrückt und mit vorhandenem Wissen verknüpft."
+            },
+            {
+              "text": "Neuen Stoff in möglichst vielen Durchgängen wörtlich wiederholen und dann abhaken",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bedeutet Elaboration, neuem Stoff Bedeutung zuzuweisen, indem man ihn mit eigenen Worten ausdrückt und mit vorhandenem Wissen verknüpft."
+            },
+            {
+              "text": "Neuen Stoff in kurze Abschnitte teilen und jeden Abschnitt einzeln für sich auswendig lernen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bedeutet Elaboration, neuem Stoff Bedeutung zuzuweisen, indem man ihn mit eigenen Worten ausdrückt und mit vorhandenem Wissen verknüpft."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Alltagserfahrung nennen die Autoren, um warme Luft und Feuchtigkeit zu verknüpfen?",
+          "beleg": "Um dies mit der eigenen Erfahrung zu verknüpfen, können Sie daran denken, wie das Wasser aus einer Klimaanlage tropft",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Das Trocknen der Wäsche auf der Leine an einem windigen Frühlingstag",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt sich der Stoff über warme Luft mit dem Wasser verknüpfen, das aus einer Klimaanlage tropft."
+            },
+            {
+              "text": "Das Beschlagen einer Brille beim Eintreten in einen warmen Raum",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt sich der Stoff über warme Luft mit dem Wasser verknüpfen, das aus einer Klimaanlage tropft."
+            },
+            {
+              "text": "Das Aufheizen eines Autos, das mittags in der Sommersonne steht",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren lässt sich der Stoff über warme Luft mit dem Wasser verknüpfen, das aus einer Klimaanlage tropft."
+            },
+            {
+              "text": "Das Wasser, das aus einer Klimaanlage tropft",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren lässt sich der Stoff über warme Luft mit dem Wasser verknüpfen, das aus einer Klimaanlage tropft."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wovon hängt es laut den Autoren ab, wie leicht man sich später an Neues erinnert?",
+          "beleg": "je mehr Querverbindungen Sie erkennen, desto leichter können Sie sich später daran erinnern.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Davon, wie ruhig und ablenkungsfrei die Umgebung beim Lernen gewesen ist",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erinnert man sich später umso leichter, je mehr Querverbindungen man erkennt."
+            },
+            {
+              "text": "Davon, wie viel Zeit zwischen dem Lesen und dem ersten Quiz verstrichen ist",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erinnert man sich später umso leichter, je mehr Querverbindungen man erkennt."
+            },
+            {
+              "text": "Davon, wie viele Querverbindungen man zum vorhandenen Wissen erkennt",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren erinnert man sich später umso leichter, je mehr Querverbindungen man erkennt."
+            },
+            {
+              "text": "Davon, wie oft man den neuen Stoff wortgleich laut vor sich hin gesprochen hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erinnert man sich später umso leichter, je mehr Querverbindungen man erkennt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mentales-modell-kernpunkte",
+      "kurz": "Mentales Modell",
+      "titel": "Kernpunkte, mentales Modell und konzeptuelles Wissen",
+      "karte": "Nach den Autoren können Menschen, die gelernt haben, wie man neuem Stoff die Kernpunkte entnimmt und daraus ein mentales Modell erstellt, das sie mit vorhandenem Wissen verknüpfen, komplexe Themen beim Lernen leichter meistern. Neue Lernerfahrungen fußen demnach auf vorhandenem Grundwissen. Konzeptuelles Wissen erfordert ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur, dank derer sie zusammenwirken können.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wem fällt es laut den Autoren leichter, komplexe Themen zu meistern?",
+          "beleg": "Menschen, die gelernt haben, wie man neuem Stoff die Kernpunkte entnimmt und daraus ein mentales Modell erstellt, das man mit vorhandenem Wissen verknüpft, können beim Lernen leichter komplexe Themen meistern.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wer den Stoff Wort für Wort auswendig lernt und Seite für Seite wiedergeben kann",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren meistern Menschen komplexe Themen leichter, die aus den Kernpunkten ein mentales Modell erstellen und es mit vorhandenem Wissen verknüpfen."
+            },
+            {
+              "text": "Wer aus den Kernpunkten ein mentales Modell baut und es mit vorhandenem Wissen verknüpft",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren meistern Menschen komplexe Themen leichter, die aus den Kernpunkten ein mentales Modell erstellen und es mit vorhandenem Wissen verknüpfen."
+            },
+            {
+              "text": "Wer sich zu jedem Thema zuerst eine lange Liste von Einzelfakten anlegt und diese abarbeitet",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren meistern Menschen komplexe Themen leichter, die aus den Kernpunkten ein mentales Modell erstellen und es mit vorhandenem Wissen verknüpfen."
+            },
+            {
+              "text": "Wer komplexe Themen in Lerngruppen aufteilt und jeden Teil getrennt bearbeitet",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren meistern Menschen komplexe Themen leichter, die aus den Kernpunkten ein mentales Modell erstellen und es mit vorhandenem Wissen verknüpfen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Worauf bauen neue Lernerfahrungen laut den Autoren auf?",
+          "beleg": "Neue Lernerfahrungen fußen immer auf vorhandenem Grundwissen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Auf der Menge an Zeit, die man ohne Unterbrechung am Stück gelernt hat",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fußen neue Lernerfahrungen auf vorhandenem Grundwissen."
+            },
+            {
+              "text": "Auf den Notizen aus der ersten Begegnung mit dem Stoff im Unterricht",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fußen neue Lernerfahrungen auf vorhandenem Grundwissen."
+            },
+            {
+              "text": "Auf vorhandenem Grundwissen",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren fußen neue Lernerfahrungen auf vorhandenem Grundwissen."
+            },
+            {
+              "text": "Auf dem Eindruck des ersten Kontakts mit dem Stoff im Unterricht",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren fußen neue Lernerfahrungen auf vorhandenem Grundwissen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was erfordert konzeptuelles Wissen laut den Autoren?",
+          "beleg": "Konzeptuelles Wissen erfordert ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur, dank derer sie zusammenwirken können.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Eine möglichst genaue Erinnerung an einzelne Daten und Begriffe im Lehrbuch",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erfordert konzeptuelles Wissen ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur."
+            },
+            {
+              "text": "Praktische Erfahrung in einem Beruf mit hohem Einsatz und viel Verantwortung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erfordert konzeptuelles Wissen ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur."
+            },
+            {
+              "text": "Verständnis für die wechselseitigen Verbindungen der Grundelemente in einer Struktur",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren erfordert konzeptuelles Wissen ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur."
+            },
+            {
+              "text": "Die Fähigkeit zu jedem Grundelement eine eigene Merkregel und Eselsbrücke zu bilden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren erfordert konzeptuelles Wissen ein Verständnis für die wechselseitigen Verbindungen bestimmter Grundelemente innerhalb einer größeren Struktur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dooley-playbook",
+      "kurz": "Beispiel Dooley",
+      "titel": "Das Beispiel Dooley: alle Lernelemente im Football",
+      "karte": "Nach den Autoren zeigt das Beispiel von Vince Dooley (1932 bis 2022), Football-Trainer am College der University of Georgia, wie sich mehrere Lernprinzipien verbinden. In einem Zitat, das die Autoren wiedergeben, heißt es: Schon durch das Lesen und Imaginieren des Playbooks (der Sammlung der Spielzüge) kann man das Geschehen simulieren; diese Form der Wiederholung ergänze, was im Unterricht und auf dem Feld abläuft. Die Autoren halten fest, damit beziehe Dooleys Team alle Elemente ein: bewusstes Abrufen, zeitlich versetztes Üben, nicht zu lange dasselbe trainieren, wechselnde Anforderungen, Reflexion und Elaboration.",
+      "quelle": {
+        "titel": "Das merk ich mir! (Brown, Roediger, McDaniel), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: Das merk ich mir! (Goldmann, deutsche Ausgabe, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Elemente bezieht Coach Dooleys Team laut den Autoren ein?",
+          "beleg": "Damit bezieht Coach Dooleys Team alle Elemente ein: bewusstes Abrufen, zeitlich versetztes Üben, nicht zu lange dasselbe trainieren, wechselnde Anforderungen, Reflexion und Elaboration.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wiederlesen, Markieren, Üben am Stück, gleichbleibende Anforderungen und Elaboration",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bezieht Coach Dooleys Team bewusstes Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration ein."
+            },
+            {
+              "text": "Abrufen, Üben an einem einzigen Tag, gleichbleibende Anforderungen und Reflexion",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bezieht Coach Dooleys Team bewusstes Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration ein."
+            },
+            {
+              "text": "Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren bezieht Coach Dooleys Team bewusstes Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration ein."
+            },
+            {
+              "text": "Wiederlesen, zeitlich versetztes Üben, wechselnde Anforderungen und Auswendiglernen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren bezieht Coach Dooleys Team bewusstes Abrufen, zeitlich versetztes Üben, wechselnde Anforderungen, Reflexion und Elaboration ein."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie lässt sich laut dem wiedergegebenen Zitat das Geschehen auf dem Feld simulieren?",
+          "beleg": "Schon durch das Lesen und Imaginieren des Playbooks kann man das Geschehen simulieren.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Durch ein zusätzliches Training auf dem Feld in den Stunden vor dem Spiel",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat lässt sich das Geschehen schon durch das Lesen und Imaginieren des Playbooks simulieren."
+            },
+            {
+              "text": "Durch das Auswendiglernen der Spielzüge ohne Bewegung und ohne Vorstellung davon",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat lässt sich das Geschehen schon durch das Lesen und Imaginieren des Playbooks simulieren."
+            },
+            {
+              "text": "Durch das Lesen und Imaginieren des Playbooks, also der Sammlung der Spielzüge",
+              "ok": true,
+              "fb": "Richtig: Nach dem wiedergegebenen Zitat lässt sich das Geschehen schon durch das Lesen und Imaginieren des Playbooks simulieren."
+            },
+            {
+              "text": "Durch Videoaufnahmen früherer Spiele, die man sich in der Mannschaft ansieht",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat lässt sich das Geschehen schon durch das Lesen und Imaginieren des Playbooks simulieren."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "In welchem Verhältnis steht diese Form der Wiederholung zum Training auf dem Feld?",
+          "beleg": "Diese Form der Wiederholung ergänzt, was im Unterricht und auf dem Feld abläuft.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie ersetzt das Training auf dem Feld in der spielfreien Zeit vollständig",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat ergänzt diese Form der Wiederholung, was im Unterricht und auf dem Feld abläuft."
+            },
+            {
+              "text": "Sie wird getrennt vom Unterricht bewertet und fließt in dessen Ergebnis nicht ein",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat ergänzt diese Form der Wiederholung, was im Unterricht und auf dem Feld abläuft."
+            },
+            {
+              "text": "Sie hat Vorrang vor dem Unterricht, wenn nur wenig Zeit bleibt",
+              "ok": false,
+              "fb": "Falsch: Nach dem wiedergegebenen Zitat ergänzt diese Form der Wiederholung, was im Unterricht und auf dem Feld abläuft."
+            },
+            {
+              "text": "Sie ergänzt, was im Unterricht und auf dem Feld abläuft",
+              "ok": true,
+              "fb": "Richtig: Nach dem wiedergegebenen Zitat ergänzt diese Form der Wiederholung, was im Unterricht und auf dem Feld abläuft."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bruecken": [
+    {
+      "von": [
+        14
+      ],
+      "titel": "Ravikant: Mentale Modelle",
+      "url": "/buch/der-almanach-von-naval-ravikant/",
+      "ziel": "der-almanach-von-naval-ravikant"
+    }
+  ],
+  "platzhalter": false,
+  "suchBeschreibung": "Noch einmal lesen oder sich abfragen? {n} Lernkarten zu „Das merk ich mir!“ von Peter C. Brown u. a., je mit Quelle und {fragen} Fragen.",
+  "coverBreite": 541,
+  "coverHoehe": 700
+}
