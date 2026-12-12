@@ -82,6 +82,15 @@ if (existsSync(seitenDir)) {
     }
   }
 }
+// Anwendungsthemen (content/themen/<slug>.json → /thema/<slug>/): zählen wie Unterseiten, nur deutsch, Entwürfe nicht.
+const themenDir = join(WURZEL, 'content/themen');
+if (existsSync(themenDir)) {
+  for (const f of readdirSync(themenDir).filter((x) => x.endsWith('.json'))) {
+    const datei = `content/themen/${f}`;
+    const t = lies(datei);
+    if (!t.draft) unterseiten.push({ datei, pfad: t.pfad, tag: commitTag([datei]) });
+  }
+}
 const canonical = readFileSync(join(WURZEL, 'index.html'), 'utf8').match(/<link rel="canonical" href="([^"]+)"/)?.[1];
 if (!canonical) nichtMessbar('index.html ohne <link rel="canonical">.');
 
