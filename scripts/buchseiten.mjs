@@ -375,7 +375,12 @@ function appThemaLink(b) {
     throw new Error(`${b.slug}: appThema.id (${a.id}) ist keine uuid`);
   }
   const ziel = `https://app.plinyoo.com/login?redirect=${encodeURIComponent(`/restaurant/${a.id}/learn`)}`;
-  return `<p class="app-weiter"><a class="btn haupt" data-app-thema href="${ziel}">${esc(APP_THEMA_TEXT)}</a></p>`;
+  // Satz davor: Sprecher 12.12.2026, FREI in der Fassung des Gestalters (Paar Zeile + Schaltfläche). Ohne Konto endet der Link an der
+  // Anmeldung, die öffentliche Registrierung ist zu. "Ich will dabei sein" ist Text-Link (keine zweite Schaltfläche) auf dieselbe
+  // Adresse wie die Schaltfläche im Kopf; data-zugang lässt das Skript unten utm_* anhängen.
+  const zugang = `/zugang/?buch=${encodeURIComponent(b.slug)}`;
+  return `<p class="app-weiter-satz">Noch kein Konto? Frag über „<a data-zugang href="${zugang}">Ich will dabei sein</a>“ Zugang an.</p>
+  <p class="app-weiter"><a class="btn haupt" data-app-thema href="${ziel}">${esc(APP_THEMA_TEXT)}</a></p>`;
 }
 
 function kartenSektion(b) {
@@ -776,7 +781,8 @@ ol.karten li{margin:4px 0}
 .quelle{font-size:13px;color:var(--muted);margin-top:14px}
 .stand{font-weight:600;color:var(--graphite);margin:0 0 14px}
 #kartenliste{display:grid;gap:10px}
-.app-weiter{margin:20px 0 0}
+.app-weiter-satz{margin:20px 0 0}
+.app-weiter{margin:10px 0 0}
 details.kartek,details.kartek:first-of-type{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px}
 details.kartek[open]{padding-bottom:10px}
 details.kartek.gewaehlt{border-left:4px solid var(--amber)}

@@ -102,6 +102,12 @@ for (const slug of [...MIT_THEMA, ...OHNE_THEMA]) {
   if (links.length !== 1) melde('ROT', `H ${slug}: ${links.length} Links mit data-app-thema, erwartet 1`);
   else if (!links[0].includes(erwartet)) melde('ROT', `H ${slug}: ${links[0]} -- erwartet ${erwartet}`);
   else melde('gruen', `H ${slug}: ${links[0]}`);
+  // Z: Satz vor der Schaltfläche (Sprecher 12.12.2026) zeigt ohne Konto den Weg zur Anfrage, Ziel mit Buch-Herkunft.
+  const satz = html.match(/<p class="app-weiter-satz">([\s\S]*?)<\/p>/);
+  const zugang = `href="/zugang/?buch=${encodeURIComponent(slug)}"`;
+  if (!satz) melde('ROT', `Z ${slug}: Satz vor der Schaltfläche fehlt`);
+  else if (!/<a [^>]*data-zugang[^>]*>Ich will dabei sein<\/a>/.test(satz[1]) || !satz[1].includes(zugang)) melde('ROT', `Z ${slug}: Link "Ich will dabei sein" mit ${zugang} fehlt im Satz`);
+  else melde('gruen', `Z ${slug}: Satz mit ${zugang}`);
 }
 
 // S
