@@ -430,18 +430,28 @@ export function teamsNeu(t, alle, entwurf, beispielWerte, v) {
   <div class="karten3">${fa.items.map((x) => `<div class="k3"><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('')}</div>
 </div></section>`;
 
-  const rollen = `<section class="sek" aria-labelledby="rollen-h"><div class="wrap">
+  // Einstieg ins Thema „Der erste Arbeitstag“ (Karte t_3d90a173). Erscheint nur, wenn die Daten den Abschnitt tragen.
+  const et = t.ersterTag;
+  const ersterTag = !et ? '' : `<section class="sek" id="erster-tag" aria-labelledby="erster-tag-h"><div class="wrap">
+  <h2 id="erster-tag-h">${esc(et.h2)}</h2>
+  <p class="lead">${esc(et.intro)}</p>
+  <div class="karten3">${et.punkte.map((x) => `<div class="k3"><p>${esc(x)}</p></div>`).join('')}</div>
+  <p class="kennz">${esc(et.kennzeichnung)}</p>
+  <p><a class="btn" href="${esc(et.href)}">${esc(et.cta)}</a></p>
+</div></section>`;
+
+  const rollen = `<section class="sek${et ? ' alt' : ''}" aria-labelledby="rollen-h"><div class="wrap">
   <h2 id="rollen-h">${esc(ro.h2)}</h2>
   <p>${escInline(ro.intro)}</p>
   <div class="karten3">${ro.items.map((x) => `<div class="k3"><p class="rolle-t">${esc(x.rolle)}</p><h3>${esc(x.titel)}</h3><p>${escInline(x.text)}</p></div>`).join('')}</div>
 </div></section>`;
 
-  const abgrenzung = `<section class="sek alt" aria-labelledby="ab-h"><div class="wrap">
+  const abgrenzung = `<section class="sek${et ? '' : ' alt'}" aria-labelledby="ab-h"><div class="wrap">
   <h2 id="ab-h">${esc(ab.h2)}</h2>
   ${absaetze(ab.absaetze)}
 </div></section>`;
 
-  const vertrauen = `<section class="sek" aria-labelledby="vertrauen-h"><div class="wrap">
+  const vertrauen = `<section class="sek${et ? ' alt' : ''}" aria-labelledby="vertrauen-h"><div class="wrap">
   <h2 id="vertrauen-h">${esc(vt.h2)}</h2>
   ${absaetze(vt.absaetze)}
   <p><a class="btn" data-zugang data-inhalt="vertrauen" href="${zugang}">${esc(vt.cta)}</a></p>
@@ -459,6 +469,7 @@ ${hero}
 ${problem}
 ${prinzip}
 ${faelle}
+${ersterTag}
 ${rollen}
 ${abgrenzung}
 ${vertrauen}
