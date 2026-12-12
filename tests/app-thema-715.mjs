@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // ===========================================================================
-// #715 (spoonup) -- Buchseiten fuehren in das App-Thema ("Karten durchspielen").
+// #715 (spoonup) -- Buchseiten fuehren in das App-Thema ("In der App weiterlernen").
 // Kein Browser, kein Netz. Liest das GEBAUTE HTML und die Buchdateien.
 //
 //   npm run build                          (ruft diese Pruefung am Ende auf)
