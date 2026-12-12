@@ -1,5 +1,6 @@
 {
   "slug": "isaacson-elon-musk",
+  "appThema": { "id": "31a6360b-500e-5527-9a4e-28464d30308d", "sqlDatei": "supabase/migrations/20270430090000_715_elon_musk.sql" },
   "draft": false,
   "nr": 10,
   "kachelTitel": "Musk — Arbeitsweise",

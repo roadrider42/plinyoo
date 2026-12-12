@@ -1,5 +1,6 @@
 {
   "slug": "harnish-scaling-up",
+  "appThema": { "id": "08fda6d1-1650-58ec-8ae1-a381c3ca42f4", "sqlDatei": "supabase/migrations/20270428090000_715_scaling_up.sql" },
   "draft": false,
   "nr": 24,
   "kachelTitel": "Harnish — Scaling Up",

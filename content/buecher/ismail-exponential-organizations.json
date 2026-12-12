@@ -1,5 +1,6 @@
 {
   "slug": "ismail-exponential-organizations",
+  "appThema": { "id": "bab7de18-a8d8-5ff5-bf3f-51601782b894", "sqlDatei": "supabase/migrations/20270427090000_715_exponential_organizations.sql" },
   "draft": false,
   "nr": 23,
   "kachelTitel": "Exponentielle Organisationen — SCALE und IDEAS",
