@@ -150,6 +150,21 @@ async function generateSitemap() {
     throw new Error(`Sitemap: Unterseiten ohne Seite in dist/: [${ohneSeite.join(', ')}]. Bau abgebrochen.`);
   }
 
+  // Anwendungsthemen (content/themen/<slug>.json, erzeugt scripts/themenseiten.mjs unter /thema/<slug>/), nur deutsch.
+  // Entwürfe ("draft": true) gehören nicht hinein. lastmod = letzter Commit auf die Themendatei, nicht das Baudatum.
+  const themenDir = path.join(root, 'content', 'themen');
+  const themen = [];
+  for (const file of await readdir(themenDir).catch((e) => { if (e.code === 'ENOENT') return []; throw e; })) {
+    if (!file.endsWith('.json')) continue;
+    const t = await lesen(path.join(themenDir, file));
+    if (t.draft) continue;
+    if (t.pfad !== `/thema/${t.slug}/`) throw new Error(`Sitemap: content/themen/${file}: Pfad "${t.pfad}" ungültig. Bau abgebrochen.`);
+    const html = await readFile(path.join(distDir, 'thema', t.slug, 'index.html'), 'utf-8').catch(() => null);
+    if (html === null) throw new Error(`Sitemap: Thema "${t.slug}" ohne Seite in dist/thema/. Bau abgebrochen.`);
+    themen.push(t.pfad);
+    urls.push({ loc: `${SITE}${t.pfad}`, changefreq: 'monthly', priority: '0.8', lastmod: letzterCommitTag(`Thema ${t.slug}`, [`content/themen/${file}`]) });
+  }
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map(u => `  <url>
@@ -161,7 +176,7 @@ ${urls.map(u => `  <url>
 </urlset>`;
 
   await writeFile(path.join(distDir, 'sitemap.xml'), xml, 'utf-8');
-  console.log(`✓ sitemap.xml erzeugt (${buecher.length} Buchseiten, abgeglichen mit dist/buch/; ${unterseiten.length} Unterseiten, abgeglichen mit dist/)`);
+  console.log(`✓ sitemap.xml erzeugt (${buecher.length} Buchseiten, abgeglichen mit dist/buch/; ${unterseiten.length} Unterseiten, abgeglichen mit dist/; ${themen.length} Themen)`);
 }
 
 generateSitemap().catch((e) => { console.error(e); process.exit(1); });
