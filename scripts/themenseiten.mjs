@@ -83,10 +83,31 @@ function netz(t) {
     wolke.push(`<circle cx="${x}" cy="${y}" r="${(0.9 + rnd() * 1.5).toFixed(1)}" opacity="${(0.25 + rnd() * 0.45).toFixed(2)}"/>`);
   }
   const linien = kanten.map(([a, b]) => `<line class="e" data-a="${a}" data-b="${b}" x1="${pos[a].x}" y1="${pos[a].y}" x2="${pos[b].x}" y2="${pos[b].y}"/>`).join('');
+  // Beschriftungen: je Stern die Seite wählen (rechts, links, unten, oben), auf der sich am wenigsten überlappt.
+  const kreuzt = (a, c) => a.x0 < c.x1 && c.x0 < a.x1 && a.y0 < c.y1 && c.y0 < a.y1;
+  const boxen = [];
+  const beschriftung = karten.map((k, i) => {
+    const b = Math.round(k.kurz.length * 6.9) + 8;
+    let beste = null;
+    ['rechts', 'links', 'unten', 'oben'].forEach((seite, rang) => {
+      const { x, y } = pos[i];
+      const tx = seite === 'rechts' ? x + 14 : seite === 'links' ? x - 14 : x;
+      const ty = seite === 'unten' ? y + 28 : seite === 'oben' ? y - 18 : y + 4;
+      const anchor = seite === 'rechts' ? 'start' : seite === 'links' ? 'end' : 'middle';
+      const x0 = anchor === 'start' ? tx : anchor === 'end' ? tx - b : tx - b / 2;
+      const box = { x0, x1: x0 + b, y0: ty - 13, y1: ty + 4 };
+      let kosten = rang * 0.5;
+      if (box.x0 < 4 || box.x1 > W - 4 || box.y0 < 4 || box.y1 > H - 4) kosten += 100;
+      kosten += boxen.filter((o) => kreuzt(box, o)).length * 30;
+      kosten += pos.filter((p, j) => j !== i && p.x > box.x0 - 8 && p.x < box.x1 + 8 && p.y > box.y0 - 8 && p.y < box.y1 + 8).length * 20;
+      if (!beste || kosten < beste.kosten) beste = { kosten, tx, ty, anchor, box };
+    });
+    boxen.push(beste.box);
+    return beste;
+  });
   const sterne = karten.map((k, i) => {
-    const rechts = pos[i].x > W * 0.68;
-    const tx = rechts ? pos[i].x - 14 : pos[i].x + 14;
-    return `<g class="n" data-i="${i}" tabindex="0" role="button" aria-label="Karte ${i + 1}: ${esc(k.kurz)}"><circle class="hit" cx="${pos[i].x}" cy="${pos[i].y}" r="22"/><circle class="k" cx="${pos[i].x}" cy="${pos[i].y}" r="7"/><text x="${tx}" y="${pos[i].y + 4}" text-anchor="${rechts ? 'end' : 'start'}">${esc(k.kurz)}</text></g>`;
+    const l = beschriftung[i];
+    return `<g class="n" data-i="${i}" tabindex="0" role="button" aria-label="Karte ${i + 1}: ${esc(k.kurz)}"><circle class="hit" cx="${pos[i].x}" cy="${pos[i].y}" r="22"/><circle class="k" cx="${pos[i].x}" cy="${pos[i].y}" r="7"/><text x="${l.tx}" y="${l.ty}" text-anchor="${l.anchor}">${esc(k.kurz)}</text></g>`;
   }).join('');
   const daten = { titel: karten.map((k) => k.kurz), kanten: kanten.map(([a, b]) => [a, b]) };
   return `<div class="uni" id="uni">
@@ -247,8 +268,11 @@ header.top .btn{margin:0;padding:8px 14px;font-size:15px;min-height:0}
 .uni .n.gekonnt.besucht .k{fill:var(--amber)}
 .uni p.weg{margin:8px 6px 4px;color:#E6F0EF;font-size:16px;min-height:3.2em;max-width:none}
 .uni .wegtools{margin:0 6px 8px}
+.teilen{background:none;border:0;padding:0;font:inherit;font-size:15px;color:#BDE3E6;text-decoration:underline;cursor:pointer}
+.teilen[hidden],.nochmal[hidden]{display:none}
 @keyframes puls{50%{stroke-opacity:.25}}
 @media(prefers-reduced-motion:reduce){.uni .n.nachbar .k{animation:none}}
+.uni .n.besucht text{display:block}
 @media(min-width:720px){.uni .n text{display:block}}
 .karte{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:14px 18px;margin:14px 0}
 .karte h3{margin:2px 0 8px;font-size:18px;color:var(--graphite)}
@@ -349,7 +373,7 @@ ${entwurf ? '<meta name="robots" content="noindex, nofollow">' : ''}
 ${CSS}
 <script>document.documentElement.className+=' js';</script>
 <script async src="https://plausible.io/js/pa--uQFBayBpH0z77zfdWY78.js"></script>
-<script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()</script>
+<script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init();window.meldeEreignis=function(n,p){window.plausible(n,{props:p})}</script>
 </head>
 <body>
 ${entwurf ? '<div class="entwurf">ENTWURF — nicht veröffentlicht, Beispiel für ein Anwendungsthema</div>' : ''}
@@ -436,7 +460,8 @@ ${entwurf ? '<div class="entwurf">ENTWURF — nicht veröffentlicht, Beispiel f�
 
 <script>
 (function(){
-  function ereignis(name,props){if(window.plausible)window.plausible(name,{props:props})}
+  // Messung: meldeEreignis steht im Kopf (ohne Personenbezug). Ohne Messung (Vorschau, Blocker) passiert nichts.
+  function ereignis(name,props){if(window.meldeEreignis)window.meldeEreignis(name,props)}
   var THEMA=${JSON.stringify(t.slug)}, gestartet=false;
   function start(){if(gestartet)return;gestartet=true;ereignis('Arbeitsfall gestartet',{thema:THEMA});}
   // Herkunft des Besuchers (utm_*) an das Formular weiterreichen; eigene Links tragen keine utm-Angaben.
@@ -506,6 +531,8 @@ ${entwurf ? '<div class="entwurf">ENTWURF — nicht veröffentlicht, Beispiel f�
     var nb=D.titel.map(function(){return []});
     D.kanten.forEach(function(k){nb[k[0]].push(k[1]);nb[k[1]].push(k[0]);});
     var weg=[], gemeldet=false;
+    var scroller=uni.querySelector('.uniscroll');
+    if(scroller)scroller.scrollLeft=(scroller.scrollWidth-scroller.clientWidth)/2;
     function titel(i){return D.titel[i];}
     function ordneKarten(){
       var gew=weg.map(function(i){return karten.filter(function(b){return +b.getAttribute('data-i')===i})[0]}).filter(Boolean);
