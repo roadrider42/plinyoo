@@ -363,8 +363,9 @@ function kartenBlock(k, i) {
 }
 
 // #715 (spoonup): Ein Buch mit eigenem Thema in der App führt nach der Anmeldung direkt in dessen Lernansicht.
-// Die Themen-ID steht in der Buchdatei (appThema.id) und kommt aus der SQL-Datei, die das Thema anlegt (appThema.sqlDatei);
-// tests/app-thema-715.mjs hält beide gegeneinander. Ohne appThema kein Link (Richter: wartet auf Heikos Entscheidung).
+// Die Themen-ID steht in der Buchdatei (appThema.id) und kommt aus der SQL-Datei, die das Thema anlegt oder (Richter, E-770:
+// Thema besteht live, die Datei macht seine 36 Karten öffentlich) freigibt (appThema.sqlDatei);
+// tests/app-thema-715.mjs hält beide gegeneinander. Ohne appThema kein Link.
 // Wortlaut: Sprecher-Urteil b4d27e10 (GEÄNDERT, 12.12.2026). Nicht "Karten durchspielen": das steht auf den
 // Themenseiten schon für den Sprung auf #probe (themenseiten.mjs:393), zwei Ziele, ein Wort.
 const APP_THEMA_TEXT = 'In der App weiterlernen';

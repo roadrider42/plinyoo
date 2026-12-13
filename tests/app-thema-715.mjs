@@ -10,16 +10,18 @@
 // Eine Themen-ID in einem String prueft kein Uebersetzer. Steht sie falsch,
 // landet der Besucher nach der Anmeldung auf "gibt es hier nicht". Darum:
 //
-// L  Die sechs Buecher von #715 tragen in content/buecher/<slug>.json ein Feld
+// L  Die sieben Buecher von #715 tragen in content/buecher/<slug>.json ein Feld
 //    appThema { id, sqlDatei }. Fehlt eines, ist das ROT.
-// R  richter-dreihundert-maenner traegt KEIN appThema (Heiko entscheidet ueber
-//    die Sichtbarkeit, bis dahin kein Link).
-// H  Je Buch aus der Liste der sechs: im gebauten dist/buch/<slug>/index.html genau ein
+//    Richter (E-770, Heiko): das Thema besteht live schon, die SQL-Datei macht
+//    seine 36 Karten oeffentlich -- darum eigene Liste BESTEHT, siehe S.
+// H  Je Buch: im gebauten dist/buch/<slug>/index.html genau ein
 //    <a ... data-app-thema href="https://app.plinyoo.com/login?redirect=%2Frestaurant%2F<id>%2Flearn">.
-//    Richter: kein data-app-thema. Fehlt dist/, ist das ROT.
-// S  Je Buch mit appThema: die genannte SQL-Datei im SpoonUp-Repo legt GENAU
-//    dieses Thema an -- `c_thema constant uuid := '<id>'` und
-//    `INSERT INTO public.restaurants (id, ...) VALUES (c_thema, ...`.
+//    Fehlt dist/, ist das ROT.
+// S  Je Buch mit appThema: genau eine Zeile `c_thema constant uuid := '<id>'`
+//    in der genannten SQL-Datei im SpoonUp-Repo, und dieselbe id. Die Buecher in
+//    NEU legen das Thema an (`INSERT INTO public.restaurants (id, ...) VALUES
+//    (c_thema, ...`); die in BESTEHT duerfen es NICHT anlegen (kein INSERT in
+//    public.restaurants), sonst stuende ein zweites Thema neben dem echten.
 //    Gelesen wird mit `git show <ref>:<datei>`, nicht aus der Arbeitskopie
 //    (deren Zweig wechselt). Vorgabe: Repo ../SpoonUp neben diesem Repo,
 //    Ref origin/main; umstellbar ueber --spoonup/--ref oder SPOONUP_REPO/SPOONUP_REF.
@@ -49,7 +51,7 @@ const INHALT = join(WURZEL, 'content', 'buecher');
 const SPOONUP = resolve(SPOONUP_ARG || process.env.SPOONUP_REPO || join(WURZEL, '..', 'SpoonUp'));
 const REF = REF_ARG || process.env.SPOONUP_REF || 'origin/main';
 
-const MIT_THEMA = [
+const NEU = [
   'brown-das-merk-ich-mir',
   'ismail-exponential-organizations',
   'harnish-scaling-up',
@@ -57,7 +59,9 @@ const MIT_THEMA = [
   'isaacson-elon-musk',
   'zitelmann-zero-sum-mindset',
 ];
-const OHNE_THEMA = ['richter-dreihundert-maenner'];
+const BESTEHT = ['richter-dreihundert-maenner'];
+const MIT_THEMA = [...NEU, ...BESTEHT];
+const OHNE_THEMA = [];
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 const ziel = (id) => `https://app.plinyoo.com/login?redirect=%2Frestaurant%2F${id}%2Flearn`;
@@ -125,8 +129,12 @@ for (const slug of MIT_THEMA) {
   }
   const konst = [...sql.matchAll(/c_thema\s+constant\s+uuid\s*:=\s*'([0-9a-f-]{36})'/gi)].map((m) => m[1]);
   const legtAn = /INSERT\s+INTO\s+public\.restaurants\s*\(\s*id\b[^)]*\)\s*VALUES\s*\(\s*c_thema\b/i.test(sql);
+  const irgendeinInsert = /INSERT\s+INTO\s+public\.restaurants\b/i.test(sql);
+  const besteht = BESTEHT.includes(slug);
   if (konst.length !== 1) melde('ROT', `S ${slug}: ${konst.length} Zeilen "c_thema constant uuid := ..." in ${a.sqlDatei}, erwartet 1`);
-  else if (konst[0] !== a.id) melde('ROT', `S ${slug}: SQL legt ${konst[0]} an, Buchseite zeigt auf ${a.id}`);
+  else if (konst[0] !== a.id) melde('ROT', `S ${slug}: SQL nennt ${konst[0]}, Buchseite zeigt auf ${a.id}`);
+  else if (besteht && irgendeinInsert) melde('ROT', `S ${slug}: ${a.sqlDatei} legt ein Thema in public.restaurants an, ${a.id} besteht schon`);
+  else if (besteht) melde('gruen', `S ${slug}: ${a.sqlDatei} zielt auf das bestehende ${a.id}`);
   else if (!legtAn) melde('ROT', `S ${slug}: ${a.sqlDatei} legt c_thema nicht in public.restaurants an`);
   else melde('gruen', `S ${slug}: ${a.sqlDatei} legt ${a.id} an`);
 }
