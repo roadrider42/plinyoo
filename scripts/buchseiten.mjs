@@ -375,7 +375,7 @@ function appThemaLink(b) {
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(String(a.id))) {
     throw new Error(`${b.slug}: appThema.id (${a.id}) ist keine uuid`);
   }
-  const ziel = `https://app.plinyoo.com/login?redirect=${encodeURIComponent(`/restaurant/${a.id}/learn`)}`;
+  const ziel = `https://app.plinyoo.com/login?redirect=${encodeURIComponent(`/themen/${a.id}/lernen`)}`;
   // Satz davor: Sprecher 12.12.2026, FREI in der Fassung des Gestalters (Paar Zeile + Schaltfläche). Ohne Konto endet der Link an der
   // Anmeldung, die öffentliche Registrierung ist zu. "Ich will dabei sein" ist Text-Link (keine zweite Schaltfläche) auf dieselbe
   // Adresse wie die Schaltfläche im Kopf; data-zugang lässt das Skript unten utm_* anhängen.

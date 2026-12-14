@@ -15,7 +15,7 @@
 //    Richter (E-770, Heiko): das Thema besteht live schon, die SQL-Datei macht
 //    seine 36 Karten oeffentlich -- darum eigene Liste BESTEHT, siehe S.
 // H  Je Buch: im gebauten dist/buch/<slug>/index.html genau ein
-//    <a ... data-app-thema href="https://app.plinyoo.com/login?redirect=%2Frestaurant%2F<id>%2Flearn">.
+//    <a ... data-app-thema href="https://app.plinyoo.com/login?redirect=%2Fthemen%2F<id>%2Flernen">.
 //    Fehlt dist/, ist das ROT.
 // S  Je Buch mit appThema: genau eine Zeile `c_thema constant uuid := '<id>'`
 //    in der genannten SQL-Datei im SpoonUp-Repo, und dieselbe id. Die Buecher in
@@ -64,7 +64,7 @@ const MIT_THEMA = [...NEU, ...BESTEHT];
 const OHNE_THEMA = [];
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
-const ziel = (id) => `https://app.plinyoo.com/login?redirect=%2Frestaurant%2F${id}%2Flearn`;
+const ziel = (id) => `https://app.plinyoo.com/login?redirect=%2Fthemen%2F${id}%2Flernen`;
 
 console.log(`Bau: ${DIST}`);
 console.log(`SpoonUp: ${SPOONUP} @ ${REF}`);
