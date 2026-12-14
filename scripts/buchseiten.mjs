@@ -381,7 +381,7 @@ function appThemaLink(b) {
   // Adresse wie die Schaltfläche im Kopf; data-zugang lässt das Skript unten utm_* anhängen.
   const zugang = `/zugang/?buch=${encodeURIComponent(b.slug)}`;
   return `<p class="app-weiter-satz">Noch kein Konto? Frag über „<a data-zugang href="${zugang}">Ich will dabei sein</a>“ Zugang an.</p>
-  <p class="app-weiter"><a class="btn haupt" data-app-thema href="${ziel}">${esc(APP_THEMA_TEXT)}</a></p>`;
+  <p class="app-weiter"><a class="btn haupt" id="app-weiter" data-app-thema href="${ziel}">${esc(APP_THEMA_TEXT)}</a></p>`;
 }
 
 function kartenSektion(b) {
