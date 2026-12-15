@@ -1,5 +1,6 @@
 {
   "slug": "brown-das-merk-ich-mir",
+  "appThema": { "id": "bcb80d78-5dcc-5028-bc57-d073a68b5015", "sqlDatei": "supabase/migrations/20270425090000_715_das_merk_ich_mir.sql" },
   "draft": false,
   "nr": 20,
   "kachelTitel": "Das merk ich mir! — Abrufen, Abstand, Wechsel",

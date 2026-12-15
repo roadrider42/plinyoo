@@ -362,6 +362,28 @@ function kartenBlock(k, i) {
 </details>`;
 }
 
+// #715 (spoonup): Ein Buch mit eigenem Thema in der App führt nach der Anmeldung direkt in dessen Lernansicht.
+// Die Themen-ID steht in der Buchdatei (appThema.id) und kommt aus der SQL-Datei, die das Thema anlegt oder (Richter, E-770:
+// Thema besteht live, die Datei macht seine 36 Karten öffentlich) freigibt (appThema.sqlDatei);
+// tests/app-thema-715.mjs hält beide gegeneinander. Ohne appThema kein Link.
+// Wortlaut: Sprecher-Urteil b4d27e10 (GEÄNDERT, 12.12.2026). Nicht "Karten durchspielen": das steht auf den
+// Themenseiten schon für den Sprung auf #probe (themenseiten.mjs:393), zwei Ziele, ein Wort.
+const APP_THEMA_TEXT = 'In der App weiterlernen';
+function appThemaLink(b) {
+  const a = b.appThema;
+  if (!a) return '';
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(String(a.id))) {
+    throw new Error(`${b.slug}: appThema.id (${a.id}) ist keine uuid`);
+  }
+  const ziel = `https://app.plinyoo.com/login?redirect=${encodeURIComponent(`/themen/${a.id}/lernen`)}`;
+  // Satz davor: Sprecher 12.12.2026, FREI in der Fassung des Gestalters (Paar Zeile + Schaltfläche). Ohne Konto endet der Link an der
+  // Anmeldung, die öffentliche Registrierung ist zu. "Ich will dabei sein" ist Text-Link (keine zweite Schaltfläche) auf dieselbe
+  // Adresse wie die Schaltfläche im Kopf; data-zugang lässt das Skript unten utm_* anhängen.
+  const zugang = `/zugang/?buch=${encodeURIComponent(b.slug)}`;
+  return `<p class="app-weiter-satz">Noch kein Konto? Frag über „<a data-zugang href="${zugang}">Ich will dabei sein</a>“ Zugang an.</p>
+  <p class="app-weiter"><a class="btn haupt" id="app-weiter" data-app-thema href="${ziel}">${esc(APP_THEMA_TEXT)}</a></p>`;
+}
+
 function kartenSektion(b) {
   const karten = b.kartenvoll ?? [];
   if (karten.length === 0) return '';
@@ -372,6 +394,7 @@ function kartenSektion(b) {
   <div id="kartenliste" data-gesamt="${karten.length}">
   ${karten.map((k, i) => kartenBlock(k, i)).join('\n  ')}
   </div>
+  ${appThemaLink(b)}
 </div></section>`;
 }
 
@@ -759,6 +782,9 @@ ol.karten li{margin:4px 0}
 .quelle{font-size:13px;color:var(--muted);margin-top:14px}
 .stand{font-weight:600;color:var(--graphite);margin:0 0 14px}
 #kartenliste{display:grid;gap:10px}
+.app-weiter-satz{margin:20px 0 0}
+.app-weiter-satz a{padding:12px 2px;text-decoration:underline;text-underline-offset:2px}
+.app-weiter{margin:16px 0 0}
 details.kartek,details.kartek:first-of-type{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px}
 details.kartek[open]{padding-bottom:10px}
 details.kartek.gewaehlt{border-left:4px solid var(--amber)}

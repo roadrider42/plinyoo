@@ -1,5 +1,6 @@
 {
   "slug": "richter-dreihundert-maenner",
+  "appThema": { "id": "fb55c64d-f03e-4316-87d8-1f4db3217ab9", "sqlDatei": "supabase/migrations/20270502090000_715_richter_oeffentlich.sql" },
   "draft": false,
   "nr": 7,
   "kachelTitel": "Dreihundert Männer — Deutsches Unternehmertum",

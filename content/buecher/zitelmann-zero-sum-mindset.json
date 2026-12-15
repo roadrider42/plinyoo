@@ -1,5 +1,6 @@
 {
   "slug": "zitelmann-zero-sum-mindset",
+  "appThema": { "id": "5dda27dd-4ee8-5737-9e82-fae52b1bf52c", "sqlDatei": "supabase/migrations/20270501090000_715_zero_sum_mindset.sql" },
   "draft": false,
   "nr": 8,
   "kachelTitel": "Zero Sum Mindset — Nullsummendenken",

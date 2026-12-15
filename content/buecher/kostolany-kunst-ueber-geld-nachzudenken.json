@@ -1,5 +1,6 @@
 {
   "slug": "kostolany-kunst-ueber-geld-nachzudenken",
+  "appThema": { "id": "26fc5cae-8794-50d2-acae-9b59fb0b38e7", "sqlDatei": "supabase/migrations/20270429090000_715_kunst_ueber_geld.sql" },
   "draft": false,
   "nr": 17,
   "kachelTitel": "Kostolany — Geld und Psychologie",
