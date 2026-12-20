@@ -1485,6 +1485,14 @@
   "bruecken": [
     {
       "von": [
+        6
+      ],
+      "titel": "Kahneman: Tatsache und Wertung (Noise)",
+      "url": "/buch/kahneman-noise/",
+      "ziel": "kahneman-noise"
+    },
+    {
+      "von": [
         3
       ],
       "titel": "Isaacson: Handlung, nicht Person",
@@ -1502,5 +1510,6 @@
   ],
   "platzhalter": false,
   "coverBreite": 1062,
-  "coverHoehe": 1500
+  "coverHoehe": 1500,
+  "liveSeit": ""
 }
