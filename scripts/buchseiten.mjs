@@ -347,17 +347,18 @@ function frageBlock(f, i, j, gesamt, quelle) {
   </div>`;
 }
 
-function kartenBlock(k, i) {
+function kartenBlock(k, i, maxFragen = 0) {
   const q = k.quelle;
+  const qs = maxFragen > 0 ? k.fragen.slice(0, maxFragen) : k.fragen;
   return `<details class="kartek" data-i="${i}" data-slug="${esc(k.slug)}"${i === 0 ? ' open' : ''}>
-  <summary><span class="ks" aria-hidden="true">✦</span><span class="kt">${esc(k.kurz)}</span><span class="kstatus">${k.fragen.length} Fragen</span></summary>
+  <summary><span class="ks" aria-hidden="true">✦</span><span class="kt">${esc(k.kurz)}</span><span class="kstatus">${qs.length === 1 ? '1 Frage' : `${qs.length} Fragen`}</span></summary>
   <article class="karte">
     <p class="kl">Lernkarte</p>
     <h3>${esc(k.titel)}</h3>
     <p>${esc(k.karte)}</p>
     ${k.buchLink ? `<p class="buchlink"><a href="${esc(k.buchLink.url)}">${esc(k.buchLink.titel)} →</a></p>` : ''}
   </article>
-  ${k.fragen.map((f, j) => frageBlock(f, i, j, k.fragen.length, q)).join('\n  ')}
+  ${qs.map((f, j) => frageBlock(f, i, j, qs.length, q)).join('\n  ')}
   <p class="quelle">Quelle: ${esc(q.titel)} — ${esc(q.herausgeber)}, abgerufen ${esc(q.abgerufen)}. <a href="${esc(q.url)}" rel="noopener">Zur Quelle</a></p>
 </details>`;
 }
@@ -387,13 +388,22 @@ function appThemaLink(b) {
 function kartenSektion(b) {
   const karten = b.kartenvoll ?? [];
   if (karten.length === 0) return '';
+  // Freier Zugang ist ein Teaser: höchstens TEASER_KARTEN Karten, je eine Frage (Heiko, 20.12.2026).
+  // Das Sternbild oben zeigt weiterhin alle Karten und die Verbindungen über die Bücher; die volle
+  // Erfahrung kommt nach der Anmeldung.
+  const TEASER_KARTEN = 5;
+  const teaser = karten.slice(0, TEASER_KARTEN);
+  const hinweis = karten.length > teaser.length
+    ? `<p class="teaser-hinweis">Der Rest der Karten und Fragen kommt mit der Anmeldung.</p>`
+    : '';
   return `<section class="sek alt" id="probe" aria-labelledby="probe-h"><div class="wrap">
   <h2 id="probe-h">${esc(b.probeTitel || 'Gehe deinen eigenen Weg durch die Karten')}</h2>
-  <p class="lead">Öffne eine Karte hier oder tippe oben einen Stern an: Die Karten deines Weges stehen zuerst. Jede Karte hat zwei bis drei Fragen. Wer alle richtig beantwortet, lässt den Stern leuchten.</p>
-  <p class="stand" id="stand" aria-live="polite">Du kannst 0 von ${karten.length} Karten.</p>
-  <div id="kartenliste" data-gesamt="${karten.length}">
-  ${karten.map((k, i) => kartenBlock(k, i)).join('\n  ')}
+  <p class="lead">Öffne eine Karte hier oder tippe oben einen Stern an: Die Karten deines Weges stehen zuerst. Im freien Zugang siehst du ${teaser.length} Karten mit je einer Frage. Wer alle richtig beantwortet, lässt den Stern leuchten.</p>
+  <p class="stand" id="stand" aria-live="polite">Du kannst 0 von ${teaser.length} Karten.</p>
+  <div id="kartenliste" data-gesamt="${teaser.length}">
+  ${teaser.map((k, i) => kartenBlock(k, i, 1)).join('\n  ')}
   </div>
+  ${hinweis}
   ${appThemaLink(b)}
 </div></section>`;
 }
