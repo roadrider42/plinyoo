@@ -1,0 +1,1828 @@
+{
+  "slug": "kahneman-noise",
+  "draft": false,
+  "nr": 14,
+  "kachelTitel": "Noise — Streuung im Urteil",
+  "kachelText": "zu Bias und Noise, System-Noise, Noise Audit und Entscheidungshygiene, mit Wissensgraph und interaktiven Fragen.",
+  "symbol": "🎯",
+  "autor": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
+  "titel": "Noise",
+  "untertitel": "Was unsere Entscheidungen verzerrt - und wie wir sie verbessern können",
+  "uebersetzer": "Thorsten Schmidt",
+  "verlag": "Siedler",
+  "erschienen": "2021",
+  "isbn": "978-3-8275-0123-3",
+  "leitfrage": "Wie unterscheiden sich Bias und Noise laut Kahneman, Sibony und Sunstein, und was lässt sich gegen Noise tun?",
+  "einordnung": "Die Karten sind der leichtgewichtige Zugang zum Thema: vom großen Bild der Urteilsstreuung über die Bausteine bis zum einzelnen Beispiel — in kleinen Schritten.",
+  "kartenIntro": "Alle 16 kannst du unten durchspielen.",
+  "karten": [
+    "Zwei Fehlerarten: Bias, Noise",
+    "Fehlergleichung: Bias², Noise²",
+    "Ermessen: Tatsache, Geschmack",
+    "System-Noise: Organisationen",
+    "Audit: Versicherung, 55 %",
+    "Audit: 208 Bundesrichter",
+    "Level-Noise: Strenge",
+    "Pattern-Noise: Einzelfälle",
+    "Occasion-Noise: Umstände",
+    "Naiver Realismus",
+    "Noise: statistisch sichtbar",
+    "Kaskade: Musik-Download",
+    "Gruppenpolarisierung",
+    "Entscheidungshygiene",
+    "Mittelung: Weisheit der Menge",
+    "Modelle und Regeln"
+  ],
+  "kartenStatus": "Jede Karte nennt ihre Quelle und hat drei Fragen.",
+  "verlagUrl": "",
+  "leseprobeUrl": "",
+  "amazonUrl": "https://www.amazon.de/dp/3827501237",
+  "cover": "",
+  "coverCredit": "",
+  "liveSeit": "",
+  "naechsteWoche": "",
+  "probeTitel": "Probier es an den Karten aus",
+  "graphTitel": "Der Wissensgraph zu Noise",
+  "knoten": [
+    {
+      "slug": "noise-bias-und-noise",
+      "titel": "Zwei Fehlerarten: Bias, Noise"
+    },
+    {
+      "slug": "noise-fehlergleichung",
+      "titel": "Fehlergleichung: Bias², Noise²"
+    },
+    {
+      "slug": "noise-ermessensfragen",
+      "titel": "Ermessen: Tatsache, Geschmack"
+    },
+    {
+      "slug": "noise-system-noise-organisationen",
+      "titel": "System-Noise: Organisationen"
+    },
+    {
+      "slug": "noise-audit-versicherung",
+      "titel": "Audit: Versicherung, 55 %"
+    },
+    {
+      "slug": "noise-audit-strafzumessung",
+      "titel": "Audit: 208 Bundesrichter"
+    },
+    {
+      "slug": "noise-level-noise",
+      "titel": "Level-Noise: Strenge"
+    },
+    {
+      "slug": "noise-pattern-noise",
+      "titel": "Pattern-Noise: Einzelfälle"
+    },
+    {
+      "slug": "noise-occasion-noise",
+      "titel": "Occasion-Noise: Umstände"
+    },
+    {
+      "slug": "noise-naiver-realismus",
+      "titel": "Naiver Realismus"
+    },
+    {
+      "slug": "noise-ist-statistisch",
+      "titel": "Noise: statistisch sichtbar"
+    },
+    {
+      "slug": "noise-informationskaskade-musik",
+      "titel": "Kaskade: Musik-Download"
+    },
+    {
+      "slug": "noise-gruppenpolarisierung",
+      "titel": "Gruppenpolarisierung"
+    },
+    {
+      "slug": "noise-entscheidungshygiene",
+      "titel": "Entscheidungshygiene"
+    },
+    {
+      "slug": "noise-mittelung-weisheit-der-menge",
+      "titel": "Mittelung: Weisheit der Menge"
+    },
+    {
+      "slug": "noise-modelle-und-regeln",
+      "titel": "Modelle und Regeln"
+    }
+  ],
+  "kanten": [
+    [
+      0,
+      1,
+      "verwandt"
+    ],
+    [
+      0,
+      3,
+      "verwandt"
+    ],
+    [
+      0,
+      10,
+      "verwandt"
+    ],
+    [
+      0,
+      13,
+      "verwandt"
+    ],
+    [
+      1,
+      2,
+      "verwandt"
+    ],
+    [
+      1,
+      14,
+      "verwandt"
+    ],
+    [
+      2,
+      5,
+      "verwandt"
+    ],
+    [
+      3,
+      4,
+      "verwandt"
+    ],
+    [
+      3,
+      5,
+      "verwandt"
+    ],
+    [
+      4,
+      9,
+      "verwandt"
+    ],
+    [
+      5,
+      6,
+      "verwandt"
+    ],
+    [
+      6,
+      7,
+      "verwandt"
+    ],
+    [
+      7,
+      8,
+      "verwandt"
+    ],
+    [
+      7,
+      9,
+      "verwandt"
+    ],
+    [
+      7,
+      15,
+      "verwandt"
+    ],
+    [
+      8,
+      14,
+      "verwandt"
+    ],
+    [
+      9,
+      10,
+      "verwandt"
+    ],
+    [
+      10,
+      13,
+      "verwandt"
+    ],
+    [
+      11,
+      12,
+      "verwandt"
+    ],
+    [
+      11,
+      14,
+      "verwandt"
+    ],
+    [
+      12,
+      13,
+      "verwandt"
+    ],
+    [
+      13,
+      14,
+      "verwandt"
+    ],
+    [
+      13,
+      15,
+      "verwandt"
+    ]
+  ],
+  "beitrag": {
+    "etikett": "",
+    "titel": "Wie sehr streuen Urteile im selben Fall? Bias und Noise nach Kahneman, Sibony und Sunstein",
+    "anreisser": "Nach Kahneman, Sibony und Sunstein schätzten Führungskräfte einer Versicherung die Differenz zwischen zwei Fachleuten im selben Fall auf 10 Prozent oder weniger; der Noise Audit ergab 55 Prozent. Wie stark Urteile streuen — und was man dagegen tun kann.",
+    "absaetze": [
+      "Daniel Kahneman war ein israelisch-US-amerikanischer Psychologe und erhielt 2002 mit Vernon L. Smith den Nobelpreis für Wirtschaftswissenschaften. Olivier Sibony ist ein französischer Hochschullehrer und Autor, der zu strategischen Entscheidungen forscht, Cass R. Sunstein Professor für Rechtswissenschaft an der Harvard University. Die Karten dieser Seite stammen aus den Markierungen eines Lesers in der deutschen Ausgabe ihres Buchs „Noise“.",
+      "Um Urteilsfehler zu verstehen, muss man nach Kahneman, Sibony und Sunstein zwei Arten unterscheiden: Bias ist die systematische Abweichung, die Verzerrung. Noise ist die Zufallsstreuung, das störende Rauschen. Bias steht in öffentlichen Diskussionen im Vordergrund, Noise bleibt hinter den Kulissen. Der Gesamtfehler setzt sich aus beidem zusammen: Bias² plus Noise². Noise zu senken lohnt sich dabei immer — egal, wie viel Bias dazukommt.",
+      "Dass Urteile in verschiedenen Fällen unterschiedlich ausfallen, ist nach den Autoren zum größten Teil gewollt. Unerwünscht ist dagegen die Streuung im selben Fall — das System-Noise. Ein Beispiel: Bei einer Versicherungsgesellschaft schätzten die meisten Führungskräfte die Differenz zwischen zwei Underwritern (Fachleuten, die Prämien festsetzen) auf 10 Prozent oder weniger. Der Noise Audit — dieselben Personen beurteilen mehrere Fälle — ergab eine mittlere Differenz von 55 Prozent, etwa das Fünffache. In einer im Buch beschriebenen Studie setzten 208 aktive Bundesrichter für 16 hypothetische Fälle ein Strafmaß fest: die mittlere Differenz zwischen den Richtern lag bei 3,8 Jahren — bei einer durchschnittlichen Strafe von 7,0 Jahren. Das nennen die Autoren alarmierend und kaum hinnehmbar.",
+      "Dahinter stecken drei Bausteine. Level-Noise ist die Streuung der Mittelwerte: wie streng urteilt ein Richter im Schnitt? Beim Pattern-Noise urteilt derselbe Richter in manchen Fällen strenger, in anderen nachsichtiger, als sein eigener Mittelwert nahelegt. Stabiles Pattern-Noise nennen die Autoren die wichtigste Komponente von System-Noise. Occasion-Noise entsteht durch flüchtige Effekte: Weinexperten bei einer Prämierung in den USA bewerteten dieselben Weine bei zwei Verkostungen nur zu 18 Prozent gleich.",
+      "Die meisten Menschen gehen nach den Autoren davon aus, dass andere die Welt genauso sehen wie sie selbst — naiver Realismus. Meinungsverschiedenheiten mit Kollegen halten wir deshalb für Fehlurteile der anderen. Noise bleibt unsichtbar, weil wir kausal denken: sichtbar wird es erst, wenn man viele ähnliche Urteile zusammen statistisch betrachtet. Der Soziologe Matthew Salganik ließ Menschen dieselben Musikstücke herunterladen — die Rangfolgen der Gruppen fielen sehr unterschiedlich aus. Informationskaskaden machen Noise zwischen Gruppen nicht nur möglich, sondern wahrscheinlich. Und Gruppen, die miteinander reden, urteilen stärker verrauscht als Gruppen, die einfach mitteln.",
+      "Gegen das Rauschen schlagen die Autoren Entscheidungshygiene vor — wie Händewaschen: unbequem, aber wirksam als Prävention. Dazu gehört, mehrere unabhängige Schätzungen zusammenzuführen: das Mitteln teilt das Noise durch die Wurzel der Zahl der Urteile. Einfache mechanische Regeln waren in 20 Studien — ausgewertet vom US-amerikanischen Klinischen Psychologen Paul Meehl — klinischen Urteilen meist überlegen. Eine Grundregel: Wertvorstellungen nicht mit Fakten vermischen. Genau das trennt auch Marshall B. Rosenbergs [[buch:gewaltfreie-kommunikation|„Gewaltfreie Kommunikation“]].",
+      "Unsere Einordnung: Vom großen Bild zum Detail — Urteile streuen, dahinterstehen zwei Fehlerarten, und ein Beispiel aus der Versicherung macht sie sichtbar. Die Karten sind der leichtgewichtige Zugang zum Thema: du steigst in kleinen Schritten ein.",
+      "Wer die Karten durchspielt, kann erkunden, wie Bias, Noise, Messung und Entscheidungshygiene zusammenhängen."
+    ],
+    "autor": "Heiko Miertzsch",
+    "grundlage": "Aus den Markierungen eines Lesers in der deutschen Ausgabe des Buchs „Noise“ (Übersetzung Thorsten Schmidt); welche Druck- oder E-Book-Ausgabe das Exemplar ist, ist nicht belegt."
+  },
+  "kartenvoll": [
+    {
+      "slug": "noise-bias-und-noise",
+      "kurz": "Zwei Fehlerarten: Bias, Noise",
+      "titel": "Zwei Arten von Fehlern: Bias und Noise",
+      "karte": "Nach Kahneman, Sibony und Sunstein setzt das Verstehen von Urteilsfehlern voraus, zwei Arten zu unterscheiden. Bias ist die systematische Abweichung, die Verzerrung. Noise ist die Zufallsstreuung, das störende Rauschen. Laut den Autoren steht Bias in öffentlichen Diskussionen im Vordergrund, während Noise im Allgemeinen hinter den Kulissen bleibt.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie beschreiben die Autoren Bias?",
+          "beleg": "Wenn wir Urteilsfehler verstehen wollen, müssen wir sowohl Bias – die systematische Abweichung, die Verzerrung – als auch Noise – die Zufallsstreuung, das störende Rauschen – verstehen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Als Abweichung, die durch mangelnde Erfahrung der Urteilenden entsteht",
+              "ok": false,
+              "fb": "Falsch: Bias ist nach den Autoren die systematische Abweichung, die Verzerrung; Noise ist die Zufallsstreuung, das störende Rauschen."
+            },
+            {
+              "text": "Als systematische Abweichung, als Verzerrung",
+              "ok": true,
+              "fb": "Richtig: Bias ist nach den Autoren die systematische Abweichung, die Verzerrung; Noise ist die Zufallsstreuung, das störende Rauschen."
+            },
+            {
+              "text": "Als Unterschied zwischen zwei Messgeräten, die dasselbe messen",
+              "ok": false,
+              "fb": "Falsch: Bias ist nach den Autoren die systematische Abweichung, die Verzerrung; Noise ist die Zufallsstreuung, das störende Rauschen."
+            },
+            {
+              "text": "Als zufällige Streuung, als störendes Rauschen im Urteil",
+              "ok": false,
+              "fb": "Falsch: Bias ist nach den Autoren die systematische Abweichung, die Verzerrung; Noise ist die Zufallsstreuung, das störende Rauschen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche der beiden Fehlerarten bleibt laut den Autoren in Diskussionen meist im Hintergrund?",
+          "beleg": "Bias ist sozusagen der Star der Show, während Noise im Allgemeinen hinter den Kulissen verborgen bleibt.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Keine von beiden, sie werden gleichermaßen ausführlich behandelt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Bias der Star der Show, während Noise im Allgemeinen hinter den Kulissen verborgen bleibt."
+            },
+            {
+              "text": "Bias, die systematische Abweichung",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Bias der Star der Show, während Noise im Allgemeinen hinter den Kulissen verborgen bleibt."
+            },
+            {
+              "text": "Beide Fehlerarten stehen gleichermaßen im Blick",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist Bias der Star der Show, während Noise im Allgemeinen hinter den Kulissen verborgen bleibt."
+            },
+            {
+              "text": "Noise, die Zufallsstreuung",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist Bias der Star der Show, während Noise im Allgemeinen hinter den Kulissen verborgen bleibt."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie beschreiben die Autoren die Behandlung beider Themen in Aufsätzen und Büchern?",
+          "beleg": "Das Thema systematische Abweichung wurde in Tausenden wissenschaftlichen Aufsätzen und Dutzenden populärwissenschaftlichen Büchern erörtert, von denen nur wenige das Problem der Zufallsstreuung überhaupt erwähnen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Systematische Abweichung ist breit erörtert, Zufallsstreuung selten erwähnt",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist systematische Abweichung in Tausenden Aufsätzen erörtert, Zufallsstreuung erwähnen nur wenige."
+            },
+            {
+              "text": "Beide Themen sind in wissenschaftlichen Aufsätzen und Büchern ähnlich ausführlich erörtert",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist systematische Abweichung in Tausenden Aufsätzen erörtert, Zufallsstreuung erwähnen nur wenige."
+            },
+            {
+              "text": "Beide Themen sind in der Fachliteratur bislang kaum behandelt und selten erwähnt worden",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist systematische Abweichung in Tausenden Aufsätzen erörtert, Zufallsstreuung erwähnen nur wenige."
+            },
+            {
+              "text": "Zufallsstreuung ist breit erörtert, systematische Abweichung selten erwähnt",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist systematische Abweichung in Tausenden Aufsätzen erörtert, Zufallsstreuung erwähnen nur wenige."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-fehlergleichung",
+      "kurz": "Fehlergleichung: Bias², Noise²",
+      "titel": "Die Fehlergleichungen: Bias und Noise im Gesamtfehler",
+      "karte": "Nach Kahneman, Sibony und Sunstein lässt sich der Einfluss von Bias und Noise auf den Fehler in zwei Fehlergleichungen fassen. Der Fehler einer einzelnen Messung ist Bias plus Streuungsfehler; der Gesamtfehler (mittlerer quadratischer Fehler, MQF) ist Bias² plus Noise². Das Maß geht auf die Methode der kleinsten Quadrate des 1777 geborenen Mathematikers Carl Friedrich Gauß zurück. Laut den Autoren ist der Nutzen, Noise zu verringern, unabhängig vom Ausmaß an Bias.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie lautet die Gleichung für den Fehler in einer einzelnen Messung?",
+          "beleg": "Fehler in einer einzelnen Messung = Bias + Streuungsfehler",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Bias minus Streuungsfehler",
+              "ok": false,
+              "fb": "Falsch: Der Fehler in einer einzelnen Messung ist nach den Autoren Bias plus Streuungsfehler."
+            },
+            {
+              "text": "Streuungsfehler geteilt durch Bias",
+              "ok": false,
+              "fb": "Falsch: Der Fehler in einer einzelnen Messung ist nach den Autoren Bias plus Streuungsfehler."
+            },
+            {
+              "text": "Bias plus Streuungsfehler",
+              "ok": true,
+              "fb": "Richtig: Der Fehler in einer einzelnen Messung ist nach den Autoren Bias plus Streuungsfehler."
+            },
+            {
+              "text": "Bias multipliziert mit Streuungsfehler",
+              "ok": false,
+              "fb": "Falsch: Der Fehler in einer einzelnen Messung ist nach den Autoren Bias plus Streuungsfehler."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie lautet die Gleichung für den Gesamtfehler (MQF)?",
+          "beleg": "Gesamtfehler (MQF) = Bias² + Noise²",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Bias zum Quadrat mal Noise zum Quadrat",
+              "ok": false,
+              "fb": "Falsch: Der Gesamtfehler (MQF) ist nach den Autoren Bias² + Noise²."
+            },
+            {
+              "text": "Die Summe aus Bias und dem Quadrat von Noise",
+              "ok": false,
+              "fb": "Falsch: Der Gesamtfehler (MQF) ist nach den Autoren Bias² + Noise²."
+            },
+            {
+              "text": "Bias zum Quadrat plus Noise zum Quadrat",
+              "ok": true,
+              "fb": "Richtig: Der Gesamtfehler (MQF) ist nach den Autoren Bias² + Noise²."
+            },
+            {
+              "text": "Bias plus Noise, jeweils ohne Quadrate",
+              "ok": false,
+              "fb": "Falsch: Der Gesamtfehler (MQF) ist nach den Autoren Bias² + Noise²."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was gilt für den Nutzen, Noise zu verringern, im Verhältnis zum Ausmaß an Bias?",
+          "beleg": "In Bezug auf den Gesamtfehler sind Noise und Bias unabhängig: Der Nutzen der Verringerung von Noise ist der gleiche, unabhängig von dem Ausmaß an Bias.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Er ist unabhängig vom Ausmaß an Bias gleich groß",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist der Nutzen, Noise zu verringern, unabhängig vom Ausmaß an Bias derselbe."
+            },
+            {
+              "text": "Er entsteht erst, wenn der Bias vorher beseitigt wurde",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist der Nutzen, Noise zu verringern, unabhängig vom Ausmaß an Bias derselbe."
+            },
+            {
+              "text": "Er wächst mit dem Ausmaß an Bias an und ist dann größer",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist der Nutzen, Noise zu verringern, unabhängig vom Ausmaß an Bias derselbe."
+            },
+            {
+              "text": "Er sinkt mit dem Ausmaß an Bias deutlich ab",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist der Nutzen, Noise zu verringern, unabhängig vom Ausmaß an Bias derselbe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-ermessensfragen",
+      "kurz": "Ermessen: Tatsache, Geschmack",
+      "titel": "Ermessensfragen: zwischen Tatsache und Geschmack",
+      "karte": "Nach Kahneman, Sibony und Sunstein liegen Fragen der Beurteilung (Ermessensfragen) zwischen Tatsachen, die sich berechnen lassen, und Geschmacks- oder Ansichtssachen. Sie sind durch die Erwartung begrenzter Uneinigkeit definiert. Jede Entscheidung erfordert laut den Autoren prädiktive Urteile (Vorhersagen) und wertende Urteile (Abwägungen von Vor- und Nachteilen); die Grenze zwischen beiden sei unscharf. Als Grundregel guter Entscheidungsfindung nennen sie, Wertvorstellungen nicht mit Fakten zu vermengen.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Zwischen welchen beiden Arten von Fragen liegen Fragen der Beurteilung?",
+          "beleg": "Fragen der Beurteilung – und dazu gehören auch fachliche Urteile – liegen sozusagen zwischen Tatsachen beziehungsweise Fragen, die durch Berechnung gelöst werden können, einerseits und Geschmacks- oder Ansichtssachen andererseits.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Zwischen Fragen für Fachleute und Fragen für Laien im Alltag",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung liegen nach den Autoren zwischen berechenbaren Tatsachen und Geschmacks- oder Ansichtssachen."
+            },
+            {
+              "text": "Zwischen berechenbaren Tatsachen und Geschmacks- oder Ansichtssachen",
+              "ok": true,
+              "fb": "Richtig: Fragen der Beurteilung liegen nach den Autoren zwischen berechenbaren Tatsachen und Geschmacks- oder Ansichtssachen."
+            },
+            {
+              "text": "Zwischen Vorhersagen über die Zukunft und Urteilen über die Vergangenheit",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung liegen nach den Autoren zwischen berechenbaren Tatsachen und Geschmacks- oder Ansichtssachen."
+            },
+            {
+              "text": "Zwischen einmaligen und wiederkehrenden Entscheidungen in Unternehmen",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung liegen nach den Autoren zwischen berechenbaren Tatsachen und Geschmacks- oder Ansichtssachen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wodurch sind Fragen der Beurteilung nach den Autoren definiert?",
+          "beleg": "Sie sind definiert durch die Erwartung begrenzter Uneinigkeit.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Durch die Erwartung beliebig weit auseinanderliegender Meinungen",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung sind nach den Autoren durch die Erwartung begrenzter Uneinigkeit definiert."
+            },
+            {
+              "text": "Durch die Erwartung begrenzter Uneinigkeit",
+              "ok": true,
+              "fb": "Richtig: Fragen der Beurteilung sind nach den Autoren durch die Erwartung begrenzter Uneinigkeit definiert."
+            },
+            {
+              "text": "Durch die Erwartung weitgehender Einigkeit unter den Fachleuten",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung sind nach den Autoren durch die Erwartung begrenzter Uneinigkeit definiert."
+            },
+            {
+              "text": "Durch die Erwartung, dass ein Rechenweg die Antwort liefert",
+              "ok": false,
+              "fb": "Falsch: Fragen der Beurteilung sind nach den Autoren durch die Erwartung begrenzter Uneinigkeit definiert."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was nennen die Autoren als Grundregel guter Entscheidungsfindung im Umgang mit Werten?",
+          "beleg": "Eine weithin anerkannte Grundregel guter Entscheidungsfindung lautet, dass man dabei seine Wertvorstellungen nicht mit Fakten vermengen sollte.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wertvorstellungen nicht mit Fakten zu vermengen",
+              "ok": true,
+              "fb": "Richtig: Als Grundregel guter Entscheidungsfindung nennen die Autoren, Wertvorstellungen nicht mit Fakten zu vermengen."
+            },
+            {
+              "text": "Fakten und Wertvorstellungen in einem Urteil gleich zu gewichten und zu mischen",
+              "ok": false,
+              "fb": "Falsch: Als Grundregel guter Entscheidungsfindung nennen die Autoren, Wertvorstellungen nicht mit Fakten zu vermengen."
+            },
+            {
+              "text": "Wertvorstellungen zuerst festzulegen und die Fakten danach auszuwählen",
+              "ok": false,
+              "fb": "Falsch: Als Grundregel guter Entscheidungsfindung nennen die Autoren, Wertvorstellungen nicht mit Fakten zu vermengen."
+            },
+            {
+              "text": "Wertvorstellungen in der Gruppe abzustimmen und die Fakten anzupassen",
+              "ok": false,
+              "fb": "Falsch: Als Grundregel guter Entscheidungsfindung nennen die Autoren, Wertvorstellungen nicht mit Fakten zu vermengen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-system-noise-organisationen",
+      "kurz": "System-Noise: Organisationen",
+      "titel": "System-Noise: Streuung im selben Fall innerhalb einer Organisation",
+      "karte": "Nach Kahneman, Sibony und Sunstein ist ein Großteil der Uneinheitlichkeit von Urteilen in verschiedenen Fällen gewollt; unerwünscht ist die Streuung von Urteilen im selben Fall, das System-Noise. System-Noise ist ein Problem von Systemen, also von Organisationen, nicht von Märkten. Märkte beruhen auf unterschiedlichen Einschätzungen. Als Beispiel nennen die Autoren 42 erfahrene Anlageexperten eines Unternehmens, die den fairen Wert einer Aktie schätzten: Der Noise-Medianwert betrug 41 Prozent.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie hoch war der Noise-Medianwert bei den 42 Anlageexperten, die eine Aktie bewerteten?",
+          "beleg": "Der Noise-Medianwert, der auf die gleiche Weise wie bei der Versicherungsgesellschaft ermittelt wurde, betrug 41 Prozent.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "94 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei den 42 Anlageexperten betrug der Noise-Medianwert nach den Autoren 41 Prozent."
+            },
+            {
+              "text": "10 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei den 42 Anlageexperten betrug der Noise-Medianwert nach den Autoren 41 Prozent."
+            },
+            {
+              "text": "55 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei den 42 Anlageexperten betrug der Noise-Medianwert nach den Autoren 41 Prozent."
+            },
+            {
+              "text": "41 Prozent",
+              "ok": true,
+              "fb": "Richtig: Bei den 42 Anlageexperten betrug der Noise-Medianwert nach den Autoren 41 Prozent."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welche Streuung nennen die Autoren System-Noise?",
+          "beleg": "Allerdings ist die Streuung von Urteilen in demselben Fall nach wie vor unerwünscht – es ist System-Noise.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Streuung von Urteilen im selben Fall",
+              "ok": true,
+              "fb": "Richtig: Die unerwünschte Streuung von Urteilen im selben Fall heißt nach den Autoren System-Noise."
+            },
+            {
+              "text": "Die Streuung der Meinungen zwischen zwei Organisationen",
+              "ok": false,
+              "fb": "Falsch: Die unerwünschte Streuung von Urteilen im selben Fall heißt nach den Autoren System-Noise."
+            },
+            {
+              "text": "Die Streuung der Kurse an einem Aktienmarkt",
+              "ok": false,
+              "fb": "Falsch: Die unerwünschte Streuung von Urteilen im selben Fall heißt nach den Autoren System-Noise."
+            },
+            {
+              "text": "Die Streuung von Urteilen in verschiedenen Fällen",
+              "ok": false,
+              "fb": "Falsch: Die unerwünschte Streuung von Urteilen im selben Fall heißt nach den Autoren System-Noise."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Worauf beruhen Märkte nach den Autoren, im Unterschied zu Organisationen?",
+          "beleg": "Wenn Börsenhändler den Wert einer Aktie unterschiedlich beurteilen, verdienen einige von ihnen Geld, während andere dies nicht tun. Märkte beruhen auf unterschiedlichen Einschätzungen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Auf Urteilen, die ein einzelner Fachmann für das System fällt",
+              "ok": false,
+              "fb": "Falsch: Märkte beruhen nach den Autoren auf unterschiedlichen Einschätzungen; System-Noise ist ein Problem von Organisationen."
+            },
+            {
+              "text": "Auf unterschiedlichen Einschätzungen",
+              "ok": true,
+              "fb": "Richtig: Märkte beruhen nach den Autoren auf unterschiedlichen Einschätzungen; System-Noise ist ein Problem von Organisationen."
+            },
+            {
+              "text": "Auf Regeln, die von einer Organisation vorgegeben werden",
+              "ok": false,
+              "fb": "Falsch: Märkte beruhen nach den Autoren auf unterschiedlichen Einschätzungen; System-Noise ist ein Problem von Organisationen."
+            },
+            {
+              "text": "Auf einheitlichen Einschätzungen innerhalb des Marktes",
+              "ok": false,
+              "fb": "Falsch: Märkte beruhen nach den Autoren auf unterschiedlichen Einschätzungen; System-Noise ist ein Problem von Organisationen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-audit-versicherung",
+      "kurz": "Audit: Versicherung, 55 %",
+      "titel": "Noise Audit in der Versicherung: erwartet 10 Prozent, gemessen 55 Prozent",
+      "karte": "Nach Kahneman, Sibony und Sunstein befragten sie Führungskräfte einer Versicherungsgesellschaft nach der erwarteten Differenz zwischen zwei Underwritern (Fachleuten, die Prämien festsetzen) im selben Fall. Die meisten schätzten 10 Prozent oder weniger. Der Noise Audit, bei dem dieselben Personen mehrere Fälle beurteilen, ergab eine mittlere Differenz von 55 Prozent, etwa das Fünffache. Setzt ein Underwriter 9.500 Dollar fest, lautet das Angebot des zweiten nach den Autoren 16.700 Dollar.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Welche Differenz schätzten die meisten Führungskräfte der Versicherung?",
+          "beleg": "Die meisten Führungskräfte der Versicherung schätzten 10 Prozent oder weniger.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Etwa 55 Prozent der Prämie",
+              "ok": false,
+              "fb": "Falsch: Die meisten Führungskräfte der Versicherung schätzten nach den Autoren 10 Prozent oder weniger."
+            },
+            {
+              "text": "Rund 40 Prozent der Prämie",
+              "ok": false,
+              "fb": "Falsch: Die meisten Führungskräfte der Versicherung schätzten nach den Autoren 10 Prozent oder weniger."
+            },
+            {
+              "text": "10 Prozent oder weniger",
+              "ok": true,
+              "fb": "Richtig: Die meisten Führungskräfte der Versicherung schätzten nach den Autoren 10 Prozent oder weniger."
+            },
+            {
+              "text": "Zwischen 20 und 30 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die meisten Führungskräfte der Versicherung schätzten nach den Autoren 10 Prozent oder weniger."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie groß war die mittlere Differenz beim Underwriting im Noise Audit?",
+          "beleg": "Nach Auswertung unserer Daten gelangten wir zu dem Ergebnis, dass die mittlere Differenz beim Underwriting 55 Prozent betrug, also etwa das Fünffache dessen, was die meisten Leute, einschließlich der Führungskräfte der Versicherung, erwarten würden.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "10 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die mittlere Differenz beim Underwriting betrug nach den Autoren 55 Prozent."
+            },
+            {
+              "text": "41 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die mittlere Differenz beim Underwriting betrug nach den Autoren 55 Prozent."
+            },
+            {
+              "text": "15 Prozent",
+              "ok": false,
+              "fb": "Falsch: Die mittlere Differenz beim Underwriting betrug nach den Autoren 55 Prozent."
+            },
+            {
+              "text": "55 Prozent",
+              "ok": true,
+              "fb": "Richtig: Die mittlere Differenz beim Underwriting betrug nach den Autoren 55 Prozent."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welches Angebot nennt das Buch für den zweiten Underwriter, wenn der erste 9.500 Dollar festsetzt?",
+          "beleg": "Wenn ein Underwriter eine Prämie von 9.500 Dollar festsetzt, lautet das Angebot des zweiten nicht etwa 10.500, sondern 16.700 Dollar.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "10.500 Dollar",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren lautet das Angebot des zweiten Underwriters 16.700 Dollar."
+            },
+            {
+              "text": "16.700 Dollar",
+              "ok": true,
+              "fb": "Richtig: Nach dem Beispiel der Autoren lautet das Angebot des zweiten Underwriters 16.700 Dollar."
+            },
+            {
+              "text": "19.000 Dollar",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren lautet das Angebot des zweiten Underwriters 16.700 Dollar."
+            },
+            {
+              "text": "14.250 Dollar",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren lautet das Angebot des zweiten Underwriters 16.700 Dollar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-audit-strafzumessung",
+      "kurz": "Audit: 208 Bundesrichter",
+      "titel": "Noise Audit der Strafzumessung: 208 Bundesrichter, 16 Fälle",
+      "karte": "Nach Kahneman, Sibony und Sunstein legte eine im Buch beschriebene Studie 208 aktiven Bundesrichtern 16 hypothetische Fälle vor, in denen der Angeklagte schuldig gesprochen worden war; die Richter setzten jeweils ein Strafmaß fest. Für den durchschnittlichen Fall betrug das mittlere Strafmaß 7,0 Jahre, die Standardabweichung 3,4 Jahre. Eine objektive Methode, den wahren Wert einer Strafe zu ermitteln, gibt es nach den Autoren nicht. Die mittlere absolute Differenz zwischen Richtern von 3,8 Jahren nennen sie alarmierend und unannehmbar.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie viele aktive Bundesrichter nahmen an der Studie teil?",
+          "beleg": "Die Forscher führten sorgfältig strukturierte Interviews mit 208 aktiven Bundesrichtern durch,",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "208",
+              "ok": true,
+              "fb": "Richtig: An der Studie nahmen nach den Autoren 208 aktive Bundesrichter teil."
+            },
+            {
+              "text": "240",
+              "ok": false,
+              "fb": "Falsch: An der Studie nahmen nach den Autoren 208 aktive Bundesrichter teil."
+            },
+            {
+              "text": "160",
+              "ok": false,
+              "fb": "Falsch: An der Studie nahmen nach den Autoren 208 aktive Bundesrichter teil."
+            },
+            {
+              "text": "416",
+              "ok": false,
+              "fb": "Falsch: An der Studie nahmen nach den Autoren 208 aktive Bundesrichter teil."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie hoch war das mittlere Strafmaß im durchschnittlichen Fall?",
+          "beleg": "Für den durchschnittlichen Fall betrug das mittlere Strafmaß 7,0 Jahre, und die Standardabweichung um diesen Mittelwert war 3,4 Jahre.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "3,8 Jahre",
+              "ok": false,
+              "fb": "Falsch: Das mittlere Strafmaß betrug im durchschnittlichen Fall nach den Autoren 7,0 Jahre."
+            },
+            {
+              "text": "7,0 Jahre",
+              "ok": true,
+              "fb": "Richtig: Das mittlere Strafmaß betrug im durchschnittlichen Fall nach den Autoren 7,0 Jahre."
+            },
+            {
+              "text": "10,5 Jahre",
+              "ok": false,
+              "fb": "Falsch: Das mittlere Strafmaß betrug im durchschnittlichen Fall nach den Autoren 7,0 Jahre."
+            },
+            {
+              "text": "3,4 Jahre",
+              "ok": false,
+              "fb": "Falsch: Das mittlere Strafmaß betrug im durchschnittlichen Fall nach den Autoren 7,0 Jahre."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie bewerten die Autoren die mittlere Differenz von 3,8 Jahren zwischen Richtern?",
+          "beleg": "Eine mittlere absolute Differenz zwischen Richtern von 3,8 Jahren bei einer durchschnittlichen Strafe von 7,0 Jahren ist ein alarmierendes und unseres Erachtens unannehmbares Ergebnis.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Als erwartbar und für ein Rechtssystem tolerierbar",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist die mittlere Differenz von 3,8 Jahren ein alarmierendes und unannehmbares Ergebnis."
+            },
+            {
+              "text": "Als alarmierend und unannehmbar",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren ist die mittlere Differenz von 3,8 Jahren ein alarmierendes und unannehmbares Ergebnis."
+            },
+            {
+              "text": "Als unvermeidlich, weil die Fälle einander nicht gleichen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist die mittlere Differenz von 3,8 Jahren ein alarmierendes und unannehmbares Ergebnis."
+            },
+            {
+              "text": "Als gering, weil die Strafen im Mittel übereinstimmen",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren ist die mittlere Differenz von 3,8 Jahren ein alarmierendes und unannehmbares Ergebnis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-level-noise",
+      "kurz": "Level-Noise: Strenge",
+      "titel": "Level-Noise: Strenge und Nachsicht verschiedener Richter",
+      "karte": "Nach Kahneman, Sibony und Sunstein ist Level-Noise die Streuung des Mittelwerts der Urteile verschiedener Richter. In der Studie zur Strafzumessung betrug die Standardabweichung der Mittelwerte der einzelnen Richter 2,4 Jahre. Die Autoren führen die Unterschiede auf Merkmale der Richter zurück, etwa Vorgeschichte, Lebenserfahrungen und politische Einstellungen. Die durchschnittliche Strafzumessung eines Richters gleiche einem Persönlichkeitsmerkmal.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was bezeichnet Level-Noise?",
+          "beleg": "Level-Noise ist die Streuung des Mittelwerts der Urteile verschiedener Richter.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Streuung der Mittelwerte der Urteile verschiedener Richter",
+              "ok": true,
+              "fb": "Richtig: Level-Noise ist nach den Autoren die Streuung des Mittelwerts der Urteile verschiedener Richter."
+            },
+            {
+              "text": "Die Streuung der Urteile eines Richters über mehrere Tage hinweg",
+              "ok": false,
+              "fb": "Falsch: Level-Noise ist nach den Autoren die Streuung des Mittelwerts der Urteile verschiedener Richter."
+            },
+            {
+              "text": "Die Abweichung der Strafen vom wahren Wert eines Falls",
+              "ok": false,
+              "fb": "Falsch: Level-Noise ist nach den Autoren die Streuung des Mittelwerts der Urteile verschiedener Richter."
+            },
+            {
+              "text": "Die Streuung der Urteile eines Richters in einzelnen Fällen",
+              "ok": false,
+              "fb": "Falsch: Level-Noise ist nach den Autoren die Streuung des Mittelwerts der Urteile verschiedener Richter."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie groß war die Standardabweichung der durchschnittlichen Strafmaße der einzelnen Richter?",
+          "beleg": "Es zeigt sich, dass es hier große Unterschiede zwischen den Richtern gibt. Die Standardabweichung der Werte in der Spalte ganz rechts betrug 2,4 Jahre.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "2,4 Jahre",
+              "ok": true,
+              "fb": "Richtig: Die Standardabweichung der durchschnittlichen Strafmaße der Richter betrug nach den Autoren 2,4 Jahre."
+            },
+            {
+              "text": "7,0 Jahre",
+              "ok": false,
+              "fb": "Falsch: Die Standardabweichung der durchschnittlichen Strafmaße der Richter betrug nach den Autoren 2,4 Jahre."
+            },
+            {
+              "text": "3,4 Jahre",
+              "ok": false,
+              "fb": "Falsch: Die Standardabweichung der durchschnittlichen Strafmaße der Richter betrug nach den Autoren 2,4 Jahre."
+            },
+            {
+              "text": "3,8 Jahre",
+              "ok": false,
+              "fb": "Falsch: Die Standardabweichung der durchschnittlichen Strafmaße der Richter betrug nach den Autoren 2,4 Jahre."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Womit vergleichen die Autoren die durchschnittliche Strafzumessung eines Richters?",
+          "beleg": "Daraus lässt sich folgern, dass die durchschnittliche Strafzumessung (eines Richters) einem Persönlichkeitsmerkmal gleicht.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Mit einer Funktion der Schwere des einzelnen Falls",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gleicht die durchschnittliche Strafzumessung eines Richters einem Persönlichkeitsmerkmal."
+            },
+            {
+              "text": "Mit einem Messfehler des verwendeten Fragebogens",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gleicht die durchschnittliche Strafzumessung eines Richters einem Persönlichkeitsmerkmal."
+            },
+            {
+              "text": "Mit einer Folge von Tagesstimmung und Wetter",
+              "ok": false,
+              "fb": "Falsch: Nach den Autoren gleicht die durchschnittliche Strafzumessung eines Richters einem Persönlichkeitsmerkmal."
+            },
+            {
+              "text": "Mit einem Persönlichkeitsmerkmal",
+              "ok": true,
+              "fb": "Richtig: Nach den Autoren gleicht die durchschnittliche Strafzumessung eines Richters einem Persönlichkeitsmerkmal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-pattern-noise",
+      "kurz": "Pattern-Noise: Einzelfälle",
+      "titel": "Pattern-Noise: Urteilsmuster einzelner Richter in einzelnen Fällen",
+      "karte": "Nach Kahneman, Sibony und Sunstein betrug in der Strafzumessungsstudie das Level-Noise 2,4 Jahre und das System-Noise 3,4 Jahre. Die weitere Komponente nennen sie Pattern-Noise: Richter urteilen in manchen Fällen strenger, in anderen nachsichtiger, als es ihrem eigenen Mittelwert entspricht. Mehrdeutige Fälle mit widersprüchlichen Hinweisen erzeugen laut den Autoren Pattern-Noise, weil man sie auf mehr als eine Weise deuten kann. Als wichtigste Komponente von System-Noise bezeichnen sie stabiles Pattern-Noise.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie nennen die Autoren die Komponente von System-Noise, die über Level-Noise hinausgeht?",
+          "beleg": "Dieser Unterschied deutet darauf hin, dass System-Noise mehr beinhaltet als nur Unterschiede in der durchschnittlichen Urteilsstrenge zwischen verschiedenen Richtern. Wir werden diese weitere Komponente von Noise Pattern-Noise nennen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Gruppen-Noise",
+              "ok": false,
+              "fb": "Falsch: Die weitere Komponente von System-Noise nennen die Autoren Pattern-Noise."
+            },
+            {
+              "text": "Level-Noise",
+              "ok": false,
+              "fb": "Falsch: Die weitere Komponente von System-Noise nennen die Autoren Pattern-Noise."
+            },
+            {
+              "text": "Occasion-Noise",
+              "ok": false,
+              "fb": "Falsch: Die weitere Komponente von System-Noise nennen die Autoren Pattern-Noise."
+            },
+            {
+              "text": "Pattern-Noise",
+              "ok": true,
+              "fb": "Richtig: Die weitere Komponente von System-Noise nennen die Autoren Pattern-Noise."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Warum weisen komplexe Probleme nach den Autoren mehr Noise auf als einfache?",
+          "beleg": "Mehrdeutigkeit erklärt auch, warum komplexe Probleme mehr Noise aufweisen als einfache. Die Regel ist simpel: Wenn man etwas auf mehr als eine Weise deuten kann, wird es auch unterschiedlich gedeutet werden.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie verlangen mehr Zeit, sodass Stimmungen stärker wirken",
+              "ok": false,
+              "fb": "Falsch: Mehrdeutige Probleme werden nach den Autoren unterschiedlich gedeutet und weisen deshalb mehr Noise auf."
+            },
+            {
+              "text": "Sie sind mehrdeutig und werden unterschiedlich gedeutet",
+              "ok": true,
+              "fb": "Richtig: Mehrdeutige Probleme werden nach den Autoren unterschiedlich gedeutet und weisen deshalb mehr Noise auf."
+            },
+            {
+              "text": "Sie enthalten mehr Zahlen, die sich leicht verwechseln lassen",
+              "ok": false,
+              "fb": "Falsch: Mehrdeutige Probleme werden nach den Autoren unterschiedlich gedeutet und weisen deshalb mehr Noise auf."
+            },
+            {
+              "text": "Sie werden von weniger Fachleuten beurteilt und gelten als vertraulich",
+              "ok": false,
+              "fb": "Falsch: Mehrdeutige Probleme werden nach den Autoren unterschiedlich gedeutet und weisen deshalb mehr Noise auf."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welche Komponente von System-Noise nennen die Autoren die wichtigste?",
+          "beleg": "Die wichtigste Komponente von System-Noise ist diejenige, die wir anfänglich vernachlässigt hatten: stabiles Pattern-Noise, die Variabilität der Urteile von Richtern in besonderen Fällen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Stabiles Pattern-Noise, die Streuung in besonderen Fällen",
+              "ok": true,
+              "fb": "Richtig: Als wichtigste Komponente von System-Noise bezeichnen die Autoren stabiles Pattern-Noise."
+            },
+            {
+              "text": "Level-Noise, die Unterschiede in der Strenge der Richter",
+              "ok": false,
+              "fb": "Falsch: Als wichtigste Komponente von System-Noise bezeichnen die Autoren stabiles Pattern-Noise."
+            },
+            {
+              "text": "Occasion-Noise, die Schwankung einer Person im Zeitverlauf",
+              "ok": false,
+              "fb": "Falsch: Als wichtigste Komponente von System-Noise bezeichnen die Autoren stabiles Pattern-Noise."
+            },
+            {
+              "text": "Bias, die systematische Abweichung der Urteile insgesamt",
+              "ok": false,
+              "fb": "Falsch: Als wichtigste Komponente von System-Noise bezeichnen die Autoren stabiles Pattern-Noise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-occasion-noise",
+      "kurz": "Occasion-Noise: Umstände",
+      "titel": "Occasion-Noise: dieselbe Person, andere Umstände",
+      "karte": "Nach Kahneman, Sibony und Sunstein heißt die Streuung, die auf flüchtige Effekte zurückzuführen ist, Occasion-Noise. Als Beispiele nennen sie Weinexperten bei einer Prämierung in den USA, die dieselben Weine bei zwei Verkostungen nur zu 18 Prozent gleich bewerteten. Asylrichter in den Vereinigten Staaten gewähren mit einer 19 Prozent niedrigeren Wahrscheinlichkeit Asyl, wenn sie den vorangehenden beiden Anträgen stattgegeben haben. Laut den Autoren sind wir nicht durchgehend dieselbe Person.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie nennen die Autoren Streuung, die auf flüchtige Effekte zurückgeht?",
+          "beleg": "Wir werden die Streuung, die auf flüchtige Effekte zurückzuführen ist, Occasion-Noise nennen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Level-Noise",
+              "ok": false,
+              "fb": "Falsch: Streuung durch flüchtige Effekte heißt nach den Autoren Occasion-Noise."
+            },
+            {
+              "text": "System-Noise",
+              "ok": false,
+              "fb": "Falsch: Streuung durch flüchtige Effekte heißt nach den Autoren Occasion-Noise."
+            },
+            {
+              "text": "Pattern-Noise",
+              "ok": false,
+              "fb": "Falsch: Streuung durch flüchtige Effekte heißt nach den Autoren Occasion-Noise."
+            },
+            {
+              "text": "Occasion-Noise",
+              "ok": true,
+              "fb": "Richtig: Streuung durch flüchtige Effekte heißt nach den Autoren Occasion-Noise."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Welcher Anteil der Weine wurde bei der zweiten Verkostung gleich bewertet?",
+          "beleg": "Als Weinexperten bei einer bedeutenden Weinprämierung in den USA dieselben Weine zweimal verkosteten, bewerteten sie nur 18 Prozent gleich",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "78 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei der zweiten Verkostung bewerteten die Weinexperten nach den Autoren 18 Prozent der Weine gleich."
+            },
+            {
+              "text": "18 Prozent",
+              "ok": true,
+              "fb": "Richtig: Bei der zweiten Verkostung bewerteten die Weinexperten nach den Autoren 18 Prozent der Weine gleich."
+            },
+            {
+              "text": "58 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei der zweiten Verkostung bewerteten die Weinexperten nach den Autoren 18 Prozent der Weine gleich."
+            },
+            {
+              "text": "38 Prozent",
+              "ok": false,
+              "fb": "Falsch: Bei der zweiten Verkostung bewerteten die Weinexperten nach den Autoren 18 Prozent der Weine gleich."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wie ändert sich die Wahrscheinlichkeit einer Asylgewährung nach zwei vorherigen Stattgaben?",
+          "beleg": "Asylrichter in den Vereinigten Staaten gewähren mit einer 19 Prozent niedrigeren Wahrscheinlichkeit Asyl, wenn sie den vorangehenden beiden Anträgen stattgegeben haben.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie ist um 19 Prozent höher",
+              "ok": false,
+              "fb": "Falsch: Nach zwei Stattgaben ist die Wahrscheinlichkeit einer Asylgewährung nach den Autoren um 19 Prozent niedriger."
+            },
+            {
+              "text": "Sie ist um 19 Prozent niedriger",
+              "ok": true,
+              "fb": "Richtig: Nach zwei Stattgaben ist die Wahrscheinlichkeit einer Asylgewährung nach den Autoren um 19 Prozent niedriger."
+            },
+            {
+              "text": "Sie ist um 9 Prozent niedriger",
+              "ok": false,
+              "fb": "Falsch: Nach zwei Stattgaben ist die Wahrscheinlichkeit einer Asylgewährung nach den Autoren um 19 Prozent niedriger."
+            },
+            {
+              "text": "Sie bleibt bei geänderter Reihenfolge der Anträge unverändert",
+              "ok": false,
+              "fb": "Falsch: Nach zwei Stattgaben ist die Wahrscheinlichkeit einer Asylgewährung nach den Autoren um 19 Prozent niedriger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-naiver-realismus",
+      "kurz": "Naiver Realismus",
+      "titel": "Naiver Realismus: Warum Uneinigkeit unbemerkt bleibt",
+      "karte": "Nach Kahneman, Sibony und Sunstein leben die meisten Menschen mit der Überzeugung, die Welt so wahrzunehmen, wie sie ist, und dass andere sie genauso wahrnehmen. Diese Anschauung heißt naiver Realismus. Meinungsverschiedenheiten mit Kollegen erleben wir laut den Autoren als Fehlurteile der anderen; mit vagen vereinbarten Regeln lässt sich reibungslos zusammenarbeiten, ohne zu bemerken, dass Kollegen die Welt anders sehen. Das Vertrauen einer Underwriterin wuchs, weil sie lernte, mit ihrem früheren Selbst übereinzustimmen.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie nennen die Autoren die Anschauung, dass andere die Welt genauso wahrnehmen wie man selbst?",
+          "beleg": "Diese Anschauung, der sogenannte naive Realismus, ist von zentraler Bedeutung für unsere Überzeugung, dass wir mit allen anderen Menschen eine bestimmte Sicht der Wirklichkeit teilen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Objektive Unwissenheit",
+              "ok": false,
+              "fb": "Falsch: Die Anschauung, andere nähmen die Welt genauso wahr, heißt nach den Autoren naiver Realismus."
+            },
+            {
+              "text": "Gruppenpolarisierung",
+              "ok": false,
+              "fb": "Falsch: Die Anschauung, andere nähmen die Welt genauso wahr, heißt nach den Autoren naiver Realismus."
+            },
+            {
+              "text": "Naiver Realismus",
+              "ok": true,
+              "fb": "Richtig: Die Anschauung, andere nähmen die Welt genauso wahr, heißt nach den Autoren naiver Realismus."
+            },
+            {
+              "text": "Informationskaskade",
+              "ok": false,
+              "fb": "Falsch: Die Anschauung, andere nähmen die Welt genauso wahr, heißt nach den Autoren naiver Realismus."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie erleben wir nach den Autoren gelegentliche Meinungsverschiedenheiten mit Kollegen?",
+          "beleg": "Die gelegentlichen Meinungsverschiedenheiten mit Kollegen erleben wir als Fehlurteile ihrerseits.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Als Folge unterschiedlicher Wahrnehmung der Wirklichkeit",
+              "ok": false,
+              "fb": "Falsch: Meinungsverschiedenheiten mit Kollegen erleben wir nach den Autoren als Fehlurteile ihrerseits."
+            },
+            {
+              "text": "Als Anlass, die eigene Sichtweise zu überprüfen",
+              "ok": false,
+              "fb": "Falsch: Meinungsverschiedenheiten mit Kollegen erleben wir nach den Autoren als Fehlurteile ihrerseits."
+            },
+            {
+              "text": "Als Hinweis auf vage vereinbarte Regeln im Team",
+              "ok": false,
+              "fb": "Falsch: Meinungsverschiedenheiten mit Kollegen erleben wir nach den Autoren als Fehlurteile ihrerseits."
+            },
+            {
+              "text": "Als Fehlurteile der Kollegen",
+              "ok": true,
+              "fb": "Richtig: Meinungsverschiedenheiten mit Kollegen erleben wir nach den Autoren als Fehlurteile ihrerseits."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Wodurch wuchs das Vertrauen der Underwriterin in ihre Urteilskraft?",
+          "beleg": "In dem Maße, wie die Underwriterin im Lauf der Zeit lernte, mit ihrem früheren Selbst übereinzustimmen, wuchs ihr Vertrauen in ihre Urteilskraft.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie glich ihre Urteile zunehmend mit denen ihrer Kollegen ab",
+              "ok": false,
+              "fb": "Falsch: Das Vertrauen der Underwriterin wuchs nach den Autoren, weil sie mit ihrem früheren Selbst übereinstimmte."
+            },
+            {
+              "text": "Sie ließ ihre Urteile regelmäßig von einem Vorgesetzten prüfen",
+              "ok": false,
+              "fb": "Falsch: Das Vertrauen der Underwriterin wuchs nach den Autoren, weil sie mit ihrem früheren Selbst übereinstimmte."
+            },
+            {
+              "text": "Sie stimmte zunehmend mit ihrem früheren Selbst überein",
+              "ok": true,
+              "fb": "Richtig: Das Vertrauen der Underwriterin wuchs nach den Autoren, weil sie mit ihrem früheren Selbst übereinstimmte."
+            },
+            {
+              "text": "Sie verglich ihre Prämien zunehmend mit den Marktpreisen",
+              "ok": false,
+              "fb": "Falsch: Das Vertrauen der Underwriterin wuchs nach den Autoren, weil sie mit ihrem früheren Selbst übereinstimmte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-ist-statistisch",
+      "kurz": "Noise: statistisch sichtbar",
+      "titel": "Noise wird nur statistisch sichtbar",
+      "karte": "Nach Kahneman, Sibony und Sunstein erklären wir Fehlurteile kaum mit Noise, aber regelmäßig mit Bias. Die Unsichtbarkeit von Noise sei eine direkte Folge des kausalen Denkens: Noise ist ein statistisches Phänomen und wird nur sichtbar, wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet. Bei einer einmaligen Entscheidung lässt sich Noise nicht messen; wer kontrafaktisch denkt, also überlegt, wie es anders hätte kommen können, weiß laut den Autoren dennoch, dass es vorhanden ist.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wovon ist die Unsichtbarkeit von Noise nach den Autoren eine direkte Folge?",
+          "beleg": "Die Unsichtbarkeit von Noise ist eine direkte Folge des kausalen Denkens.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Der fehlenden Messbarkeit von Fehlern",
+              "ok": false,
+              "fb": "Falsch: Die Unsichtbarkeit von Noise ist nach den Autoren eine direkte Folge des kausalen Denkens."
+            },
+            {
+              "text": "Der geringen Größe von Noise",
+              "ok": false,
+              "fb": "Falsch: Die Unsichtbarkeit von Noise ist nach den Autoren eine direkte Folge des kausalen Denkens."
+            },
+            {
+              "text": "Des statistischen Denkens",
+              "ok": false,
+              "fb": "Falsch: Die Unsichtbarkeit von Noise ist nach den Autoren eine direkte Folge des kausalen Denkens."
+            },
+            {
+              "text": "Des kausalen Denkens",
+              "ok": true,
+              "fb": "Richtig: Die Unsichtbarkeit von Noise ist nach den Autoren eine direkte Folge des kausalen Denkens."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wann wird Noise nach den Autoren sichtbar?",
+          "beleg": "Noise ist grundsätzlich ein statistisches Phänomen: Es wird nur dann sichtbar, wenn wir eine Gesamtheit ähnlicher Urteile statistisch betrachten.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wenn man einen einzelnen Fall besonders gründlich untersucht",
+              "ok": false,
+              "fb": "Falsch: Noise wird nach den Autoren sichtbar, wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet."
+            },
+            {
+              "text": "Wenn man die Ursachen eines bestimmten Fehlurteils erklärt",
+              "ok": false,
+              "fb": "Falsch: Noise wird nach den Autoren sichtbar, wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet."
+            },
+            {
+              "text": "Wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet",
+              "ok": true,
+              "fb": "Richtig: Noise wird nach den Autoren sichtbar, wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet."
+            },
+            {
+              "text": "Wenn man die Motive der Urteilenden im Einzelfall befragt",
+              "ok": false,
+              "fb": "Falsch: Noise wird nach den Autoren sichtbar, wenn man eine Gesamtheit ähnlicher Urteile statistisch betrachtet."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was gilt nach den Autoren für Noise bei einer einmaligen Entscheidung?",
+          "beleg": "Kurzum, bei einer einmaligen Entscheidung können wir Noise nicht messen, aber wenn wir kontrafaktisch denken, wissen wir mit Sicherheit, dass Noise vorhanden ist.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Messen lässt es sich im Einzelfall, vorhanden ist es dann ebenfalls",
+              "ok": false,
+              "fb": "Falsch: Bei einer einmaligen Entscheidung lässt sich Noise nach den Autoren nicht messen, ist aber vorhanden."
+            },
+            {
+              "text": "Es entfällt, weil eine einmalige Entscheidung eine eigene Ursache hat",
+              "ok": false,
+              "fb": "Falsch: Bei einer einmaligen Entscheidung lässt sich Noise nach den Autoren nicht messen, ist aber vorhanden."
+            },
+            {
+              "text": "Messen lässt es sich nicht, vorhanden ist es dennoch",
+              "ok": true,
+              "fb": "Richtig: Bei einer einmaligen Entscheidung lässt sich Noise nach den Autoren nicht messen, ist aber vorhanden."
+            },
+            {
+              "text": "Messen lässt es sich nicht, deshalb gibt es bei ihr auch keines",
+              "ok": false,
+              "fb": "Falsch: Bei einer einmaligen Entscheidung lässt sich Noise nach den Autoren nicht messen, ist aber vorhanden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-informationskaskade-musik",
+      "kurz": "Kaskade: Musik-Download",
+      "titel": "Informationskaskaden und der Musik-Download-Versuch",
+      "karte": "Nach Kahneman, Sibony und Sunstein untersuchte der Soziologe Matthew Salganik mit Mitautoren, wie sozialer Einfluss wirkt. Teilnehmer konnten einen von 72 Songs neuer Bands hören und herunterladen; in acht weiteren Gruppen sahen sie, wie oft jeder Song in ihrer Gruppe zuvor heruntergeladen worden war. Das wichtigste Ergebnis: Die Rangfolgen der Gruppen waren sehr unterschiedlich, zwischen den Gruppen gab es ein hohes Maß an Noise. Informationskaskaden, bei denen Menschen ihren Vorgängern folgen, machen Noise zwischen Gruppen laut den Autoren nicht nur möglich, sondern wahrscheinlich.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Aus wie vielen Songs neuer Bands konnten die Teilnehmer im Versuch auswählen?",
+          "beleg": "Die Mitglieder der Kontrollgruppe konnten einen oder mehrere von 72 Songs neuer Bands hören und herunterladen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "27 Songs",
+              "ok": false,
+              "fb": "Falsch: Im Versuch konnten die Teilnehmer nach den Autoren aus 72 Songs neuer Bands auswählen."
+            },
+            {
+              "text": "52 Songs",
+              "ok": false,
+              "fb": "Falsch: Im Versuch konnten die Teilnehmer nach den Autoren aus 72 Songs neuer Bands auswählen."
+            },
+            {
+              "text": "92 Songs",
+              "ok": false,
+              "fb": "Falsch: Im Versuch konnten die Teilnehmer nach den Autoren aus 72 Songs neuer Bands auswählen."
+            },
+            {
+              "text": "72 Songs",
+              "ok": true,
+              "fb": "Richtig: Im Versuch konnten die Teilnehmer nach den Autoren aus 72 Songs neuer Bands auswählen."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was konnten die Teilnehmer der acht weiteren Gruppen zusätzlich sehen?",
+          "beleg": "Für Mitglieder dieser Gruppen war alles gleich, mit einer Ausnahme: Teilnehmer konnten sehen, wie viele Personen in ihrer Gruppe zuvor jeden einzelnen Song downgeloadet hatten.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Welche Songs die Kontrollgruppe am häufigsten gehört hatte",
+              "ok": false,
+              "fb": "Falsch: Die Teilnehmer der acht weiteren Gruppen sahen nach den Autoren, wie oft jeder Song in ihrer Gruppe heruntergeladen worden war."
+            },
+            {
+              "text": "Wie oft jeder Song in ihrer Gruppe zuvor heruntergeladen worden war",
+              "ok": true,
+              "fb": "Richtig: Die Teilnehmer der acht weiteren Gruppen sahen nach den Autoren, wie oft jeder Song in ihrer Gruppe heruntergeladen worden war."
+            },
+            {
+              "text": "Welche Bands in ihrer Gruppe am längsten spielten und bekannt waren",
+              "ok": false,
+              "fb": "Falsch: Die Teilnehmer der acht weiteren Gruppen sahen nach den Autoren, wie oft jeder Song in ihrer Gruppe heruntergeladen worden war."
+            },
+            {
+              "text": "Wie viele Teilnehmer den Song in einer Bewertung als gut eingestuft hatten",
+              "ok": false,
+              "fb": "Falsch: Die Teilnehmer der acht weiteren Gruppen sahen nach den Autoren, wie oft jeder Song in ihrer Gruppe heruntergeladen worden war."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was war das wichtigste Ergebnis des Musik-Download-Versuchs?",
+          "beleg": "Das wichtigste Ergebnis war, dass die Gruppen-Rangfolgen sehr unterschiedlich waren; zwischen verschiedenen Gruppen gab es also ein hohes Maß an Noise.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Die Rangfolgen der Songs unterschieden sich zwischen den Gruppen stark",
+              "ok": true,
+              "fb": "Richtig: Das wichtigste Ergebnis waren nach den Autoren sehr unterschiedliche Gruppen-Rangfolgen und damit ein hohes Maß an Noise."
+            },
+            {
+              "text": "Die Rangfolgen der Songs waren in den Gruppen ähnlich",
+              "ok": false,
+              "fb": "Falsch: Das wichtigste Ergebnis waren nach den Autoren sehr unterschiedliche Gruppen-Rangfolgen und damit ein hohes Maß an Noise."
+            },
+            {
+              "text": "Die Rangfolgen der Songs wurden durch die Zahl der Hörer eindeutig bestimmt",
+              "ok": false,
+              "fb": "Falsch: Das wichtigste Ergebnis waren nach den Autoren sehr unterschiedliche Gruppen-Rangfolgen und damit ein hohes Maß an Noise."
+            },
+            {
+              "text": "Die Rangfolgen der Songs entsprachen in den Gruppen der Kontrollgruppe",
+              "ok": false,
+              "fb": "Falsch: Das wichtigste Ergebnis waren nach den Autoren sehr unterschiedliche Gruppen-Rangfolgen und damit ein hohes Maß an Noise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-gruppenpolarisierung",
+      "kurz": "Gruppenpolarisierung",
+      "titel": "Gruppenpolarisierung: Austausch verschiebt Ansichten zum Extremeren",
+      "karte": "Nach Kahneman, Sibony und Sunstein nehmen Menschen, die sich austauschen, oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein. Neigen die meisten einer siebenköpfigen Gruppe zu der Idee, eine Geschäftsstelle in Paris zu eröffnen, hält die Gruppe sie nach der Diskussion wahrscheinlich für großartig. Als Gründe nennen die Autoren Informationen und den Ruf in der Gruppe. Die Urteile beratschlagender Gruppen sind tendenziell verrauschter als jene statistischer Gruppen, die individuelle Urteile lediglich mitteln.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie verändert sich nach den Autoren die Ansicht von Menschen im Austausch oft?",
+          "beleg": "Wenn sich Menschen miteinander austauschen, nehmen sie oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Sie wird vorsichtiger, weil mehr Argumente gehört werden",
+              "ok": false,
+              "fb": "Falsch: Im Austausch nehmen Menschen nach den Autoren oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein."
+            },
+            {
+              "text": "Sie bleibt im Kern gleich und wird dann anders begründet",
+              "ok": false,
+              "fb": "Falsch: Im Austausch nehmen Menschen nach den Autoren oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein."
+            },
+            {
+              "text": "Sie wird extremer als die ursprüngliche Ansicht",
+              "ok": true,
+              "fb": "Richtig: Im Austausch nehmen Menschen nach den Autoren oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein."
+            },
+            {
+              "text": "Sie nähert sich dem Mittelwert der Ansichten in der Gruppe an",
+              "ok": false,
+              "fb": "Falsch: Im Austausch nehmen Menschen nach den Autoren oft einen extremeren Standpunkt ihrer ursprünglichen Ansicht ein."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie beurteilt die Gruppe die Geschäftsstelle in Paris nach der Diskussion wahrscheinlich?",
+          "beleg": "Wenn zum Beispiel die meisten Personen in einer siebenköpfigen Gruppe zu der Auffassung neigen, dass die Eröffnung einer neuen Geschäftsstelle in Paris eine gute Idee wäre, dann gelangt die Gruppe nach der Diskussion wahrscheinlich zu dem Schluss, dass die Eröffnung dieser Geschäftsstelle eine großartige Idee wäre.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Als großartige Idee statt nur als gute",
+              "ok": true,
+              "fb": "Richtig: Nach dem Beispiel der Autoren hält die Gruppe die Geschäftsstelle nach der Diskussion wahrscheinlich für eine großartige Idee."
+            },
+            {
+              "text": "Als eine Idee, die man später noch einmal prüfen sollte",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren hält die Gruppe die Geschäftsstelle nach der Diskussion wahrscheinlich für eine großartige Idee."
+            },
+            {
+              "text": "Als eine Idee mit ebenso vielen Vor- wie Nachteilen",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren hält die Gruppe die Geschäftsstelle nach der Diskussion wahrscheinlich für eine großartige Idee."
+            },
+            {
+              "text": "Als schlechte Idee, weil die Minderheit überzeugt hat",
+              "ok": false,
+              "fb": "Falsch: Nach dem Beispiel der Autoren hält die Gruppe die Geschäftsstelle nach der Diskussion wahrscheinlich für eine großartige Idee."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Welche Gruppen urteilen nach den Autoren tendenziell verrauschter?",
+          "beleg": "Die Gruppendynamik kann dieses Noise verstärken. Infolgedessen sind Urteile beratschlagender Gruppen tendenziell verrauschter als jene statistischer Gruppen, die individuelle Urteile lediglich mitteln.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Gruppen mit weniger als sieben Mitgliedern, verglichen mit größeren Gruppen",
+              "ok": false,
+              "fb": "Falsch: Urteile beratschlagender Gruppen sind nach den Autoren tendenziell verrauschter als die statistischer Gruppen."
+            },
+            {
+              "text": "Beide Gruppenarten urteilen gleich verrauscht",
+              "ok": false,
+              "fb": "Falsch: Urteile beratschlagender Gruppen sind nach den Autoren tendenziell verrauschter als die statistischer Gruppen."
+            },
+            {
+              "text": "Statistische Gruppen, verglichen mit beratschlagenden Gruppen",
+              "ok": false,
+              "fb": "Falsch: Urteile beratschlagender Gruppen sind nach den Autoren tendenziell verrauschter als die statistischer Gruppen."
+            },
+            {
+              "text": "Beratschlagende Gruppen, verglichen mit statistischen Gruppen",
+              "ok": true,
+              "fb": "Richtig: Urteile beratschlagender Gruppen sind nach den Autoren tendenziell verrauschter als die statistischer Gruppen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-entscheidungshygiene",
+      "kurz": "Entscheidungshygiene",
+      "titel": "Entscheidungshygiene: Fehler verhindern, ohne sie zu sehen",
+      "karte": "Nach Kahneman, Sibony und Sunstein heißt ihre empfohlene Strategie zur Verringerung von Noise in der Urteilsbildung Entscheidungshygiene. Sie vergleichen sie mit dem Händewaschen und anderen Formen der Prävention: von unschätzbarem Wert, aber eine undankbare Anstrengung. Verfahren zur Noise-Reduktion verhindern statistisch viele Fehler, doch man erfahre nie, welche; Noise sei ein unsichtbarer Feind, und es bleibe ein unsichtbarer Sieg. Ein Beispiel ist die gezielte Steuerung des Informationsflusses, um vorzeitige Intuitionen zu begrenzen.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wie nennen die Autoren ihre Strategie zur Verringerung von Noise?",
+          "beleg": "Wir nennen diese Strategie zur Noise-Verminderung Entscheidungshygiene.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Entscheidungsbeobachtung",
+              "ok": false,
+              "fb": "Falsch: Ihre Strategie zur Noise-Verminderung nennen die Autoren Entscheidungshygiene."
+            },
+            {
+              "text": "Verzerrungsblindheit",
+              "ok": false,
+              "fb": "Falsch: Ihre Strategie zur Noise-Verminderung nennen die Autoren Entscheidungshygiene."
+            },
+            {
+              "text": "Nachträgliches Debiasing",
+              "ok": false,
+              "fb": "Falsch: Ihre Strategie zur Noise-Verminderung nennen die Autoren Entscheidungshygiene."
+            },
+            {
+              "text": "Entscheidungshygiene",
+              "ok": true,
+              "fb": "Richtig: Ihre Strategie zur Noise-Verminderung nennen die Autoren Entscheidungshygiene."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Womit vergleichen die Autoren die Entscheidungshygiene?",
+          "beleg": "Wie das Händewaschen und andere Formen der Prävention ist auch die Entscheidungshygiene von unschätzbarem Wert, aber zugleich eine undankbare Anstrengung.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Mit dem Händewaschen als einer Form der Prävention",
+              "ok": true,
+              "fb": "Richtig: Die Entscheidungshygiene vergleichen die Autoren mit dem Händewaschen und anderen Formen der Prävention."
+            },
+            {
+              "text": "Mit der Kontrolle eines Textes durch eine zweite Person",
+              "ok": false,
+              "fb": "Falsch: Die Entscheidungshygiene vergleichen die Autoren mit dem Händewaschen und anderen Formen der Prävention."
+            },
+            {
+              "text": "Mit der Reparatur eines Geräts nach einem Defekt",
+              "ok": false,
+              "fb": "Falsch: Die Entscheidungshygiene vergleichen die Autoren mit dem Händewaschen und anderen Formen der Prävention."
+            },
+            {
+              "text": "Mit dem Training eines Sportlers vor einem Wettkampf",
+              "ok": false,
+              "fb": "Falsch: Die Entscheidungshygiene vergleichen die Autoren mit dem Händewaschen und anderen Formen der Prävention."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was gilt nach den Autoren für den Erfolg von Verfahren zur Noise-Reduktion?",
+          "beleg": "Statistisch gesehen, werden sie viele Fehler verhindern. Aber Sie werden nie wissen, welche Fehler. Noise ist ein unsichtbarer Feind, und wenn man den Angriff eines unsichtbaren Feindes verhindert, kann man nur einen unsichtbaren Sieg erringen.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Der Erfolg zeigt sich an sinkenden Fehlerzahlen im einzelnen Fall",
+              "ok": false,
+              "fb": "Falsch: Verfahren zur Noise-Reduktion verhindern nach den Autoren statistisch viele Fehler, doch welche, bleibt unbekannt."
+            },
+            {
+              "text": "Viele Fehler werden verhindert, welche genau, bleibt unbekannt",
+              "ok": true,
+              "fb": "Richtig: Verfahren zur Noise-Reduktion verhindern nach den Autoren statistisch viele Fehler, doch welche, bleibt unbekannt."
+            },
+            {
+              "text": "Es werden vor allem auffällige Fehler verhindert, die sichtbar bleiben",
+              "ok": false,
+              "fb": "Falsch: Verfahren zur Noise-Reduktion verhindern nach den Autoren statistisch viele Fehler, doch welche, bleibt unbekannt."
+            },
+            {
+              "text": "Die verhinderten Fehler lassen sich im Einzelfall nachträglich benennen",
+              "ok": false,
+              "fb": "Falsch: Verfahren zur Noise-Reduktion verhindern nach den Autoren statistisch viele Fehler, doch welche, bleibt unbekannt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-mittelung-weisheit-der-menge",
+      "kurz": "Mittelung: Weisheit der Menge",
+      "titel": "Mittelwert und Weisheit der Menge: Noise durch Mittelung senken",
+      "karte": "Nach Kahneman, Sibony und Sunstein ist das Zusammenführen mehrerer unabhängiger Schätzwerte eine Strategie der Entscheidungshygiene mit breitem Anwendungsfeld: Die Mittelwertbildung dividiert Noise durch die Quadratwurzel der Zahl der gemittelten Urteile. Francis Galton, ein Cousin Charles Darwins, ließ 1907 787 Dorfbewohner das Gewicht eines Ochsen schätzen; es betrug 543 Kilo, der Mittelwert der Schätzungen 544. Beim Mini-Delphi schätzen die Teilnehmer erst schweigend, erläutern dann ihre Schätzungen und schätzen neu.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Wodurch teilt die Mittelwertbildung Noise nach den Autoren?",
+          "beleg": "Die Mittelwertbildung ist sozusagen eine mathematische Garantie für die Reduktion von Noise: genauer gesagt, sie dividiert Noise durch die Quadratwurzel der Zahl der gemittelten Urteile.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Durch die Quadratwurzel der Zahl der gemittelten Urteile",
+              "ok": true,
+              "fb": "Richtig: Die Mittelwertbildung dividiert Noise nach den Autoren durch die Quadratwurzel der Zahl der gemittelten Urteile."
+            },
+            {
+              "text": "Durch das Quadrat der Zahl der gemittelten Urteile",
+              "ok": false,
+              "fb": "Falsch: Die Mittelwertbildung dividiert Noise nach den Autoren durch die Quadratwurzel der Zahl der gemittelten Urteile."
+            },
+            {
+              "text": "Durch die Zahl der gemittelten Urteile selbst, ohne Wurzel",
+              "ok": false,
+              "fb": "Falsch: Die Mittelwertbildung dividiert Noise nach den Autoren durch die Quadratwurzel der Zahl der gemittelten Urteile."
+            },
+            {
+              "text": "Durch den Median der Urteile, der die Reihenfolge berücksichtigt",
+              "ok": false,
+              "fb": "Falsch: Die Mittelwertbildung dividiert Noise nach den Autoren durch die Quadratwurzel der Zahl der gemittelten Urteile."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Wie nah lag der Mittelwert der Schätzungen beim tatsächlichen Gewicht des Ochsen?",
+          "beleg": "Keiner von ihnen schätzte das Gewicht des Ochsen, das 543 Kilo betrug, genau richtig, aber der Mittelwert ihrer Schätzungen betrug 544 Kilo, lag also nur 1 Kilo daneben, und auch der Median (547,5) war sehr nahe dran.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Er lag 25 Kilo neben dem tatsächlichen Gewicht",
+              "ok": false,
+              "fb": "Falsch: Der Mittelwert der Schätzungen lag nach den Autoren 1 Kilo neben dem tatsächlichen Gewicht des Ochsen."
+            },
+            {
+              "text": "Er traf das tatsächliche Gewicht des Ochsen auf das Kilo genau",
+              "ok": false,
+              "fb": "Falsch: Der Mittelwert der Schätzungen lag nach den Autoren 1 Kilo neben dem tatsächlichen Gewicht des Ochsen."
+            },
+            {
+              "text": "Er lag 1 Kilo neben dem tatsächlichen Gewicht",
+              "ok": true,
+              "fb": "Richtig: Der Mittelwert der Schätzungen lag nach den Autoren 1 Kilo neben dem tatsächlichen Gewicht des Ochsen."
+            },
+            {
+              "text": "Er lag 12 Kilo neben dem tatsächlichen Gewicht",
+              "ok": false,
+              "fb": "Falsch: Der Mittelwert der Schätzungen lag nach den Autoren 1 Kilo neben dem tatsächlichen Gewicht des Ochsen."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was ist beim Mini-Delphi das Konsensurteil?",
+          "beleg": "Dabei müssen die Teilnehmer zunächst (schweigend) unabhängig voneinander Schätzungen abgeben, diese dann erläutern und rechtfertigen und schließlich unter Berücksichtigung der Schätzungen und Erläuterungen anderer eine neue Schätzung abgeben. Das Konsensurteil ist der Mittelwert der individuellen Schätzungen in dieser zweiten Runde.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Der Mittelwert der Schätzungen aus der ersten Runde",
+              "ok": false,
+              "fb": "Falsch: Beim Mini-Delphi ist das Konsensurteil nach den Autoren der Mittelwert der Schätzungen aus der zweiten Runde."
+            },
+            {
+              "text": "Die Schätzung der Person mit der größten Erfahrung",
+              "ok": false,
+              "fb": "Falsch: Beim Mini-Delphi ist das Konsensurteil nach den Autoren der Mittelwert der Schätzungen aus der zweiten Runde."
+            },
+            {
+              "text": "Der Mittelwert der Schätzungen aus der zweiten Runde",
+              "ok": true,
+              "fb": "Richtig: Beim Mini-Delphi ist das Konsensurteil nach den Autoren der Mittelwert der Schätzungen aus der zweiten Runde."
+            },
+            {
+              "text": "Die Schätzung, auf die sich die Gruppe nach der Diskussion einigt",
+              "ok": false,
+              "fb": "Falsch: Beim Mini-Delphi ist das Konsensurteil nach den Autoren der Mittelwert der Schätzungen aus der zweiten Runde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "noise-modelle-und-regeln",
+      "kurz": "Modelle und Regeln",
+      "titel": "Modelle und Regeln: Urteile ohne Noise",
+      "karte": "Nach Kahneman, Sibony und Sunstein wertete der US-amerikanische Psychologe Paul Meehl 20 Studien aus, die klinisches Urteil und mechanische Vorhersage verglichen; einfache mechanische Regeln waren klinischen Urteilen im Allgemeinen überlegen. Ersetzt man eine urteilende Person durch ein Modell ihrer selbst, entfallen laut den Autoren ihre Subtilität und ihr Pattern-Noise, und das Modell liefert genauere Ergebnisse. Das Prinzip des gebrochenen Beins sagt, wann man sich über ein Modell hinwegsetzen sollte: bei entscheidenden Informationen, die das Modell nicht berücksichtigen konnte.",
+      "quelle": {
+        "titel": "Noise (Kahneman, Sibony, Sunstein), Kindle-Markierungen",
+        "url": "",
+        "herausgeber": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein: Noise (deutsche Ausgabe, Übersetzung Thorsten Schmidt, Kindle)",
+        "abgerufen": ""
+      },
+      "fragen": [
+        {
+          "n": 1,
+          "frage": "Was verglich Meehl in den 20 ausgewerteten Studien miteinander?",
+          "beleg": "Meehl wertete 20 Studien aus, in denen bei Ergebnissen, die von schulischen Leistungen bis zu psychiatrischen Prognosen reichten, ein klinisches Urteil mit einer mechanischen Vorhersage verglichen wurde.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Eine Vorhersage nach Erfahrung mit einer Vorhersage nach Intuition",
+              "ok": false,
+              "fb": "Falsch: Meehl verglich nach den Autoren in 20 Studien ein klinisches Urteil mit einer mechanischen Vorhersage."
+            },
+            {
+              "text": "Ein Urteil unter Zeitdruck mit einem Urteil nach langer Beratung",
+              "ok": false,
+              "fb": "Falsch: Meehl verglich nach den Autoren in 20 Studien ein klinisches Urteil mit einer mechanischen Vorhersage."
+            },
+            {
+              "text": "Ein Urteil einzelner Fachleute mit dem Urteil einer Fachgruppe",
+              "ok": false,
+              "fb": "Falsch: Meehl verglich nach den Autoren in 20 Studien ein klinisches Urteil mit einer mechanischen Vorhersage."
+            },
+            {
+              "text": "Ein klinisches Urteil mit einer mechanischen Vorhersage",
+              "ok": true,
+              "fb": "Richtig: Meehl verglich nach den Autoren in 20 Studien ein klinisches Urteil mit einer mechanischen Vorhersage."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "frage": "Was liefert nach dem Buch genauere Ergebnisse: die urteilende Person oder das Modell ihrer selbst?",
+          "beleg": "Der robuste Befund, dass das Modell des Urteilenden genauere Ergebnisse liefert als der Urteilende selbst, vermittelt uns eine wichtige Botschaft:",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Das Modell der urteilenden Person",
+              "ok": true,
+              "fb": "Richtig: Das Modell des Urteilenden liefert nach den Autoren genauere Ergebnisse als der Urteilende selbst."
+            },
+            {
+              "text": "Die urteilende Person nach Kenntnis des Modells",
+              "ok": false,
+              "fb": "Falsch: Das Modell des Urteilenden liefert nach den Autoren genauere Ergebnisse als der Urteilende selbst."
+            },
+            {
+              "text": "Beide gleich genau bei einem einfachen Modell",
+              "ok": false,
+              "fb": "Falsch: Das Modell des Urteilenden liefert nach den Autoren genauere Ergebnisse als der Urteilende selbst."
+            },
+            {
+              "text": "Die urteilende Person selbst mit ihrem Erfahrungswissen",
+              "ok": false,
+              "fb": "Falsch: Das Modell des Urteilenden liefert nach den Autoren genauere Ergebnisse als der Urteilende selbst."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "frage": "Was sagt das Prinzip des gebrochenen Beins Entscheidern?",
+          "beleg": "Das Prinzip des gebrochenen Beins hält eine wichtige Lektion für Entscheider bereit, wenn es um die Anwendung einfacher Modelle geht: Es sagt ihnen, wann sie sich über das Modell hinwegsetzen sollten und wann nicht.",
+          "belegDe": "",
+          "optionen": [
+            {
+              "text": "Wie sie Modelle an ihre persönlichen Erfahrungen anpassen können",
+              "ok": false,
+              "fb": "Falsch: Das Prinzip des gebrochenen Beins sagt Entscheidern nach den Autoren, wann sie sich über ein Modell hinwegsetzen sollten."
+            },
+            {
+              "text": "Wann sie die Empfehlung eines Modells erst später prüfen sollten",
+              "ok": false,
+              "fb": "Falsch: Das Prinzip des gebrochenen Beins sagt Entscheidern nach den Autoren, wann sie sich über ein Modell hinwegsetzen sollten."
+            },
+            {
+              "text": "Wann sie sich über das Modell hinwegsetzen sollten und wann nicht",
+              "ok": true,
+              "fb": "Richtig: Das Prinzip des gebrochenen Beins sagt Entscheidern nach den Autoren, wann sie sich über ein Modell hinwegsetzen sollten."
+            },
+            {
+              "text": "Wann sie ein Modell vollständig durch ihre Intuition ersetzen sollten",
+              "ok": false,
+              "fb": "Falsch: Das Prinzip des gebrochenen Beins sagt Entscheidern nach den Autoren, wann sie sich über ein Modell hinwegsetzen sollten."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bruecken": [
+    {
+      "von": [
+        2
+      ],
+      "titel": "Rosenberg: Bewertungen trennen",
+      "url": "/buch/gewaltfreie-kommunikation/",
+      "ziel": "gewaltfreie-kommunikation"
+    }
+  ],
+  "platzhalter": false,
+  "suchBeschreibung": "Wie unterscheiden sich Bias und Noise laut Kahneman, Sibony und Sunstein, und was lässt sich gegen Noise tun? {n} Lernkarten zu „Noise“ von Daniel Kahneman, Olivier Sibony und Cass R. Sunstein, je mit Quelle und {fragen} Fragen."
+}
