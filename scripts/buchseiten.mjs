@@ -398,7 +398,7 @@ function kartenSektion(b) {
     : '';
   return `<section class="sek alt" id="probe" aria-labelledby="probe-h"><div class="wrap">
   <h2 id="probe-h">${esc(b.probeTitel || 'Gehe deinen eigenen Weg durch die Karten')}</h2>
-  <p class="lead">Öffne eine Karte hier oder tippe oben einen Stern an: Die Karten deines Weges stehen zuerst. Im freien Zugang siehst du ${teaser.length} Karten mit je einer Frage. Wer alle richtig beantwortet, lässt den Stern leuchten.</p>
+  <p class="lead">Das Thema in kleinen Schritten: die Karten sind der leichtgewichtige Zugang. Tippe einen Stern an oder öffne eine Karte; wer alle richtig beantwortet, lässt den Stern leuchten.</p>
   <p class="stand" id="stand" aria-live="polite">Du kannst 0 von ${teaser.length} Karten.</p>
   <div id="kartenliste" data-gesamt="${teaser.length}">
   ${teaser.map((k, i) => kartenBlock(k, i, 1)).join('\n  ')}
@@ -422,7 +422,7 @@ function beitragFalte(bt, buchTitel, buchAutor, leitfrage) {
     ${bt.anreisser ? `<p class="anreisser">${esc(bt.anreisser)}</p>` : ''}
     <div class="lesetext">
       ${bt.absaetze.map((a) => `<p>${escInline(a)}</p>`).join('\n      ')}
-      ${bt.grundlage === undefined ? `<p class="status">Meinungsbeitrag von ${esc(bt.autor)} auf Grundlage von ${esc(buchAutor)}s Buch „${esc(buchTitel)}“.</p>` : `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}${bt.grundlage ? `. ${esc(bt.grundlage)}` : '.'}</p>`}
+      ${bt.grundlage === undefined ? `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}: meine Meinung auf Basis meiner Markierungen der gelesenen Werke.</p>` : `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}${bt.grundlage ? `. ${esc(bt.grundlage)}` : '.'}</p>`}
     </div>
   </section>`;
 }
