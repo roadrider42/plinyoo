@@ -422,7 +422,7 @@ function beitragFalte(bt, buchTitel, buchAutor, leitfrage) {
     ${bt.anreisser ? `<p class="anreisser">${esc(bt.anreisser)}</p>` : ''}
     <div class="lesetext">
       ${bt.absaetze.map((a) => `<p>${escInline(a)}</p>`).join('\n      ')}
-      ${bt.grundlage === undefined ? `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}: meine Meinung auf Basis meiner Markierungen der gelesenen Werke.</p>` : `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}${bt.grundlage ? `. ${esc(bt.grundlage)}` : '.'}</p>`}
+      ${bt.grundlage === undefined ? `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}: meine Meinung auf Basis meiner Markierungen der gelesenen Werke.</p>` : `<p class="status">Meinungsbeitrag von ${esc(bt.autor)}: meine Meinung auf Basis meiner Markierungen der gelesenen Werke.${bt.grundlage && !bt.grundlage.startsWith('Aus den Markierungen eines Lesers') ? ` ${esc(bt.grundlage)}` : ''}</p>`}
     </div>
   </section>`;
 }
