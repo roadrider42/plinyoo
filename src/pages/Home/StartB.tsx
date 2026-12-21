@@ -21,7 +21,7 @@ export default function StartB() {
 
       {/* 1 Hero: Prinzip sichtbar */}
       <section className="relative overflow-hidden bg-primary text-white">
-        <Wissensnetz dunkel className="pointer-events-none absolute -right-24 top-6 h-auto w-[34rem] max-w-none opacity-40 lg:right-0" />
+        <Wissensnetz dunkel className="pointer-events-none absolute -right-12 top-4 h-auto w-[16rem] max-w-none opacity-25 sm:right-0 sm:top-6 lg:right-0 lg:w-[34rem] lg:opacity-40" />
         <div className="relative mx-auto grid w-full max-w-5xl gap-10 px-5 pb-14 pt-10 sm:px-8 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:items-center">
           <div>
             <h1 className="font-sans text-[2.25rem] font-bold leading-[1.06] tracking-tight text-balance sm:text-5xl">Lernplattform mit Lernkarten</h1>
