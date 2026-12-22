@@ -190,6 +190,12 @@ export const KARTE_MERKMALE = [
   { t: 'Karten verweisen aufeinander', x: 'So entsteht ein Netz. Du entscheidest, wohin du als Nächstes gehst.' },
 ] as const;
 
+export const ASPEKTE_HEUTE = [
+  { t: 'Modularität statt Silos', x: 'Fakten, Zitate und Fragen liegen als Bausteine vor — jeder mit seiner Quelle, jeder verweist auf den nächsten. Nicht eingeklemmt in ein Layout, sondern strukturiert, damit du sie behältst und weitergibst.' },
+  { t: 'Kontext & Nutzungsmoment', x: 'Du wählst den Moment und die Sicht: stapeln, listen oder als Netz. Morgens kurz überfliegen, abends vertiefen — auf deinem Gerät, in deinem Tempo.' },
+  { t: 'KI als Orchestrator', x: 'Die Bausteine sind so vorbereitet, dass Assistenten und Agenten sie für dich neu zusammenstellen — wenn du sie brauchst, in der Form, in der du sie brauchst.' },
+] as const;
+
 export const GRUNDGEDANKE = {
   h2: 'Erfahrung braucht Wissen als Grundlage',                  // [Entwurf] Rohmaterial Leitlinie
   text: 'Erfahrung lässt sich nicht durch Lernen ersetzen. Aber ohne Wissen wird aus Erfahrung nur schwer Kompetenz. plinyoo legt die Grundlage darunter: eine Wissensbasis aus Lernkarten, die du selbst durchwanderst. Keinen Kurs, den alle in derselben Reihenfolge abarbeiten.', // [Entwurf] Positionierung, Leitlinie Abschnitt 1

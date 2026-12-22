@@ -9,7 +9,7 @@ import ZugangHinweis from '@/components/ui/ZugangHinweis';
 import Views from '@/components/ui/Views';
 import Wissensuniversum from '@/components/ui/Wissensuniversum';
 import { BeispielKarte, EntwurfKopf, PersonBlock, Wissensnetz } from '@/entwurf/bausteine';
-import { ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey } from '@/entwurf/inhalt';
+import {ANWENDUNGEN, BUECHER, FAQ, FEATURES, FUER_DICH, GRUNDGEDANKE, KARTE_MERKMALE, ROLLEN, SCHLUSS, UNIVERSUM, type RolleKey, ASPEKTE_HEUTE} from '@/entwurf/inhalt';
 
 const REIHE: RolleKey[] = ['learner', 'curator', 'wegbereiter'];
 
@@ -94,6 +94,21 @@ export default function StartB() {
           ))}
         </ol>
       </section>
+      {/* 2b Drei Aspekte — was heute schon da ist (Heiko 21.12.2026), nicht als Änderung gerahmt */}
+      <section className="border-b border-border bg-white">
+        <div className="mx-auto w-full max-w-5xl px-5 py-12 sm:px-8">
+          <h2 className="font-sans text-2xl font-bold tracking-tight text-main-text sm:text-3xl">Was du heute schon hast</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-3">
+            {ASPEKTE_HEUTE.map((a) => (
+              <div key={a.t}>
+                <h3 className="font-semibold text-primary">{a.t}</h3>
+                <p className="mt-2 text-[0.95rem] leading-relaxed text-text-muted">{a.x}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
 
       {/* 3 Grundgedanke als große Aussage, daneben eine ganze Karte zum Lesen */}
       <section className="mx-auto grid w-full max-w-5xl gap-10 px-5 py-16 sm:px-8 sm:py-24 md:grid-cols-2 md:items-center">
